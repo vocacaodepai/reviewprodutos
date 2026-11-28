@@ -16101,7 +16101,9 @@
       ],
       "prioridade": 1,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "prancha-babyliss-ou-prancha-taiff",
+      "published_at": "2026-11-28"
     },
     {
       "id": "beleza-e-cuidados-pessoais-comparativo-027",

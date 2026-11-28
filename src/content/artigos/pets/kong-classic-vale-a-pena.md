@@ -58,13 +58,15 @@ produtos:
       "Garantia": "Sem garantia específica do fabricante nas páginas brasileiras consultadas"
     faixaPreco: "$$"
     precoMercado:
-      min: 120
+      min: 110
       max: 150
-      referencia: "2026-10"
+      referencia: "2026-11"
+      historico:
+        - { periodo: "2026-10", min: 120, max: 150 }
+      tendencia: estavel
       observacao: "Faixa do tamanho M em lojas de pet e varejo. Os tamanhos menores custam menos e os maiores, mais."
       fontes:
-        - { nome: "Buscapé — busca Kong Classic (tamanho M no Magazine Luiza)", url: "https://www.buscape.com.br/busca/kong+original+classic" }
-        - { nome: "Zoom — busca Kong (tamanho M no Magazine Luiza)", url: "https://www.zoom.com.br/busca/kong" }
+        - { nome: "Mimos para Pet — Kong Classic Medium (M)", url: "https://www.mimosparapet.com.br/kong-classic-medium-t2" }
         - { nome: "NY Pets — Kong Classic tamanho M", url: "https://nypets.com.br/products/kong-classic-brinquedo-recheavel-vermelho" }
     idealPara: "Cães de 7 a 16 kg e mordida média, que precisam de ocupação com petisco enquanto o tutor está fora ou em casa"
     naoIndicadoPara: "Cães de mordida forte que rasgam borracha, ou que engolem pedaços do brinquedo"
