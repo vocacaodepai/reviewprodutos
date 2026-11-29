@@ -15331,7 +15331,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "mochila-jansport-superbreak-e-boa",
+      "published_at": "2026-11-29"
     },
     {
       "id": "moda-e-acessorios-review-022",
