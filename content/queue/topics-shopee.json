@@ -6635,7 +6635,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "maybelline-vinyl-ink-ou-oceane-tinted-pen",
+      "published_at": "2026-11-29"
     },
     {
       "id": "pets-comparativo-s010",
