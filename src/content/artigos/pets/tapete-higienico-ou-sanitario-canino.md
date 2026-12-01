@@ -56,15 +56,18 @@ produtos:
       "Fabricante": "Chalesco / American Home & Pet (Brasil)"
     faixaPreco: "$$"
     precoMercado:
-      min: 120
+      min: 140
       max: 170
-      referencia: "2026-11"
+      referencia: "2026-12"
       historico:
         - { periodo: "2026-10", min: 120, max: 170 }
+        - { periodo: "2026-11", min: 120, max: 170 }
       tendencia: estavel
       fontes:
-        - { nome: "Drogaria São Paulo — Tapete Higiênico Chalesco 50 unidades", url: "https://www.drogariasaopaulo.com.br/tapete-higienico-para-caes-chalesco-c-50-unidades-178956c213006yd6/p" }
-        - { nome: "Buscapé — Tapete Higiênico Chalesco 50 unidades", url: "https://www.buscape.com.br/higiene-perfumaria-caes-gatos/tapete-higienico-chalesco-para-caes-com-50-unidades" }
+        - { nome: "Pet Plantar — Tapete Higiênico Chalesco 90 x 60 cm, 50 unidades", url: "https://www.petplantar.com.br/caes/higiene-e-beleza/tapetes-higienicos/tapete-higienico-chalesco-90x60cm-50-unidades" }
+        - { nome: "Agropecuária Imaruí — Tapete Higiênico Chalesco 50 unidades", url: "https://agropecuariaimarui.com.br/produto/tapete-higienico-chalesco-c-50-unidades/" }
+        - { nome: "Arruda Petshop — Tapete Higiênico Premium Chalesco 90 x 60, 50 unidades", url: "https://www.arrudapetshop.com.br/higiene-e-limpeza/tapete-higienico-premium-chalesco-90x60-50-unidades" }
+        - { nome: "Zooloja Pet Shop — Tapete Higiênico Chalesco 90 x 60, 50 unidades", url: "https://www.zoolojapet.com.br/tapete-higienico-premium-chalesco-50-unidades" }
     idealPara: "Filhotes em adestramento, cães médios e grandes, tutores que passam o dia fora"
     naoIndicadoPara: "Quem quer zerar o lixo ou tem cão que rasga tapetes"
     notasCriterios:
