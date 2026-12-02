@@ -8358,7 +8358,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "oral-b-vitality-d12-ou-pro-saude-power",
+      "published_at": "2026-12-02"
     },
     {
       "id": "beleza-e-cuidados-pessoais-review-s022",
