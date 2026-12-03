@@ -7121,7 +7121,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "episol-color-ou-anthelios-ultra-cover",
+      "published_at": "2026-12-03"
     },
     {
       "id": "esportes-e-lazer-comparativo-s015",
