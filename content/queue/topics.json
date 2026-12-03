@@ -8265,7 +8265,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "cadeirinha-burigotto-matrix-evolution-e-boa",
+      "published_at": "2026-12-03"
     },
     {
       "id": "bebes-e-criancas-review-012",
