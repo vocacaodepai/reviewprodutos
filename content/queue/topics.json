@@ -16335,7 +16335,9 @@
       ],
       "prioridade": 1,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "tramontina-solar-ou-eirilar-panela-de-pressao",
+      "published_at": "2026-12-04"
     }
   ]
 }
