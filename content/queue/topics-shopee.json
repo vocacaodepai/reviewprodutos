@@ -3840,7 +3840,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "sabonete-liquido-baby-dove-e-bom",
+      "published_at": "2026-12-04"
     },
     {
       "id": "bebes-e-criancas-review-s008",
