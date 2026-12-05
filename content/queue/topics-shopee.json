@@ -9353,7 +9353,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "castrol-magnatec-ou-shell-helix-hx8-5w40",
+      "published_at": "2026-12-05"
     },
     {
       "id": "automotivo-comparativo-s023",
@@ -9590,7 +9592,8 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "skipped",
+      "ultimo_erro": "sem anúncio Shopee Mall dos modelos exatos: KG241Y só na versão X3BIP e nenhum Acer EK241Y em loja oficial"
     },
     {
       "id": "escritorio-e-estudos-comparativo-s023",
@@ -9804,7 +9807,8 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "skipped",
+      "ultimo_erro": "sem anúncio Shopee Mall identificado do modelo exato Casio W-59-1VQ (Technos BJ3589AA disponível)"
     },
     {
       "id": "moda-e-acessorios-comparativo-s023",
