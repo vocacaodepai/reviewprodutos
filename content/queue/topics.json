@@ -12623,7 +12623,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "balanca-omron-hbf-226-e-boa",
+      "published_at": "2026-12-05"
     },
     {
       "id": "saude-e-bem-estar-review-021",
