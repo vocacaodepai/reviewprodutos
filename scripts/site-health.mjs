@@ -59,6 +59,7 @@ if (!existsSync(DIST)) {
     for (const m of s.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
       const url = m[1];
       if (url.startsWith('//')) continue;
+      if (url === '/amz/preco.js') continue; // gerado e servido pelo servidor, fora do build (conferido no ar com --live)
       const alvo = join(DIST, decodeURIComponent(url));
       const existe = extname(url) ? existsSync(alvo) : existsSync(join(alvo, 'index.html')) || existsSync(alvo + '.html');
       if (!existe) quebrados.set(url, pagina);
@@ -120,7 +121,7 @@ try {
 if (live) {
   const get = async (url, opts = {}) => fetch(url, { redirect: 'manual', headers: { 'user-agent': 'reviewprodutos-health/1.0' }, ...opts });
   try {
-    for (const p of ['/', '/sitemap-index.xml', '/robots.txt', '/rss.xml', '/busca/']) {
+    for (const p of ['/', '/sitemap-index.xml', '/robots.txt', '/rss.xml', '/busca/', '/amz/preco.js']) {
       const r = await fetch(SITE + p, { headers: { 'user-agent': 'reviewprodutos-health/1.0' } });
       if (r.status !== 200) erros.push(`no ar: ${p} respondeu ${r.status}`);
     }
