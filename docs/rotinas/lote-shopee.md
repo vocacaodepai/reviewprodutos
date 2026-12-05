@@ -57,3 +57,10 @@ Em vez de `asin`, o produto da Shopee leva:
 Igual ao `lote.md` seções 3, 4, 5, 6 e 7, com estas trocas: o prompt dos redatores é o de lá, trocando "Amazon.com.br / ASIN / find-image" pelas regras das seções 3 e 4 deste arquivo; a seção 3b (preços) não se aplica; o PR leva só `src/content/artigos/` e `content/queue/topics-shopee.json`; no informe, diga também quantos anúncios da Shopee foram descartados e por quê.
 
 Termine o informe com **Pendências do dono** (lista de `docs/PENDENCIAS-DONO.md`, cada item com link) e o link https://reviewprodutos.com.br.
+
+
+## Fotos e comissão (decisões do dono, 05/12/2026)
+
+- **Fotos dos produtos vêm da API:** na Amazon, a imagem oficial do ASIN; na Shopee, o `imageUrl` da API de Afiliados. Se a API não trouxer foto, seguir como antes (foto real do mesmo produto exato; sem foto real, o produto não entra). No site, o `/amz/preco.js` atualiza a foto pela API quando confirma que é o mesmo produto.
+- **Shopee, comissão:** entre produtos igualmente bons para o leitor, dar destaque aos de comissão 8% ou mais (`commissionRate` da API), principalmente entre R$ 100 e R$ 500. Nunca recomendar produto pior só pela comissão.
+- **Links novos da Shopee** com `subIds` `["reviewprodutos"]` no `generateShortLink`, para saber de onde veio a venda.

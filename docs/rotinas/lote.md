@@ -125,3 +125,10 @@ Termine sempre com **Pendências do dono**: a lista de `docs/PENDENCIAS-DONO.md`
 ## Manutenção da fila
 
 Quando restarem menos de 40 temas `pending` de review ou comparativo, gere mais 100 (metade `review`, metade `comparativo` de 2 ou 3 produtos, sem `lista`) seguindo o formato do arquivo e a taxonomia de `src/data/categorias.json` (mistura de reviews, comparativos e listas; metade fundo de funil, metade topo/meio com `problema` preenchido) e inclua no PR da rodada.
+
+
+## Fotos e comissão (decisões do dono, 05/12/2026)
+
+- **Fotos dos produtos vêm da API:** na Amazon, a imagem oficial do ASIN; na Shopee, o `imageUrl` da API de Afiliados. Se a API não trouxer foto, seguir como antes (foto real do mesmo produto exato; sem foto real, o produto não entra). No site, o `/amz/preco.js` atualiza a foto pela API quando confirma que é o mesmo produto.
+- **Shopee, comissão:** entre produtos igualmente bons para o leitor, dar destaque aos de comissão 8% ou mais (`commissionRate` da API), principalmente entre R$ 100 e R$ 500. Nunca recomendar produto pior só pela comissão.
+- **Links novos da Shopee** com `subIds` `["reviewprodutos"]` no `generateShortLink`, para saber de onde veio a venda.
