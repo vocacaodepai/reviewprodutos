@@ -80,10 +80,10 @@ produtos:
     modelo: "Whey Turbo 907 g (refil)"
     loja: shopee
     shopee:
-      itemId: 44601253212
-      shopId: 1346435001
-      link: "https://s.shopee.com.br/2La98fzTu4"
-      loja: "Armazém Pura Saúde"
+      itemId: 15213995225
+      shopId: 371034450
+      link: "https://s.shopee.com.br/6An8Tpdw9R"
+      loja: "XTUNED LTDA LOJA 01"
     imagem:
       src: "https://cf.shopee.com.br/file/br-11134207-81z1k-mgwkg8a68wec5e"
       fonte: shopee

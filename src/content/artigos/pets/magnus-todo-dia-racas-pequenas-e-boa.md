@@ -25,10 +25,10 @@ produtos:
     modelo: "Todo Dia Cães Adultos Pequeno Porte"
     loja: shopee
     shopee:
-      itemId: 22692871459
-      shopId: 442964228
-      link: "https://s.shopee.com.br/4LKZ0zC4aL"
-      loja: "GP ECOMMERCE."
+      itemId: 47008168447
+      shopId: 602366201
+      link: "https://s.shopee.com.br/7Kz5ryZUmW"
+      loja: "Grand Magasin"
     imagem:
       src: "https://cf.shopee.com.br/file/br-11134207-7r98o-lsd1jiwr2ce399"
       fonte: shopee

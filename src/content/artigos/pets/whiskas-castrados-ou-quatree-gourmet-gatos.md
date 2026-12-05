@@ -75,10 +75,10 @@ produtos:
     modelo: "Gourmet Gatos Castrados Mix de Carnes"
     loja: shopee
     shopee:
-      itemId: 22297358735
-      shopId: 464043565
-      link: "https://s.shopee.com.br/LoKfe7GcR"
-      loja: "Portal Pet Agro"
+      itemId: 22494156676
+      shopId: 290073877
+      link: "https://s.shopee.com.br/7pvMSwsJIl"
+      loja: "mypetone"
     imagem:
       src: "https://cf.shopee.com.br/file/br-11134207-820ly-mlqbbbix8u86b8"
       fonte: shopee
