@@ -64,3 +64,13 @@ Termine o informe com **Pendências do dono** (lista de `docs/PENDENCIAS-DONO.md
 - **Fotos dos produtos vêm da API:** na Amazon, a imagem oficial do ASIN; na Shopee, o `imageUrl` da API de Afiliados. Se a API não trouxer foto, seguir como antes (foto real do mesmo produto exato; sem foto real, o produto não entra). No site, o `/amz/preco.js` atualiza a foto pela API quando confirma que é o mesmo produto.
 - **Shopee, comissão:** entre produtos igualmente bons para o leitor, dar destaque aos de comissão 8% ou mais (`commissionRate` da API), principalmente entre R$ 100 e R$ 500. Nunca recomendar produto pior só pela comissão.
 - **Links novos da Shopee** com `subIds` `["reviewprodutos"]` no `generateShortLink`, para saber de onde veio a venda.
+
+## APIs de produto: usar o máximo (decisão do dono, 06/12/2026; vale aqui desde 07/12)
+
+Regra completa em `/root/agencia-lirio-blogs/apis-de-produto.md` (KVM 8) e `/root/fábricadeblogs/apis-de-produto.md` (KVM 4). Resumo para esta rotina:
+- A API é a primeira fonte de cada produto; raspar página só para o que ela não entregar. Chaves só por ambiente (`/root/.config/apis/apis.env`), nunca em arquivo, log ou PR.
+- Shopee: ao achar um produto, guarde no JSON/artigo tudo o que o `productOfferV2` entrega (`price`, `priceMin/Max`, `priceDiscountRate`, `sales`, `ratingStar`, `shopName`, `shopType`, `commissionRate`, `imageUrl`) com a data da consulta. Use `sales` e `ratingStar` do anúncio no texto, dizendo que são do anúncio e podem somar versões.
+- Amazon: ficha técnica, marca, EAN, variações/voltagens, vendedor e disponibilidade vêm do `getItems`/`getVariations`. Nota e avaliações não vêm: não prometer nem inventar. Link só com a tag `reviewprodutos-20`.
+- Pautas: priorize pelo que vende. O relatório de vendas da Shopee (`/root/agencia-lirio-blogs/metricas/shopee/vendas-AAAAMMDD.md`, gerado por `/opt/amazon/vendas_shopee.py`) e `sales` da API alimentam a fila.
+- Casar o mesmo produto nas duas lojas por EAN, marca e modelo; botão nas duas só quando confirmado.
+- Preço sempre em faixa e com data; foto nunca gerada por IA.
