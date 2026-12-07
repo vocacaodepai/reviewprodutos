@@ -7948,7 +7948,9 @@
       ],
       "prioridade": 3,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "karcher-vcl-2-ou-mondial-ap-41",
+      "published_at": "2026-12-07"
     },
     {
       "id": "casa-e-jardim-comparativo-s026",
