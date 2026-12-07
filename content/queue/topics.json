@@ -14673,7 +14673,9 @@
       ],
       "prioridade": 3,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "bosch-gws-700-e-boa",
+      "published_at": "2026-12-07"
     },
     {
       "id": "casa-e-jardim-review-029",
