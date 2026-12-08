@@ -7779,7 +7779,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "consul-cwm09ab-e-boa",
+      "published_at": "2026-12-08"
     },
     {
       "id": "casa-e-jardim-review-s024",
