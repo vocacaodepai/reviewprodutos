@@ -38,11 +38,11 @@ fontes:
   - { nome: "TudoGostoso: Pão de queijo congelado na airfryer, tempo e temperatura", url: "https://www.tudogostoso.com.br/noticias/pao-de-queijo-congelado-na-airfryer-o-tempo-certo-e-temperatura-ideal-para-que-fique-crocante-por-fora-e-macio-por-dentro-a14678.htm" }
   - { nome: "Catraca Livre: O truque para fazer o pão de queijo mais fofinho na air fryer", url: "https://catracalivre.com.br/gastronomia/o-truque-para-fazer-o-pao-de-queijo-mais-fofinho-na-air-fryer-em-casa/" }
   - { nome: "Receiteria: Pão de queijo na air fryer", url: "https://www.receiteria.com.br/receita/pao-de-queijo-na-airfyer/" }
-  - { nome: "Review Produtos: Air fryer Philips Walita Série 3000", url: "https://reviewprodutos.com.br/reviews/air-fryer-philips-walita-serie-3000-vale-a-pena/" }
+  - { nome: "Review Produtos: Air fryer Philips Walita Duplo Cesto NA150", url: "https://reviewprodutos.com.br/reviews/air-fryer-philips-walita-duplo-cesto-na150-vale-a-pena/" }
 testadoFisicamente: false
 rascunho: false
 destaque: false
-relacionados: ["air-fryer-philips-walita-serie-3000-vale-a-pena", "air-fryer-mondial-afn-40-bi-4l-vale-a-pena", "melhor-air-fryer-familia-grande", "batata-rustica-na-air-fryer-receita"]
+relacionados: ["air-fryer-philips-walita-duplo-cesto-na150-vale-a-pena", "air-fryer-mondial-afn-40-bi-4l-vale-a-pena", "melhor-air-fryer-familia-grande", "batata-rustica-na-air-fryer-receita"]
 ---
 
 ## Resposta rápida
@@ -89,7 +89,7 @@ O congelado cru precisa assar de verdade. Já o pré-assado só esquenta, em cer
 
 Em lanche de pão de queijo, o que pesa é o espaço do cesto, não só a potência. Quanto maior o cesto, mais bolinhas cabem sem encostar umas nas outras. Para a família toda, o artigo sobre as [air fryers para família grande](/melhores/melhor-air-fryer-familia-grande/) mostra modelos que assam mais de uma vez só.
 
-Se você ainda vai escolher o aparelho, leia o [review da Philips Walita Série 3000](/reviews/air-fryer-philips-walita-serie-3000-vale-a-pena/), de controles analógicos, e o [review da Mondial AFN-40-BI](/reviews/air-fryer-mondial-afn-40-bi-4l-vale-a-pena/), mais simples, para ver qual combina com o seu uso. Quem já tem air fryer e quer outra receita rápida pode ver a [batata rústica na air fryer](/dicas/batata-rustica-na-air-fryer-receita/).
+Se você ainda vai escolher o aparelho, leia o [review da Philips Walita Duplo Cesto NA150](/reviews/air-fryer-philips-walita-duplo-cesto-na150-vale-a-pena/), que assa dois cestos ao mesmo tempo, e o [review da Mondial AFN-40-BI](/reviews/air-fryer-mondial-afn-40-bi-4l-vale-a-pena/), mais simples, para ver qual combina com o seu uso. Quem já tem air fryer e quer outra receita rápida pode ver a [batata rústica na air fryer](/dicas/batata-rustica-na-air-fryer-receita/).
 
 ## Para servir
 
