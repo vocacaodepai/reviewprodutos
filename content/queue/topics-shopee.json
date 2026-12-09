@@ -8318,7 +8318,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "colchao-castor-silver-star-air-ou-herval-sense-casal",
+      "published_at": "2026-12-09"
     },
     {
       "id": "saude-e-bem-estar-comparativo-s023",
