@@ -8409,7 +8409,7 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "skipped"
     },
     {
       "id": "bebes-e-criancas-comparativo-011",
@@ -11772,7 +11772,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "dr-browns-options-ou-mam-easy-start",
+      "published_at": "2026-12-10"
     },
     {
       "id": "bebes-e-criancas-comparativo-015",
@@ -16348,6 +16350,2135 @@
       "status": "published",
       "published_slug": "tramontina-solar-ou-eirilar-panela-de-pressao",
       "published_at": "2026-12-04"
+    },
+    {
+      "id": "tecnologia-comparativo-033",
+      "tipo": "comparativo",
+      "categoria": "tecnologia",
+      "subcategoria": "casa-inteligente",
+      "funil": "meio",
+      "titulo_sugerido": "Positivo Casa Inteligente Smart Plug Max ou Intelbras Izy EPW 311: qual vale mais a pena?",
+      "problema": "Desligar aparelhos à distância sem trocar a fiação",
+      "palavras_chave": [
+        "positivo casa inteligente smart plug max ou intelbras izy epw 311",
+        "positivo casa inteligente smart plug max vs intelbras izy epw 311",
+        "positivo casa inteligente smart plug max ou intelbras izy epw 311 qual é melhor",
+        "desligar aparelhos à distância sem trocar a fiação"
+      ],
+      "produtos_candidatos": [
+        "Positivo Casa Inteligente Smart Plug Max",
+        "Intelbras Izy EPW 311"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "tecnologia-comparativo-034",
+      "tipo": "comparativo",
+      "categoria": "tecnologia",
+      "subcategoria": "tvs-e-video",
+      "funil": "fundo",
+      "titulo_sugerido": "Fire TV Stick 4K ou Roku Streaming Stick 4K: qual vale mais a pena?",
+      "problema": "Deixar a TV antiga com aplicativos em 4K",
+      "palavras_chave": [
+        "fire tv stick 4k ou roku streaming stick 4k",
+        "fire tv stick 4k vs roku streaming stick 4k",
+        "fire tv stick 4k ou roku streaming stick 4k qual é melhor",
+        "deixar a tv antiga com aplicativos em 4k"
+      ],
+      "produtos_candidatos": [
+        "Fire TV Stick 4K",
+        "Roku Streaming Stick 4K"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "tecnologia-comparativo-035",
+      "tipo": "comparativo",
+      "categoria": "tecnologia",
+      "subcategoria": "games",
+      "funil": "meio",
+      "titulo_sugerido": "8BitDo Ultimate 2C ou GameSir Nova Lite: qual vale mais a pena?",
+      "problema": "Escolher um controle sem fio para PC sem gastar muito",
+      "palavras_chave": [
+        "8bitdo ultimate 2c ou gamesir nova lite",
+        "8bitdo ultimate 2c vs gamesir nova lite",
+        "8bitdo ultimate 2c ou gamesir nova lite qual é melhor",
+        "escolher um controle sem fio para pc sem gastar muito"
+      ],
+      "produtos_candidatos": [
+        "8BitDo Ultimate 2C",
+        "GameSir Nova Lite"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "tecnologia-comparativo-036",
+      "tipo": "comparativo",
+      "categoria": "tecnologia",
+      "subcategoria": "cameras-e-fotografia",
+      "funil": "fundo",
+      "titulo_sugerido": "Fujifilm Instax Mini 12 ou Kodak Mini Shot 3 Retro: qual vale mais a pena?",
+      "problema": "Ter foto impressa na hora em festas",
+      "palavras_chave": [
+        "fujifilm instax mini 12 ou kodak mini shot 3 retro",
+        "fujifilm instax mini 12 vs kodak mini shot 3 retro",
+        "fujifilm instax mini 12 ou kodak mini shot 3 retro qual é melhor",
+        "ter foto impressa na hora em festas"
+      ],
+      "produtos_candidatos": [
+        "Fujifilm Instax Mini 12",
+        "Kodak Mini Shot 3 Retro"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "tecnologia-comparativo-037",
+      "tipo": "comparativo",
+      "categoria": "tecnologia",
+      "subcategoria": "celulares-e-acessorios",
+      "funil": "meio",
+      "titulo_sugerido": "Anker PowerCore 10000 ou Baseus Adaman 10000mAh: qual vale mais a pena?",
+      "problema": "Não ficar sem bateria longe da tomada",
+      "palavras_chave": [
+        "anker powercore 10000 ou baseus adaman 10000mah",
+        "anker powercore 10000 vs baseus adaman 10000mah",
+        "anker powercore 10000 ou baseus adaman 10000mah qual é melhor",
+        "não ficar sem bateria longe da tomada"
+      ],
+      "produtos_candidatos": [
+        "Anker PowerCore 10000",
+        "Baseus Adaman 10000mAh"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "tecnologia-review-036",
+      "tipo": "review",
+      "categoria": "tecnologia",
+      "subcategoria": "casa-inteligente",
+      "funil": "meio",
+      "titulo_sugerido": "Intelbras iM3 C câmera Wi-Fi é bom? Review: vale a pena?",
+      "problema": "Acompanhar a casa pelo celular",
+      "palavras_chave": [
+        "intelbras im3 c câmera wi-fi é bom",
+        "intelbras im3 c câmera wi-fi vale a pena",
+        "review intelbras im3 c câmera wi-fi",
+        "acompanhar a casa pelo celular"
+      ],
+      "produtos_candidatos": [
+        "Intelbras iM3 C câmera Wi-Fi"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "tecnologia-review-037",
+      "tipo": "review",
+      "categoria": "tecnologia",
+      "subcategoria": "smartwatches-e-wearables",
+      "funil": "meio",
+      "titulo_sugerido": "Xiaomi Smart Band 9 Active é bom? Review: vale a pena?",
+      "problema": "Contar passos e sono sem relógio caro",
+      "palavras_chave": [
+        "xiaomi smart band 9 active é bom",
+        "xiaomi smart band 9 active vale a pena",
+        "review xiaomi smart band 9 active",
+        "contar passos e sono sem relógio caro"
+      ],
+      "produtos_candidatos": [
+        "Xiaomi Smart Band 9 Active"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-comparativo-030",
+      "tipo": "comparativo",
+      "categoria": "cozinha",
+      "subcategoria": "cafeteiras",
+      "funil": "fundo",
+      "titulo_sugerido": "Oster PrimaLatte ou Electrolux Experience ECM25: qual vale mais a pena?",
+      "problema": "Fazer café com leite em casa",
+      "palavras_chave": [
+        "oster primalatte ou electrolux experience ecm25",
+        "oster primalatte vs electrolux experience ecm25",
+        "oster primalatte ou electrolux experience ecm25 qual é melhor",
+        "fazer café com leite em casa"
+      ],
+      "produtos_candidatos": [
+        "Oster PrimaLatte",
+        "Electrolux Experience ECM25"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-comparativo-031",
+      "tipo": "comparativo",
+      "categoria": "cozinha",
+      "subcategoria": "panelas-e-frigideiras",
+      "funil": "meio",
+      "titulo_sugerido": "Rochedo Turbo pressão 4,5L ou Clock Rochedo Clássica 4,5L: qual vale mais a pena?",
+      "problema": "Cozinhar feijão rápido com segurança",
+      "palavras_chave": [
+        "rochedo turbo pressão 4,5l ou clock rochedo clássica 4,5l",
+        "rochedo turbo pressão 4,5l vs clock rochedo clássica 4,5l",
+        "rochedo turbo pressão 4,5l ou clock rochedo clássica 4,5l qual é melhor",
+        "cozinhar feijão rápido com segurança"
+      ],
+      "produtos_candidatos": [
+        "Rochedo Turbo pressão 4,5L",
+        "Clock Rochedo Clássica 4,5L"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-comparativo-032",
+      "tipo": "comparativo",
+      "categoria": "cozinha",
+      "subcategoria": "eletroportateis",
+      "funil": "fundo",
+      "titulo_sugerido": "Mondial Mixer M-08 ou Philips Walita Mixer Daily RI1600: qual vale mais a pena?",
+      "problema": "Bater sopas e vitaminas sem sujar o liquidificador",
+      "palavras_chave": [
+        "mondial mixer m-08 ou philips walita mixer daily ri1600",
+        "mondial mixer m-08 vs philips walita mixer daily ri1600",
+        "mondial mixer m-08 ou philips walita mixer daily ri1600 qual é melhor",
+        "bater sopas e vitaminas sem sujar o liquidificador"
+      ],
+      "produtos_candidatos": [
+        "Mondial Mixer M-08",
+        "Philips Walita Mixer Daily RI1600"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-comparativo-033",
+      "tipo": "comparativo",
+      "categoria": "cozinha",
+      "subcategoria": "eletroportateis",
+      "funil": "meio",
+      "titulo_sugerido": "Britânia Sanduicheira Press ou Mondial Master Press S-12: qual vale mais a pena?",
+      "problema": "Preparar lanche rápido no café da manhã",
+      "palavras_chave": [
+        "britânia sanduicheira press ou mondial master press s-12",
+        "britânia sanduicheira press vs mondial master press s-12",
+        "britânia sanduicheira press ou mondial master press s-12 qual é melhor",
+        "preparar lanche rápido no café da manhã"
+      ],
+      "produtos_candidatos": [
+        "Britânia Sanduicheira Press",
+        "Mondial Master Press S-12"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-comparativo-034",
+      "tipo": "comparativo",
+      "categoria": "cozinha",
+      "subcategoria": "utensilios",
+      "funil": "fundo",
+      "titulo_sugerido": "Electrolux potes herméticos ou Plasútil potes herméticos: qual vale mais a pena?",
+      "problema": "Guardar mantimentos sem entrada de umidade",
+      "palavras_chave": [
+        "electrolux potes herméticos ou plasútil potes herméticos",
+        "electrolux potes herméticos vs plasútil potes herméticos",
+        "electrolux potes herméticos ou plasútil potes herméticos qual é melhor",
+        "guardar mantimentos sem entrada de umidade"
+      ],
+      "produtos_candidatos": [
+        "Electrolux potes herméticos",
+        "Plasútil potes herméticos"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-comparativo-035",
+      "tipo": "comparativo",
+      "categoria": "cozinha",
+      "subcategoria": "purificadores-e-filtros",
+      "funil": "meio",
+      "titulo_sugerido": "Electrolux PE12 ou IBBL FR600: qual vale mais a pena?",
+      "problema": "Ter água gelada e filtrada sem galão",
+      "palavras_chave": [
+        "electrolux pe12 ou ibbl fr600",
+        "electrolux pe12 vs ibbl fr600",
+        "electrolux pe12 ou ibbl fr600 qual é melhor",
+        "ter água gelada e filtrada sem galão"
+      ],
+      "produtos_candidatos": [
+        "Electrolux PE12",
+        "IBBL FR600"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-review-032",
+      "tipo": "review",
+      "categoria": "cozinha",
+      "subcategoria": "eletroportateis",
+      "funil": "fundo",
+      "titulo_sugerido": "Mondial Panela de Arroz Pratic PE-02 é bom? Review: vale a pena?",
+      "problema": "Fazer arroz sem vigiar o fogão",
+      "palavras_chave": [
+        "mondial panela de arroz pratic pe-02 é bom",
+        "mondial panela de arroz pratic pe-02 vale a pena",
+        "review mondial panela de arroz pratic pe-02",
+        "fazer arroz sem vigiar o fogão"
+      ],
+      "produtos_candidatos": [
+        "Mondial Panela de Arroz Pratic PE-02"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-review-033",
+      "tipo": "review",
+      "categoria": "cozinha",
+      "subcategoria": "utensilios",
+      "funil": "meio",
+      "titulo_sugerido": "Garrafa térmica Stanley Classic 946 ml é bom? Review: vale a pena?",
+      "problema": "Manter o café quente o dia inteiro",
+      "palavras_chave": [
+        "garrafa térmica stanley classic 946 ml é bom",
+        "garrafa térmica stanley classic 946 ml vale a pena",
+        "review garrafa térmica stanley classic 946 ml",
+        "manter o café quente o dia inteiro"
+      ],
+      "produtos_candidatos": [
+        "Garrafa térmica Stanley Classic 946 ml"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-review-034",
+      "tipo": "review",
+      "categoria": "cozinha",
+      "subcategoria": "eletroportateis",
+      "funil": "fundo",
+      "titulo_sugerido": "Cadence Chaleira Elétrica Thermo One é bom? Review: vale a pena?",
+      "problema": "Ferver água rápido para chá e café",
+      "palavras_chave": [
+        "cadence chaleira elétrica thermo one é bom",
+        "cadence chaleira elétrica thermo one vale a pena",
+        "review cadence chaleira elétrica thermo one",
+        "ferver água rápido para chá e café"
+      ],
+      "produtos_candidatos": [
+        "Cadence Chaleira Elétrica Thermo One"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-review-035",
+      "tipo": "review",
+      "categoria": "cozinha",
+      "subcategoria": "liquidificadores-e-processadores",
+      "funil": "meio",
+      "titulo_sugerido": "Oster Blend 2 Go é bom? Review: vale a pena?",
+      "problema": "Fazer vitamina individual e levar no copo",
+      "palavras_chave": [
+        "oster blend 2 go é bom",
+        "oster blend 2 go vale a pena",
+        "review oster blend 2 go",
+        "fazer vitamina individual e levar no copo"
+      ],
+      "produtos_candidatos": [
+        "Oster Blend 2 Go"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-comparativo-030",
+      "tipo": "comparativo",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "limpeza",
+      "funil": "fundo",
+      "titulo_sugerido": "WAP Silent Speed ou Electrolux STK12: qual vale mais a pena?",
+      "problema": "Escolher um aspirador vertical para apartamento",
+      "palavras_chave": [
+        "wap silent speed ou electrolux stk12",
+        "wap silent speed vs electrolux stk12",
+        "wap silent speed ou electrolux stk12 qual é melhor",
+        "escolher um aspirador vertical para apartamento"
+      ],
+      "produtos_candidatos": [
+        "WAP Silent Speed",
+        "Electrolux STK12"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-comparativo-031",
+      "tipo": "comparativo",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "limpeza",
+      "funil": "meio",
+      "titulo_sugerido": "Mop Flash Limp giratório ou Mop Spray Flash Limp: qual vale mais a pena?",
+      "problema": "Passar pano sem torcer com a mão",
+      "palavras_chave": [
+        "mop flash limp giratório ou mop spray flash limp",
+        "mop flash limp giratório vs mop spray flash limp",
+        "mop flash limp giratório ou mop spray flash limp qual é melhor",
+        "passar pano sem torcer com a mão"
+      ],
+      "produtos_candidatos": [
+        "Mop Flash Limp giratório",
+        "Mop Spray Flash Limp"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-comparativo-032",
+      "tipo": "comparativo",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "climatizacao",
+      "funil": "fundo",
+      "titulo_sugerido": "Ventilador Arno X-Treme Force VD42 ou Ventilador Mondial Super Power VSP-40: qual vale mais a pena?",
+      "problema": "Dormir melhor no calor",
+      "palavras_chave": [
+        "ventilador arno x-treme force vd42 ou ventilador mondial super power vsp-40",
+        "ventilador arno x-treme force vd42 vs ventilador mondial super power vsp-40",
+        "ventilador arno x-treme force vd42 ou ventilador mondial super power vsp-40 qual é melhor",
+        "dormir melhor no calor"
+      ],
+      "produtos_candidatos": [
+        "Ventilador Arno X-Treme Force VD42",
+        "Ventilador Mondial Super Power VSP-40"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-comparativo-033",
+      "tipo": "comparativo",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "ferramentas",
+      "funil": "meio",
+      "titulo_sugerido": "Bosch GSB 450 RE ou Black+Decker HD500: qual vale mais a pena?",
+      "problema": "Escolher a primeira furadeira de casa",
+      "palavras_chave": [
+        "bosch gsb 450 re ou black+decker hd500",
+        "bosch gsb 450 re vs black+decker hd500",
+        "bosch gsb 450 re ou black+decker hd500 qual é melhor",
+        "escolher a primeira furadeira de casa"
+      ],
+      "produtos_candidatos": [
+        "Bosch GSB 450 RE",
+        "Black+Decker HD500"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-comparativo-034",
+      "tipo": "comparativo",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "jardinagem",
+      "funil": "fundo",
+      "titulo_sugerido": "Tramontina mangueira flex 20 m ou Mangueira mágica expansível Western: qual vale mais a pena?",
+      "problema": "Regar o quintal sem mangueira torcida",
+      "palavras_chave": [
+        "tramontina mangueira flex 20 m ou mangueira mágica expansível western",
+        "tramontina mangueira flex 20 m vs mangueira mágica expansível western",
+        "tramontina mangueira flex 20 m ou mangueira mágica expansível western qual é melhor",
+        "regar o quintal sem mangueira torcida"
+      ],
+      "produtos_candidatos": [
+        "Tramontina mangueira flex 20 m",
+        "Mangueira mágica expansível Western"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-comparativo-035",
+      "tipo": "comparativo",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "iluminacao",
+      "funil": "meio",
+      "titulo_sugerido": "Positivo Smart Lâmpada Wi-Fi ou Intelbras Izy EWS 410: qual vale mais a pena?",
+      "problema": "Controlar a luz pelo celular",
+      "palavras_chave": [
+        "positivo smart lâmpada wi-fi ou intelbras izy ews 410",
+        "positivo smart lâmpada wi-fi vs intelbras izy ews 410",
+        "positivo smart lâmpada wi-fi ou intelbras izy ews 410 qual é melhor",
+        "controlar a luz pelo celular"
+      ],
+      "produtos_candidatos": [
+        "Positivo Smart Lâmpada Wi-Fi",
+        "Intelbras Izy EWS 410"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-review-031",
+      "tipo": "review",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "limpeza",
+      "funil": "fundo",
+      "titulo_sugerido": "WAP lavadora Ousada Plus 2200 é bom? Review: vale a pena?",
+      "problema": "Lavar carro e calçada gastando menos tempo",
+      "palavras_chave": [
+        "wap lavadora ousada plus 2200 é bom",
+        "wap lavadora ousada plus 2200 vale a pena",
+        "review wap lavadora ousada plus 2200",
+        "lavar carro e calçada gastando menos tempo"
+      ],
+      "produtos_candidatos": [
+        "WAP lavadora Ousada Plus 2200"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-review-032",
+      "tipo": "review",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "organizacao",
+      "funil": "meio",
+      "titulo_sugerido": "Organizador de armário Ordene é bom? Review: vale a pena?",
+      "problema": "Aproveitar melhor o espaço da cozinha",
+      "palavras_chave": [
+        "organizador de armário ordene é bom",
+        "organizador de armário ordene vale a pena",
+        "review organizador de armário ordene",
+        "aproveitar melhor o espaço da cozinha"
+      ],
+      "produtos_candidatos": [
+        "Organizador de armário Ordene"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-review-033",
+      "tipo": "review",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "climatizacao",
+      "funil": "fundo",
+      "titulo_sugerido": "Desumidificador Relaxmedic Dry Air é bom? Review: vale a pena?",
+      "problema": "Reduzir mofo em armário e quarto fechado",
+      "palavras_chave": [
+        "desumidificador relaxmedic dry air é bom",
+        "desumidificador relaxmedic dry air vale a pena",
+        "review desumidificador relaxmedic dry air",
+        "reduzir mofo em armário e quarto fechado"
+      ],
+      "produtos_candidatos": [
+        "Desumidificador Relaxmedic Dry Air"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-review-034",
+      "tipo": "review",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "ferramentas",
+      "funil": "meio",
+      "titulo_sugerido": "Parafusadeira Bosch Go 3 é bom? Review: vale a pena?",
+      "problema": "Montar móveis sem cansar o pulso",
+      "palavras_chave": [
+        "parafusadeira bosch go 3 é bom",
+        "parafusadeira bosch go 3 vale a pena",
+        "review parafusadeira bosch go 3",
+        "montar móveis sem cansar o pulso"
+      ],
+      "produtos_candidatos": [
+        "Parafusadeira Bosch Go 3"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "beleza-e-cuidados-pessoais-comparativo-029",
+      "tipo": "comparativo",
+      "categoria": "beleza-e-cuidados-pessoais",
+      "subcategoria": "cabelo",
+      "funil": "fundo",
+      "titulo_sugerido": "Secador Taiff Style 2000W ou Secador Gama Italy Eleganza: qual vale mais a pena?",
+      "problema": "Secar o cabelo mais rápido em casa",
+      "palavras_chave": [
+        "secador taiff style 2000w ou secador gama italy eleganza",
+        "secador taiff style 2000w vs secador gama italy eleganza",
+        "secador taiff style 2000w ou secador gama italy eleganza qual é melhor",
+        "secar o cabelo mais rápido em casa"
+      ],
+      "produtos_candidatos": [
+        "Secador Taiff Style 2000W",
+        "Secador Gama Italy Eleganza"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "beleza-e-cuidados-pessoais-comparativo-030",
+      "tipo": "comparativo",
+      "categoria": "beleza-e-cuidados-pessoais",
+      "subcategoria": "cabelo",
+      "funil": "meio",
+      "titulo_sugerido": "Chapinha Mondial Golden Rose ou Chapinha Philips StraightCare BHS378: qual vale mais a pena?",
+      "problema": "Alisar sem exagerar na temperatura",
+      "palavras_chave": [
+        "chapinha mondial golden rose ou chapinha philips straightcare bhs378",
+        "chapinha mondial golden rose vs chapinha philips straightcare bhs378",
+        "chapinha mondial golden rose ou chapinha philips straightcare bhs378 qual é melhor",
+        "alisar sem exagerar na temperatura"
+      ],
+      "produtos_candidatos": [
+        "Chapinha Mondial Golden Rose",
+        "Chapinha Philips StraightCare BHS378"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "beleza-e-cuidados-pessoais-comparativo-031",
+      "tipo": "comparativo",
+      "categoria": "beleza-e-cuidados-pessoais",
+      "subcategoria": "barbear-e-depilacao",
+      "funil": "fundo",
+      "titulo_sugerido": "Philips OneBlade QP1424 ou Philips Multigroom MG3711: qual vale mais a pena?",
+      "problema": "Aparar barba sem irritar a pele",
+      "palavras_chave": [
+        "philips oneblade qp1424 ou philips multigroom mg3711",
+        "philips oneblade qp1424 vs philips multigroom mg3711",
+        "philips oneblade qp1424 ou philips multigroom mg3711 qual é melhor",
+        "aparar barba sem irritar a pele"
+      ],
+      "produtos_candidatos": [
+        "Philips OneBlade QP1424",
+        "Philips Multigroom MG3711"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "beleza-e-cuidados-pessoais-comparativo-032",
+      "tipo": "comparativo",
+      "categoria": "beleza-e-cuidados-pessoais",
+      "subcategoria": "pele-e-skincare",
+      "funil": "meio",
+      "titulo_sugerido": "La Roche-Posay Anthelios Airlicium ou Vichy Capital Soleil Purify: qual vale mais a pena?",
+      "problema": "Escolher protetor facial para pele oleosa",
+      "palavras_chave": [
+        "la roche-posay anthelios airlicium ou vichy capital soleil purify",
+        "la roche-posay anthelios airlicium vs vichy capital soleil purify",
+        "la roche-posay anthelios airlicium ou vichy capital soleil purify qual é melhor",
+        "escolher protetor facial para pele oleosa"
+      ],
+      "produtos_candidatos": [
+        "La Roche-Posay Anthelios Airlicium",
+        "Vichy Capital Soleil Purify"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "beleza-e-cuidados-pessoais-comparativo-033",
+      "tipo": "comparativo",
+      "categoria": "beleza-e-cuidados-pessoais",
+      "subcategoria": "pele-e-skincare",
+      "funil": "fundo",
+      "titulo_sugerido": "CeraVe Loção Hidratante ou Cetaphil Loção Hidratante: qual vale mais a pena?",
+      "problema": "Cuidar de pele seca no corpo",
+      "palavras_chave": [
+        "cerave loção hidratante ou cetaphil loção hidratante",
+        "cerave loção hidratante vs cetaphil loção hidratante",
+        "cerave loção hidratante ou cetaphil loção hidratante qual é melhor",
+        "cuidar de pele seca no corpo"
+      ],
+      "produtos_candidatos": [
+        "CeraVe Loção Hidratante",
+        "Cetaphil Loção Hidratante"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "beleza-e-cuidados-pessoais-review-030",
+      "tipo": "review",
+      "categoria": "beleza-e-cuidados-pessoais",
+      "subcategoria": "cabelo",
+      "funil": "meio",
+      "titulo_sugerido": "Escova secadora Mondial Golden Rose ES-04 é bom? Review: vale a pena?",
+      "problema": "Secar e modelar numa só passada",
+      "palavras_chave": [
+        "escova secadora mondial golden rose es-04 é bom",
+        "escova secadora mondial golden rose es-04 vale a pena",
+        "review escova secadora mondial golden rose es-04",
+        "secar e modelar numa só passada"
+      ],
+      "produtos_candidatos": [
+        "Escova secadora Mondial Golden Rose ES-04"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "beleza-e-cuidados-pessoais-review-031",
+      "tipo": "review",
+      "categoria": "beleza-e-cuidados-pessoais",
+      "subcategoria": "unhas-e-maos",
+      "funil": "fundo",
+      "titulo_sugerido": "Cabine de unha Sun X5 Plus é bom? Review: vale a pena?",
+      "problema": "Secar esmalte em gel em casa",
+      "palavras_chave": [
+        "cabine de unha sun x5 plus é bom",
+        "cabine de unha sun x5 plus vale a pena",
+        "review cabine de unha sun x5 plus",
+        "secar esmalte em gel em casa"
+      ],
+      "produtos_candidatos": [
+        "Cabine de unha Sun X5 Plus"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "beleza-e-cuidados-pessoais-review-032",
+      "tipo": "review",
+      "categoria": "beleza-e-cuidados-pessoais",
+      "subcategoria": "barbear-e-depilacao",
+      "funil": "meio",
+      "titulo_sugerido": "Aparador de pelos Wahl Color Pro é bom? Review: vale a pena?",
+      "problema": "Cortar o cabelo da família em casa",
+      "palavras_chave": [
+        "aparador de pelos wahl color pro é bom",
+        "aparador de pelos wahl color pro vale a pena",
+        "review aparador de pelos wahl color pro",
+        "cortar o cabelo da família em casa"
+      ],
+      "produtos_candidatos": [
+        "Aparador de pelos Wahl Color Pro"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "beleza-e-cuidados-pessoais-review-033",
+      "tipo": "review",
+      "categoria": "beleza-e-cuidados-pessoais",
+      "subcategoria": "perfumes",
+      "funil": "fundo",
+      "titulo_sugerido": "Natura Kaiak Clássico é bom? Review: vale a pena?",
+      "problema": "Escolher um perfume para uso diário",
+      "palavras_chave": [
+        "natura kaiak clássico é bom",
+        "natura kaiak clássico vale a pena",
+        "review natura kaiak clássico",
+        "escolher um perfume para uso diário"
+      ],
+      "produtos_candidatos": [
+        "Natura Kaiak Clássico"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "saude-e-bem-estar-comparativo-022",
+      "tipo": "comparativo",
+      "categoria": "saude-e-bem-estar",
+      "subcategoria": "higiene-bucal",
+      "funil": "meio",
+      "titulo_sugerido": "Waterpik Cordless Express ou Oral-B Water Flosser Advanced: qual vale mais a pena?",
+      "problema": "Escolher um irrigador oral sem fio",
+      "palavras_chave": [
+        "waterpik cordless express ou oral-b water flosser advanced",
+        "waterpik cordless express vs oral-b water flosser advanced",
+        "waterpik cordless express ou oral-b water flosser advanced qual é melhor",
+        "escolher um irrigador oral sem fio"
+      ],
+      "produtos_candidatos": [
+        "Waterpik Cordless Express",
+        "Oral-B Water Flosser Advanced"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "saude-e-bem-estar-comparativo-023",
+      "tipo": "comparativo",
+      "categoria": "saude-e-bem-estar",
+      "subcategoria": "sono-e-descanso",
+      "funil": "fundo",
+      "titulo_sugerido": "Travesseiro Altenburg Suporte Firme ou Travesseiro Duoflex Látex Natural: qual vale mais a pena?",
+      "problema": "Acordar sem dor no pescoço",
+      "palavras_chave": [
+        "travesseiro altenburg suporte firme ou travesseiro duoflex látex natural",
+        "travesseiro altenburg suporte firme vs travesseiro duoflex látex natural",
+        "travesseiro altenburg suporte firme ou travesseiro duoflex látex natural qual é melhor",
+        "acordar sem dor no pescoço"
+      ],
+      "produtos_candidatos": [
+        "Travesseiro Altenburg Suporte Firme",
+        "Travesseiro Duoflex Látex Natural"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "saude-e-bem-estar-comparativo-024",
+      "tipo": "comparativo",
+      "categoria": "saude-e-bem-estar",
+      "subcategoria": "dor-e-postura",
+      "funil": "meio",
+      "titulo_sugerido": "Bolsa térmica elétrica Mercur ou Almofada térmica G-Tech: qual vale mais a pena?",
+      "problema": "Aliviar tensão com calor em casa",
+      "palavras_chave": [
+        "bolsa térmica elétrica mercur ou almofada térmica g-tech",
+        "bolsa térmica elétrica mercur vs almofada térmica g-tech",
+        "bolsa térmica elétrica mercur ou almofada térmica g-tech qual é melhor",
+        "aliviar tensão com calor em casa"
+      ],
+      "produtos_candidatos": [
+        "Bolsa térmica elétrica Mercur",
+        "Almofada térmica G-Tech"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "saude-e-bem-estar-review-023",
+      "tipo": "review",
+      "categoria": "saude-e-bem-estar",
+      "subcategoria": "massagem-e-relaxamento",
+      "funil": "fundo",
+      "titulo_sugerido": "Massageador de pés Relaxmedic Foot Relax é bom? Review: vale a pena?",
+      "problema": "Relaxar os pés depois do dia em pé",
+      "palavras_chave": [
+        "massageador de pés relaxmedic foot relax é bom",
+        "massageador de pés relaxmedic foot relax vale a pena",
+        "review massageador de pés relaxmedic foot relax",
+        "relaxar os pés depois do dia em pé"
+      ],
+      "produtos_candidatos": [
+        "Massageador de pés Relaxmedic Foot Relax"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "saude-e-bem-estar-review-024",
+      "tipo": "review",
+      "categoria": "saude-e-bem-estar",
+      "subcategoria": "monitoramento-de-saude",
+      "funil": "meio",
+      "titulo_sugerido": "Monitor de pressão G-Tech BSP11 é bom? Review: vale a pena?",
+      "problema": "Acompanhar a pressão em casa",
+      "palavras_chave": [
+        "monitor de pressão g-tech bsp11 é bom",
+        "monitor de pressão g-tech bsp11 vale a pena",
+        "review monitor de pressão g-tech bsp11",
+        "acompanhar a pressão em casa"
+      ],
+      "produtos_candidatos": [
+        "Monitor de pressão G-Tech BSP11"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "saude-e-bem-estar-review-025",
+      "tipo": "review",
+      "categoria": "saude-e-bem-estar",
+      "subcategoria": "primeiros-socorros",
+      "funil": "fundo",
+      "titulo_sugerido": "Nebulizador G-Tech Nebcom V é bom? Review: vale a pena?",
+      "problema": "Ter inalador em casa para a família",
+      "palavras_chave": [
+        "nebulizador g-tech nebcom v é bom",
+        "nebulizador g-tech nebcom v vale a pena",
+        "review nebulizador g-tech nebcom v",
+        "ter inalador em casa para a família"
+      ],
+      "produtos_candidatos": [
+        "Nebulizador G-Tech Nebcom V"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "pets-comparativo-030",
+      "tipo": "comparativo",
+      "categoria": "pets",
+      "subcategoria": "alimentacao-e-comedouros",
+      "funil": "meio",
+      "titulo_sugerido": "Ração Golden Gatos Castrados ou Ração GranPlus Gatos Castrados: qual vale mais a pena?",
+      "problema": "Escolher ração para gato castrado",
+      "palavras_chave": [
+        "ração golden gatos castrados ou ração granplus gatos castrados",
+        "ração golden gatos castrados vs ração granplus gatos castrados",
+        "ração golden gatos castrados ou ração granplus gatos castrados qual é melhor",
+        "escolher ração para gato castrado"
+      ],
+      "produtos_candidatos": [
+        "Ração Golden Gatos Castrados",
+        "Ração GranPlus Gatos Castrados"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "pets-comparativo-031",
+      "tipo": "comparativo",
+      "categoria": "pets",
+      "subcategoria": "alimentacao-e-comedouros",
+      "funil": "fundo",
+      "titulo_sugerido": "Ração Premier Raças Pequenas Adultos ou Ração Golden Mini Bits Adultos: qual vale mais a pena?",
+      "problema": "Escolher ração para cão pequeno",
+      "palavras_chave": [
+        "ração premier raças pequenas adultos ou ração golden mini bits adultos",
+        "ração premier raças pequenas adultos vs ração golden mini bits adultos",
+        "ração premier raças pequenas adultos ou ração golden mini bits adultos qual é melhor",
+        "escolher ração para cão pequeno"
+      ],
+      "produtos_candidatos": [
+        "Ração Premier Raças Pequenas Adultos",
+        "Ração Golden Mini Bits Adultos"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "pets-comparativo-032",
+      "tipo": "comparativo",
+      "categoria": "pets",
+      "subcategoria": "higiene-e-cuidados",
+      "funil": "meio",
+      "titulo_sugerido": "Areia Pipicat Classic ou Areia biodegradável Viva Verde: qual vale mais a pena?",
+      "problema": "Reduzir cheiro na caixa de areia",
+      "palavras_chave": [
+        "areia pipicat classic ou areia biodegradável viva verde",
+        "areia pipicat classic vs areia biodegradável viva verde",
+        "areia pipicat classic ou areia biodegradável viva verde qual é melhor",
+        "reduzir cheiro na caixa de areia"
+      ],
+      "produtos_candidatos": [
+        "Areia Pipicat Classic",
+        "Areia biodegradável Viva Verde"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "pets-comparativo-033",
+      "tipo": "comparativo",
+      "categoria": "pets",
+      "subcategoria": "higiene-e-cuidados",
+      "funil": "fundo",
+      "titulo_sugerido": "Tapete higiênico Chalesco ou Tapete higiênico Super Secão: qual vale mais a pena?",
+      "problema": "Ensinar o cachorro a usar o lugar certo",
+      "palavras_chave": [
+        "tapete higiênico chalesco ou tapete higiênico super secão",
+        "tapete higiênico chalesco vs tapete higiênico super secão",
+        "tapete higiênico chalesco ou tapete higiênico super secão qual é melhor",
+        "ensinar o cachorro a usar o lugar certo"
+      ],
+      "produtos_candidatos": [
+        "Tapete higiênico Chalesco",
+        "Tapete higiênico Super Secão"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "pets-review-030",
+      "tipo": "review",
+      "categoria": "pets",
+      "subcategoria": "alimentacao-e-comedouros",
+      "funil": "meio",
+      "titulo_sugerido": "Fonte bebedouro para gatos Petlon é bom? Review: vale a pena?",
+      "problema": "Fazer o gato beber mais água",
+      "palavras_chave": [
+        "fonte bebedouro para gatos petlon é bom",
+        "fonte bebedouro para gatos petlon vale a pena",
+        "review fonte bebedouro para gatos petlon",
+        "fazer o gato beber mais água"
+      ],
+      "produtos_candidatos": [
+        "Fonte bebedouro para gatos Petlon"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "pets-review-031",
+      "tipo": "review",
+      "categoria": "pets",
+      "subcategoria": "passeio-e-transporte",
+      "funil": "fundo",
+      "titulo_sugerido": "Caixa de transporte Furacão Pet nº 2 é bom? Review: vale a pena?",
+      "problema": "Levar o pet ao veterinário com segurança",
+      "palavras_chave": [
+        "caixa de transporte furacão pet nº 2 é bom",
+        "caixa de transporte furacão pet nº 2 vale a pena",
+        "review caixa de transporte furacão pet nº 2",
+        "levar o pet ao veterinário com segurança"
+      ],
+      "produtos_candidatos": [
+        "Caixa de transporte Furacão Pet nº 2"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "pets-review-032",
+      "tipo": "review",
+      "categoria": "pets",
+      "subcategoria": "caminhas-e-casinhas",
+      "funil": "fundo",
+      "titulo_sugerido": "Casinha plástica Furacão Pet nº 3 é bom? Review: vale a pena?",
+      "problema": "Abrigar o cachorro no quintal",
+      "palavras_chave": [
+        "casinha plástica furacão pet nº 3 é bom",
+        "casinha plástica furacão pet nº 3 vale a pena",
+        "review casinha plástica furacão pet nº 3",
+        "abrigar o cachorro no quintal"
+      ],
+      "produtos_candidatos": [
+        "Casinha plástica Furacão Pet nº 3"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "esportes-e-lazer-comparativo-028",
+      "tipo": "comparativo",
+      "categoria": "esportes-e-lazer",
+      "subcategoria": "fitness-e-musculacao",
+      "funil": "meio",
+      "titulo_sugerido": "Halteres emborrachados Kikos ou Kit de halteres ajustáveis Acte Sports: qual vale mais a pena?",
+      "problema": "Montar treino de força em casa",
+      "palavras_chave": [
+        "halteres emborrachados kikos ou kit de halteres ajustáveis acte sports",
+        "halteres emborrachados kikos vs kit de halteres ajustáveis acte sports",
+        "halteres emborrachados kikos ou kit de halteres ajustáveis acte sports qual é melhor",
+        "montar treino de força em casa"
+      ],
+      "produtos_candidatos": [
+        "Halteres emborrachados Kikos",
+        "Kit de halteres ajustáveis Acte Sports"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "esportes-e-lazer-comparativo-029",
+      "tipo": "comparativo",
+      "categoria": "esportes-e-lazer",
+      "subcategoria": "ciclismo",
+      "funil": "fundo",
+      "titulo_sugerido": "Capacete High One MTB ou Capacete Absolute Nero: qual vale mais a pena?",
+      "problema": "Escolher capacete para pedalar",
+      "palavras_chave": [
+        "capacete high one mtb ou capacete absolute nero",
+        "capacete high one mtb vs capacete absolute nero",
+        "capacete high one mtb ou capacete absolute nero qual é melhor",
+        "escolher capacete para pedalar"
+      ],
+      "produtos_candidatos": [
+        "Capacete High One MTB",
+        "Capacete Absolute Nero"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "esportes-e-lazer-comparativo-030",
+      "tipo": "comparativo",
+      "categoria": "esportes-e-lazer",
+      "subcategoria": "camping-e-aventura",
+      "funil": "meio",
+      "titulo_sugerido": "Barraca Nautika Indy 3 ou Barraca Mor para 3 pessoas: qual vale mais a pena?",
+      "problema": "Escolher a primeira barraca da família",
+      "palavras_chave": [
+        "barraca nautika indy 3 ou barraca mor para 3 pessoas",
+        "barraca nautika indy 3 vs barraca mor para 3 pessoas",
+        "barraca nautika indy 3 ou barraca mor para 3 pessoas qual é melhor",
+        "escolher a primeira barraca da família"
+      ],
+      "produtos_candidatos": [
+        "Barraca Nautika Indy 3",
+        "Barraca Mor para 3 pessoas"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "esportes-e-lazer-review-030",
+      "tipo": "review",
+      "categoria": "esportes-e-lazer",
+      "subcategoria": "yoga-e-pilates",
+      "funil": "fundo",
+      "titulo_sugerido": "Tapete de yoga Acte Sports TPE é bom? Review: vale a pena?",
+      "problema": "Treinar no chão sem escorregar",
+      "palavras_chave": [
+        "tapete de yoga acte sports tpe é bom",
+        "tapete de yoga acte sports tpe vale a pena",
+        "review tapete de yoga acte sports tpe",
+        "treinar no chão sem escorregar"
+      ],
+      "produtos_candidatos": [
+        "Tapete de yoga Acte Sports TPE"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "esportes-e-lazer-review-031",
+      "tipo": "review",
+      "categoria": "esportes-e-lazer",
+      "subcategoria": "piscina-e-praia",
+      "funil": "meio",
+      "titulo_sugerido": "Piscina Intex Easy Set 2.419 L é bom? Review: vale a pena?",
+      "problema": "Ter piscina no quintal no verão",
+      "palavras_chave": [
+        "piscina intex easy set 2.419 l é bom",
+        "piscina intex easy set 2.419 l vale a pena",
+        "review piscina intex easy set 2.419 l",
+        "ter piscina no quintal no verão"
+      ],
+      "produtos_candidatos": [
+        "Piscina Intex Easy Set 2.419 L"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "esportes-e-lazer-review-032",
+      "tipo": "review",
+      "categoria": "esportes-e-lazer",
+      "subcategoria": "corrida-e-caminhada",
+      "funil": "fundo",
+      "titulo_sugerido": "Tênis Olympikus Corre 4 é bom? Review: vale a pena?",
+      "problema": "Começar a correr com um tênis nacional",
+      "palavras_chave": [
+        "tênis olympikus corre 4 é bom",
+        "tênis olympikus corre 4 vale a pena",
+        "review tênis olympikus corre 4",
+        "começar a correr com um tênis nacional"
+      ],
+      "produtos_candidatos": [
+        "Tênis Olympikus Corre 4"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "esportes-e-lazer-review-033",
+      "tipo": "review",
+      "categoria": "esportes-e-lazer",
+      "subcategoria": "fitness-e-musculacao",
+      "funil": "meio",
+      "titulo_sugerido": "Bicicleta ergométrica Kikos KV3.1 é bom? Review: vale a pena?",
+      "problema": "Pedalar em casa em dia de chuva",
+      "palavras_chave": [
+        "bicicleta ergométrica kikos kv3.1 é bom",
+        "bicicleta ergométrica kikos kv3.1 vale a pena",
+        "review bicicleta ergométrica kikos kv3.1",
+        "pedalar em casa em dia de chuva"
+      ],
+      "produtos_candidatos": [
+        "Bicicleta ergométrica Kikos KV3.1"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "automotivo-comparativo-027",
+      "tipo": "comparativo",
+      "categoria": "automotivo",
+      "subcategoria": "eletronicos-automotivos",
+      "funil": "fundo",
+      "titulo_sugerido": "Câmera veicular 70mai A200 ou Câmera veicular 70mai M300: qual vale mais a pena?",
+      "problema": "Registrar o trajeto para casos de batida",
+      "palavras_chave": [
+        "câmera veicular 70mai a200 ou câmera veicular 70mai m300",
+        "câmera veicular 70mai a200 vs câmera veicular 70mai m300",
+        "câmera veicular 70mai a200 ou câmera veicular 70mai m300 qual é melhor",
+        "registrar o trajeto para casos de batida"
+      ],
+      "produtos_candidatos": [
+        "Câmera veicular 70mai A200",
+        "Câmera veicular 70mai M300"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "automotivo-comparativo-028",
+      "tipo": "comparativo",
+      "categoria": "automotivo",
+      "subcategoria": "limpeza-e-estetica",
+      "funil": "meio",
+      "titulo_sugerido": "Cera Vonixx Native ou Cera 3M Auto Brilho: qual vale mais a pena?",
+      "problema": "Proteger a pintura do carro",
+      "palavras_chave": [
+        "cera vonixx native ou cera 3m auto brilho",
+        "cera vonixx native vs cera 3m auto brilho",
+        "cera vonixx native ou cera 3m auto brilho qual é melhor",
+        "proteger a pintura do carro"
+      ],
+      "produtos_candidatos": [
+        "Cera Vonixx Native",
+        "Cera 3M Auto Brilho"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "automotivo-comparativo-029",
+      "tipo": "comparativo",
+      "categoria": "automotivo",
+      "subcategoria": "ferramentas-e-emergencia",
+      "funil": "fundo",
+      "titulo_sugerido": "Compressor portátil Schulz Air Plus 12V ou Compressor Xiaomi Portable Air Compressor 2: qual vale mais a pena?",
+      "problema": "Calibrar o pneu fora do posto",
+      "palavras_chave": [
+        "compressor portátil schulz air plus 12v ou compressor xiaomi portable air compressor 2",
+        "compressor portátil schulz air plus 12v vs compressor xiaomi portable air compressor 2",
+        "compressor portátil schulz air plus 12v ou compressor xiaomi portable air compressor 2 qual é melhor",
+        "calibrar o pneu fora do posto"
+      ],
+      "produtos_candidatos": [
+        "Compressor portátil Schulz Air Plus 12V",
+        "Compressor Xiaomi Portable Air Compressor 2"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "automotivo-review-029",
+      "tipo": "review",
+      "categoria": "automotivo",
+      "subcategoria": "acessorios-internos",
+      "funil": "meio",
+      "titulo_sugerido": "Suporte veicular Baseus magnético é bom? Review: vale a pena?",
+      "problema": "Usar o GPS sem segurar o celular",
+      "palavras_chave": [
+        "suporte veicular baseus magnético é bom",
+        "suporte veicular baseus magnético vale a pena",
+        "review suporte veicular baseus magnético",
+        "usar o gps sem segurar o celular"
+      ],
+      "produtos_candidatos": [
+        "Suporte veicular Baseus magnético"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "automotivo-review-030",
+      "tipo": "review",
+      "categoria": "automotivo",
+      "subcategoria": "motos",
+      "funil": "fundo",
+      "titulo_sugerido": "Capacete Pro Tork Evolution G8 é bom? Review: vale a pena?",
+      "problema": "Escolher capacete para o dia a dia de moto",
+      "palavras_chave": [
+        "capacete pro tork evolution g8 é bom",
+        "capacete pro tork evolution g8 vale a pena",
+        "review capacete pro tork evolution g8",
+        "escolher capacete para o dia a dia de moto"
+      ],
+      "produtos_candidatos": [
+        "Capacete Pro Tork Evolution G8"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "automotivo-review-031",
+      "tipo": "review",
+      "categoria": "automotivo",
+      "subcategoria": "limpeza-e-estetica",
+      "funil": "meio",
+      "titulo_sugerido": "Aspirador automotivo WAP 12V é bom? Review: vale a pena?",
+      "problema": "Tirar areia e farelo do carro",
+      "palavras_chave": [
+        "aspirador automotivo wap 12v é bom",
+        "aspirador automotivo wap 12v vale a pena",
+        "review aspirador automotivo wap 12v",
+        "tirar areia e farelo do carro"
+      ],
+      "produtos_candidatos": [
+        "Aspirador automotivo WAP 12V"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "escritorio-e-estudos-comparativo-030",
+      "tipo": "comparativo",
+      "categoria": "escritorio-e-estudos",
+      "subcategoria": "cadeiras-e-mesas",
+      "funil": "fundo",
+      "titulo_sugerido": "Cadeira ThunderX3 EAZE ou Cadeira Elements Vertta: qual vale mais a pena?",
+      "problema": "Trabalhar sentado com mais conforto",
+      "palavras_chave": [
+        "cadeira thunderx3 eaze ou cadeira elements vertta",
+        "cadeira thunderx3 eaze vs cadeira elements vertta",
+        "cadeira thunderx3 eaze ou cadeira elements vertta qual é melhor",
+        "trabalhar sentado com mais conforto"
+      ],
+      "produtos_candidatos": [
+        "Cadeira ThunderX3 EAZE",
+        "Cadeira Elements Vertta"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "escritorio-e-estudos-comparativo-031",
+      "tipo": "comparativo",
+      "categoria": "escritorio-e-estudos",
+      "subcategoria": "monitores",
+      "funil": "meio",
+      "titulo_sugerido": "LG 24MS500 ou Samsung Essential S3 24: qual vale mais a pena?",
+      "problema": "Escolher monitor de 24 polegadas para home office",
+      "palavras_chave": [
+        "lg 24ms500 ou samsung essential s3 24",
+        "lg 24ms500 vs samsung essential s3 24",
+        "lg 24ms500 ou samsung essential s3 24 qual é melhor",
+        "escolher monitor de 24 polegadas para home office"
+      ],
+      "produtos_candidatos": [
+        "LG 24MS500",
+        "Samsung Essential S3 24"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "escritorio-e-estudos-comparativo-032",
+      "tipo": "comparativo",
+      "categoria": "escritorio-e-estudos",
+      "subcategoria": "teclados-e-mouses",
+      "funil": "fundo",
+      "titulo_sugerido": "Logitech MK270 ou Logitech MK235: qual vale mais a pena?",
+      "problema": "Trocar teclado e mouse sem fio gastando pouco",
+      "palavras_chave": [
+        "logitech mk270 ou logitech mk235",
+        "logitech mk270 vs logitech mk235",
+        "logitech mk270 ou logitech mk235 qual é melhor",
+        "trocar teclado e mouse sem fio gastando pouco"
+      ],
+      "produtos_candidatos": [
+        "Logitech MK270",
+        "Logitech MK235"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "escritorio-e-estudos-comparativo-033",
+      "tipo": "comparativo",
+      "categoria": "escritorio-e-estudos",
+      "subcategoria": "impressoras-e-suprimentos",
+      "funil": "meio",
+      "titulo_sugerido": "Epson EcoTank L3250 ou HP Smart Tank 581: qual vale mais a pena?",
+      "problema": "Imprimir muito sem gastar com cartucho",
+      "palavras_chave": [
+        "epson ecotank l3250 ou hp smart tank 581",
+        "epson ecotank l3250 vs hp smart tank 581",
+        "epson ecotank l3250 ou hp smart tank 581 qual é melhor",
+        "imprimir muito sem gastar com cartucho"
+      ],
+      "produtos_candidatos": [
+        "Epson EcoTank L3250",
+        "HP Smart Tank 581"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "escritorio-e-estudos-review-030",
+      "tipo": "review",
+      "categoria": "escritorio-e-estudos",
+      "subcategoria": "iluminacao-e-ergonomia",
+      "funil": "fundo",
+      "titulo_sugerido": "Suporte articulado ELG F80N é bom? Review: vale a pena?",
+      "problema": "Colocar o monitor na altura dos olhos",
+      "palavras_chave": [
+        "suporte articulado elg f80n é bom",
+        "suporte articulado elg f80n vale a pena",
+        "review suporte articulado elg f80n",
+        "colocar o monitor na altura dos olhos"
+      ],
+      "produtos_candidatos": [
+        "Suporte articulado ELG F80N"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "escritorio-e-estudos-review-031",
+      "tipo": "review",
+      "categoria": "escritorio-e-estudos",
+      "subcategoria": "papelaria-e-organizacao",
+      "funil": "meio",
+      "titulo_sugerido": "Rotuladora Brother PT-70 é bom? Review: vale a pena?",
+      "problema": "Identificar caixas e pastas",
+      "palavras_chave": [
+        "rotuladora brother pt-70 é bom",
+        "rotuladora brother pt-70 vale a pena",
+        "review rotuladora brother pt-70",
+        "identificar caixas e pastas"
+      ],
+      "produtos_candidatos": [
+        "Rotuladora Brother PT-70"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "escritorio-e-estudos-review-032",
+      "tipo": "review",
+      "categoria": "escritorio-e-estudos",
+      "subcategoria": "iluminacao-e-ergonomia",
+      "funil": "fundo",
+      "titulo_sugerido": "Luminária de mesa Taschibra TLM é bom? Review: vale a pena?",
+      "problema": "Estudar à noite sem cansar a vista",
+      "palavras_chave": [
+        "luminária de mesa taschibra tlm é bom",
+        "luminária de mesa taschibra tlm vale a pena",
+        "review luminária de mesa taschibra tlm",
+        "estudar à noite sem cansar a vista"
+      ],
+      "produtos_candidatos": [
+        "Luminária de mesa Taschibra TLM"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "moda-e-acessorios-comparativo-023",
+      "tipo": "comparativo",
+      "categoria": "moda-e-acessorios",
+      "subcategoria": "malas-e-viagem",
+      "funil": "meio",
+      "titulo_sugerido": "Mala de bordo Samsonite Evo ou Mala de bordo American Tourister Curio: qual vale mais a pena?",
+      "problema": "Viajar só com bagagem de mão",
+      "palavras_chave": [
+        "mala de bordo samsonite evo ou mala de bordo american tourister curio",
+        "mala de bordo samsonite evo vs mala de bordo american tourister curio",
+        "mala de bordo samsonite evo ou mala de bordo american tourister curio qual é melhor",
+        "viajar só com bagagem de mão"
+      ],
+      "produtos_candidatos": [
+        "Mala de bordo Samsonite Evo",
+        "Mala de bordo American Tourister Curio"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "moda-e-acessorios-comparativo-024",
+      "tipo": "comparativo",
+      "categoria": "moda-e-acessorios",
+      "subcategoria": "mochilas-e-bolsas",
+      "funil": "fundo",
+      "titulo_sugerido": "Mochila Swissland para notebook ou Mochila Samsonite Ikonn: qual vale mais a pena?",
+      "problema": "Carregar notebook sem machucar os ombros",
+      "palavras_chave": [
+        "mochila swissland para notebook ou mochila samsonite ikonn",
+        "mochila swissland para notebook vs mochila samsonite ikonn",
+        "mochila swissland para notebook ou mochila samsonite ikonn qual é melhor",
+        "carregar notebook sem machucar os ombros"
+      ],
+      "produtos_candidatos": [
+        "Mochila Swissland para notebook",
+        "Mochila Samsonite Ikonn"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "moda-e-acessorios-comparativo-025",
+      "tipo": "comparativo",
+      "categoria": "moda-e-acessorios",
+      "subcategoria": "relogios-e-oculos",
+      "funil": "meio",
+      "titulo_sugerido": "Relógio Casio F-91W ou Relógio Casio A158: qual vale mais a pena?",
+      "problema": "Ter um relógio simples e resistente",
+      "palavras_chave": [
+        "relógio casio f-91w ou relógio casio a158",
+        "relógio casio f-91w vs relógio casio a158",
+        "relógio casio f-91w ou relógio casio a158 qual é melhor",
+        "ter um relógio simples e resistente"
+      ],
+      "produtos_candidatos": [
+        "Relógio Casio F-91W",
+        "Relógio Casio A158"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "moda-e-acessorios-review-025",
+      "tipo": "review",
+      "categoria": "moda-e-acessorios",
+      "subcategoria": "mochilas-e-bolsas",
+      "funil": "meio",
+      "titulo_sugerido": "Mochila térmica Jacki Design é bom? Review: vale a pena?",
+      "problema": "Levar marmita para o trabalho",
+      "palavras_chave": [
+        "mochila térmica jacki design é bom",
+        "mochila térmica jacki design vale a pena",
+        "review mochila térmica jacki design",
+        "levar marmita para o trabalho"
+      ],
+      "produtos_candidatos": [
+        "Mochila térmica Jacki Design"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "bebes-e-criancas-comparativo-017",
+      "tipo": "comparativo",
+      "categoria": "bebes-e-criancas",
+      "subcategoria": "higiene-e-banho",
+      "funil": "fundo",
+      "titulo_sugerido": "Pomada Bepantol Baby ou Pomada Hipoglós Amêndoas: qual vale mais a pena?",
+      "problema": "Prevenir assadura na troca de fraldas",
+      "palavras_chave": [
+        "pomada bepantol baby ou pomada hipoglós amêndoas",
+        "pomada bepantol baby vs pomada hipoglós amêndoas",
+        "pomada bepantol baby ou pomada hipoglós amêndoas qual é melhor",
+        "prevenir assadura na troca de fraldas"
+      ],
+      "produtos_candidatos": [
+        "Pomada Bepantol Baby",
+        "Pomada Hipoglós Amêndoas"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "bebes-e-criancas-review-020",
+      "tipo": "review",
+      "categoria": "bebes-e-criancas",
+      "subcategoria": "brinquedos",
+      "funil": "meio",
+      "titulo_sugerido": "LEGO Duplo 10913 é bom? Review: vale a pena?",
+      "problema": "Presentear criança pequena com blocos",
+      "palavras_chave": [
+        "lego duplo 10913 é bom",
+        "lego duplo 10913 vale a pena",
+        "review lego duplo 10913",
+        "presentear criança pequena com blocos"
+      ],
+      "produtos_candidatos": [
+        "LEGO Duplo 10913"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "bebes-e-criancas-review-021",
+      "tipo": "review",
+      "categoria": "bebes-e-criancas",
+      "subcategoria": "alimentacao-e-amamentacao",
+      "funil": "fundo",
+      "titulo_sugerido": "Copo de transição MAM Starter Cup é bom? Review: vale a pena?",
+      "problema": "Passar da mamadeira para o copo",
+      "palavras_chave": [
+        "copo de transição mam starter cup é bom",
+        "copo de transição mam starter cup vale a pena",
+        "review copo de transição mam starter cup",
+        "passar da mamadeira para o copo"
+      ],
+      "produtos_candidatos": [
+        "Copo de transição MAM Starter Cup"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "bebes-e-criancas-review-022",
+      "tipo": "review",
+      "categoria": "bebes-e-criancas",
+      "subcategoria": "seguranca-e-monitoramento",
+      "funil": "meio",
+      "titulo_sugerido": "Grade de proteção Tubline para escada é bom? Review: vale a pena?",
+      "problema": "Impedir o bebê de chegar à escada",
+      "palavras_chave": [
+        "grade de proteção tubline para escada é bom",
+        "grade de proteção tubline para escada vale a pena",
+        "review grade de proteção tubline para escada",
+        "impedir o bebê de chegar à escada"
+      ],
+      "produtos_candidatos": [
+        "Grade de proteção Tubline para escada"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "bebes-e-criancas-review-023",
+      "tipo": "review",
+      "categoria": "bebes-e-criancas",
+      "subcategoria": "brinquedos",
+      "funil": "fundo",
+      "titulo_sugerido": "Massinha Play-Doh kit com 10 potes é bom? Review: vale a pena?",
+      "problema": "Entreter a criança longe das telas",
+      "palavras_chave": [
+        "massinha play-doh kit com 10 potes é bom",
+        "massinha play-doh kit com 10 potes vale a pena",
+        "review massinha play-doh kit com 10 potes",
+        "entreter a criança longe das telas"
+      ],
+      "produtos_candidatos": [
+        "Massinha Play-Doh kit com 10 potes"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "tecnologia-review-038",
+      "tipo": "review",
+      "categoria": "tecnologia",
+      "subcategoria": "celulares-e-acessorios",
+      "funil": "fundo",
+      "titulo_sugerido": "Carregador Anker Nano 30W é bom? Review: vale a pena?",
+      "problema": "Carregar o celular rápido com um adaptador pequeno",
+      "palavras_chave": [
+        "carregador anker nano 30w é bom",
+        "carregador anker nano 30w vale a pena",
+        "review carregador anker nano 30w",
+        "carregar o celular rápido com um adaptador pequeno"
+      ],
+      "produtos_candidatos": [
+        "Carregador Anker Nano 30W"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "tecnologia-review-039",
+      "tipo": "review",
+      "categoria": "tecnologia",
+      "subcategoria": "notebooks-e-computadores",
+      "funil": "meio",
+      "titulo_sugerido": "SSD Kingston NV3 1TB é bom? Review: vale a pena?",
+      "problema": "Dar mais espaço e velocidade ao computador",
+      "palavras_chave": [
+        "ssd kingston nv3 1tb é bom",
+        "ssd kingston nv3 1tb vale a pena",
+        "review ssd kingston nv3 1tb",
+        "dar mais espaço e velocidade ao computador"
+      ],
+      "produtos_candidatos": [
+        "SSD Kingston NV3 1TB"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "tecnologia-review-040",
+      "tipo": "review",
+      "categoria": "tecnologia",
+      "subcategoria": "casa-inteligente",
+      "funil": "fundo",
+      "titulo_sugerido": "Controle universal Positivo Smart Controle é bom? Review: vale a pena?",
+      "problema": "Comandar TV e ar-condicionado pelo celular",
+      "palavras_chave": [
+        "controle universal positivo smart controle é bom",
+        "controle universal positivo smart controle vale a pena",
+        "review controle universal positivo smart controle",
+        "comandar tv e ar-condicionado pelo celular"
+      ],
+      "produtos_candidatos": [
+        "Controle universal Positivo Smart Controle"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-review-036",
+      "tipo": "review",
+      "categoria": "cozinha",
+      "subcategoria": "utensilios",
+      "funil": "meio",
+      "titulo_sugerido": "Balança de cozinha digital SF-400 é bom? Review: vale a pena?",
+      "problema": "Medir receitas com precisão",
+      "palavras_chave": [
+        "balança de cozinha digital sf-400 é bom",
+        "balança de cozinha digital sf-400 vale a pena",
+        "review balança de cozinha digital sf-400",
+        "medir receitas com precisão"
+      ],
+      "produtos_candidatos": [
+        "Balança de cozinha digital SF-400"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-review-037",
+      "tipo": "review",
+      "categoria": "cozinha",
+      "subcategoria": "eletroportateis",
+      "funil": "fundo",
+      "titulo_sugerido": "Grill Britânia Mega 2 em 1 é bom? Review: vale a pena?",
+      "problema": "Grelhar sem fumaça demais no apartamento",
+      "palavras_chave": [
+        "grill britânia mega 2 em 1 é bom",
+        "grill britânia mega 2 em 1 vale a pena",
+        "review grill britânia mega 2 em 1",
+        "grelhar sem fumaça demais no apartamento"
+      ],
+      "produtos_candidatos": [
+        "Grill Britânia Mega 2 em 1"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-review-038",
+      "tipo": "review",
+      "categoria": "cozinha",
+      "subcategoria": "panelas-e-frigideiras",
+      "funil": "meio",
+      "titulo_sugerido": "Wok Tramontina Loreto 28 cm é bom? Review: vale a pena?",
+      "problema": "Fazer refogados em fogo alto",
+      "palavras_chave": [
+        "wok tramontina loreto 28 cm é bom",
+        "wok tramontina loreto 28 cm vale a pena",
+        "review wok tramontina loreto 28 cm",
+        "fazer refogados em fogo alto"
+      ],
+      "produtos_candidatos": [
+        "Wok Tramontina Loreto 28 cm"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-review-035",
+      "tipo": "review",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "cama-mesa-e-banho",
+      "funil": "fundo",
+      "titulo_sugerido": "Protetor de colchão impermeável Altenburg é bom? Review: vale a pena?",
+      "problema": "Proteger o colchão de líquidos",
+      "palavras_chave": [
+        "protetor de colchão impermeável altenburg é bom",
+        "protetor de colchão impermeável altenburg vale a pena",
+        "review protetor de colchão impermeável altenburg",
+        "proteger o colchão de líquidos"
+      ],
+      "produtos_candidatos": [
+        "Protetor de colchão impermeável Altenburg"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-review-036",
+      "tipo": "review",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "decoracao",
+      "funil": "meio",
+      "titulo_sugerido": "Umidificador difusor de aromas Mondial é bom? Review: vale a pena?",
+      "problema": "Deixar o quarto mais agradável",
+      "palavras_chave": [
+        "umidificador difusor de aromas mondial é bom",
+        "umidificador difusor de aromas mondial vale a pena",
+        "review umidificador difusor de aromas mondial",
+        "deixar o quarto mais agradável"
+      ],
+      "produtos_candidatos": [
+        "Umidificador difusor de aromas Mondial"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-review-037",
+      "tipo": "review",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "festas-e-eventos",
+      "funil": "fundo",
+      "titulo_sugerido": "Caixa térmica Coleman 28 QT é bom? Review: vale a pena?",
+      "problema": "Manter bebida gelada em churrasco",
+      "palavras_chave": [
+        "caixa térmica coleman 28 qt é bom",
+        "caixa térmica coleman 28 qt vale a pena",
+        "review caixa térmica coleman 28 qt",
+        "manter bebida gelada em churrasco"
+      ],
+      "produtos_candidatos": [
+        "Caixa térmica Coleman 28 QT"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "beleza-e-cuidados-pessoais-review-034",
+      "tipo": "review",
+      "categoria": "beleza-e-cuidados-pessoais",
+      "subcategoria": "maquiagem",
+      "funil": "meio",
+      "titulo_sugerido": "Base Maybelline SuperStay 30H é bom? Review: vale a pena?",
+      "problema": "Ter base que dure o expediente",
+      "palavras_chave": [
+        "base maybelline superstay 30h é bom",
+        "base maybelline superstay 30h vale a pena",
+        "review base maybelline superstay 30h",
+        "ter base que dure o expediente"
+      ],
+      "produtos_candidatos": [
+        "Base Maybelline SuperStay 30H"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "beleza-e-cuidados-pessoais-review-035",
+      "tipo": "review",
+      "categoria": "beleza-e-cuidados-pessoais",
+      "subcategoria": "cabelo",
+      "funil": "fundo",
+      "titulo_sugerido": "Máscara Wella Invigo Nutri-Enrich é bom? Review: vale a pena?",
+      "problema": "Hidratar cabelo ressecado",
+      "palavras_chave": [
+        "máscara wella invigo nutri-enrich é bom",
+        "máscara wella invigo nutri-enrich vale a pena",
+        "review máscara wella invigo nutri-enrich",
+        "hidratar cabelo ressecado"
+      ],
+      "produtos_candidatos": [
+        "Máscara Wella Invigo Nutri-Enrich"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "pets-review-033",
+      "tipo": "review",
+      "categoria": "pets",
+      "subcategoria": "higiene-e-cuidados",
+      "funil": "meio",
+      "titulo_sugerido": "Escova Furminator para gatos é bom? Review: vale a pena?",
+      "problema": "Reduzir pelo solto pela casa",
+      "palavras_chave": [
+        "escova furminator para gatos é bom",
+        "escova furminator para gatos vale a pena",
+        "review escova furminator para gatos",
+        "reduzir pelo solto pela casa"
+      ],
+      "produtos_candidatos": [
+        "Escova Furminator para gatos"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "esportes-e-lazer-review-034",
+      "tipo": "review",
+      "categoria": "esportes-e-lazer",
+      "subcategoria": "fitness-e-musculacao",
+      "funil": "fundo",
+      "titulo_sugerido": "Kit de faixas elásticas Acte Sports é bom? Review: vale a pena?",
+      "problema": "Treinar em viagem sem peso",
+      "palavras_chave": [
+        "kit de faixas elásticas acte sports é bom",
+        "kit de faixas elásticas acte sports vale a pena",
+        "review kit de faixas elásticas acte sports",
+        "treinar em viagem sem peso"
+      ],
+      "produtos_candidatos": [
+        "Kit de faixas elásticas Acte Sports"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "automotivo-review-032",
+      "tipo": "review",
+      "categoria": "automotivo",
+      "subcategoria": "conforto-e-postura-ao-dirigir",
+      "funil": "meio",
+      "titulo_sugerido": "Encosto lombar automotivo Relaxmedic é bom? Review: vale a pena?",
+      "problema": "Dirigir horas com menos incômodo nas costas",
+      "palavras_chave": [
+        "encosto lombar automotivo relaxmedic é bom",
+        "encosto lombar automotivo relaxmedic vale a pena",
+        "review encosto lombar automotivo relaxmedic",
+        "dirigir horas com menos incômodo nas costas"
+      ],
+      "produtos_candidatos": [
+        "Encosto lombar automotivo Relaxmedic"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "tecnologia-comparativo-038",
+      "tipo": "comparativo",
+      "categoria": "tecnologia",
+      "subcategoria": "fones-de-ouvido",
+      "funil": "meio",
+      "titulo_sugerido": "Edifier W820NB Plus ou JBL Tune 520BT: qual vale mais a pena?",
+      "problema": "Escolher headphone sem fio para estudar",
+      "palavras_chave": [
+        "edifier w820nb plus ou jbl tune 520bt",
+        "edifier w820nb plus vs jbl tune 520bt",
+        "edifier w820nb plus ou jbl tune 520bt qual é melhor",
+        "escolher headphone sem fio para estudar"
+      ],
+      "produtos_candidatos": [
+        "Edifier W820NB Plus",
+        "JBL Tune 520BT"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "cozinha-comparativo-036",
+      "tipo": "comparativo",
+      "categoria": "cozinha",
+      "subcategoria": "air-fryer",
+      "funil": "fundo",
+      "titulo_sugerido": "Air fryer Britânia BFR50 ou Air fryer Mondial AFN-40: qual vale mais a pena?",
+      "problema": "Escolher uma air fryer para a família",
+      "palavras_chave": [
+        "air fryer britânia bfr50 ou air fryer mondial afn-40",
+        "air fryer britânia bfr50 vs air fryer mondial afn-40",
+        "air fryer britânia bfr50 ou air fryer mondial afn-40 qual é melhor",
+        "escolher uma air fryer para a família"
+      ],
+      "produtos_candidatos": [
+        "Air fryer Britânia BFR50",
+        "Air fryer Mondial AFN-40"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "casa-e-jardim-comparativo-036",
+      "tipo": "comparativo",
+      "categoria": "casa-e-jardim",
+      "subcategoria": "limpeza",
+      "funil": "meio",
+      "titulo_sugerido": "Vassoura elétrica Mondial Sweeper ou Vassoura mágica Bettanin: qual vale mais a pena?",
+      "problema": "Recolher farelo sem puxar o aspirador",
+      "palavras_chave": [
+        "vassoura elétrica mondial sweeper ou vassoura mágica bettanin",
+        "vassoura elétrica mondial sweeper vs vassoura mágica bettanin",
+        "vassoura elétrica mondial sweeper ou vassoura mágica bettanin qual é melhor",
+        "recolher farelo sem puxar o aspirador"
+      ],
+      "produtos_candidatos": [
+        "Vassoura elétrica Mondial Sweeper",
+        "Vassoura mágica Bettanin"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "beleza-e-cuidados-pessoais-comparativo-034",
+      "tipo": "comparativo",
+      "categoria": "beleza-e-cuidados-pessoais",
+      "subcategoria": "cabelo",
+      "funil": "fundo",
+      "titulo_sugerido": "Shampoo Elseve Hidra Hialurônico ou Shampoo Pantene Hidratação: qual vale mais a pena?",
+      "problema": "Escolher shampoo para cabelo seco",
+      "palavras_chave": [
+        "shampoo elseve hidra hialurônico ou shampoo pantene hidratação",
+        "shampoo elseve hidra hialurônico vs shampoo pantene hidratação",
+        "shampoo elseve hidra hialurônico ou shampoo pantene hidratação qual é melhor",
+        "escolher shampoo para cabelo seco"
+      ],
+      "produtos_candidatos": [
+        "Shampoo Elseve Hidra Hialurônico",
+        "Shampoo Pantene Hidratação"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "pets-comparativo-034",
+      "tipo": "comparativo",
+      "categoria": "pets",
+      "subcategoria": "brinquedos-e-enriquecimento",
+      "funil": "meio",
+      "titulo_sugerido": "Arranhador para gato torre São Pet ou Arranhador de papelão Chalesco: qual vale mais a pena?",
+      "problema": "Salvar o sofá das unhas do gato",
+      "palavras_chave": [
+        "arranhador para gato torre são pet ou arranhador de papelão chalesco",
+        "arranhador para gato torre são pet vs arranhador de papelão chalesco",
+        "arranhador para gato torre são pet ou arranhador de papelão chalesco qual é melhor",
+        "salvar o sofá das unhas do gato"
+      ],
+      "produtos_candidatos": [
+        "Arranhador para gato torre São Pet",
+        "Arranhador de papelão Chalesco"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "esportes-e-lazer-comparativo-031",
+      "tipo": "comparativo",
+      "categoria": "esportes-e-lazer",
+      "subcategoria": "piscina-e-praia",
+      "funil": "fundo",
+      "titulo_sugerido": "Guarda-sol Mor Fashion 1,80 m ou Gazebo sanfonado Nautika: qual vale mais a pena?",
+      "problema": "Fazer sombra na praia e no quintal",
+      "palavras_chave": [
+        "guarda-sol mor fashion 1,80 m ou gazebo sanfonado nautika",
+        "guarda-sol mor fashion 1,80 m vs gazebo sanfonado nautika",
+        "guarda-sol mor fashion 1,80 m ou gazebo sanfonado nautika qual é melhor",
+        "fazer sombra na praia e no quintal"
+      ],
+      "produtos_candidatos": [
+        "Guarda-sol Mor Fashion 1,80 m",
+        "Gazebo sanfonado Nautika"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
+    },
+    {
+      "id": "escritorio-e-estudos-comparativo-034",
+      "tipo": "comparativo",
+      "categoria": "escritorio-e-estudos",
+      "subcategoria": "papelaria-e-organizacao",
+      "funil": "meio",
+      "titulo_sugerido": "Marca-texto Stabilo Boss ou Marca-texto Faber-Castell Grifpen: qual vale mais a pena?",
+      "problema": "Escolher marca-texto para estudar",
+      "palavras_chave": [
+        "marca-texto stabilo boss ou marca-texto faber-castell grifpen",
+        "marca-texto stabilo boss vs marca-texto faber-castell grifpen",
+        "marca-texto stabilo boss ou marca-texto faber-castell grifpen qual é melhor",
+        "escolher marca-texto para estudar"
+      ],
+      "produtos_candidatos": [
+        "Marca-texto Stabilo Boss",
+        "Marca-texto Faber-Castell Grifpen"
+      ],
+      "prioridade": 3,
+      "sazonal": null,
+      "status": "pending"
     }
   ]
 }
