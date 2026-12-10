@@ -59,7 +59,10 @@ produtos:
     precoMercado:
       min: 70
       max: 100
-      referencia: "2026-10"
+      referencia: "2026-12"
+      historico:
+        - { periodo: "2026-10", min: 70, max: 100 }
+      tendencia: estavel
       observacao: "Faixa para a mamadeira avulsa de 260 ml; versões decoradas, kits, Air Free e anúncios de marketplace muito acima foram desconsiderados."
       fontes:
         - { nome: "Buscapé — ofertas da Mamadeira Pétala 3.0 260 ml", url: "https://www.buscape.com.br/busca/mamadeira-avent-petala-3-0-260ml" }
@@ -110,7 +113,10 @@ produtos:
     precoMercado:
       min: 80
       max: 120
-      referencia: "2026-10"
+      referencia: "2026-12"
+      historico:
+        - { periodo: "2026-10", min: 80, max: 120 }
+      tendencia: estavel
       observacao: "Faixa para a mamadeira avulsa de 260 ml; kits, estampas e anúncios de marketplace acima da faixa foram desconsiderados."
       fontes:
         - { nome: "Pague Menos — MAM Easy Start Anticólica 2 meses Rosa 260 ml", url: "https://www.paguemenos.com.br/mamadeira-mam-easy-start-rosa-260ml/p" }
