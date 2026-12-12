@@ -15871,7 +15871,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "pedigree-filhotes-ou-dog-chow-filhotes",
+      "published_at": "2026-12-12"
     },
     {
       "id": "pets-comparativo-026",

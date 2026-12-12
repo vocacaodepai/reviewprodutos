@@ -66,14 +66,16 @@ produtos:
       "Corantes e aromatizantes artificiais": "Não"
     faixaPreco: "$$"
     precoMercado:
-      min: 150
-      max: 190
-      referencia: "2026-10"
-      observacao: "A Cobasi fica na parte baixa da faixa, e a compra programada sai um pouco abaixo do avulso; a Magazine Luiza aparece na parte alta no Buscapé e no Zoom."
+      min: 140
+      max: 160
+      referencia: "2026-12"
+      historico:
+        - { periodo: "2026-10", min: 150, max: 190 }
+      observacao: "Saco de 15 kg em pet shops online; o pagamento à vista costuma ficar na parte baixa da faixa."
       fontes:
-        - { nome: "Cobasi — Golden Special Cães Adultos Frango e Carne", url: "https://www.cobasi.com.br/racao-golden-special-para-caes-adultos-frango-e-carne-3310549/p" }
-        - { nome: "Buscapé — Golden Special Cães Adultos 15 kg", url: "https://www.buscape.com.br/racao-cachorro/racao-golden-special-caes-adultos-frango-e-carne-15kg" }
-        - { nome: "Zoom — Golden Special Cães Adultos 15 kg", url: "https://www.zoom.com.br/racao-cachorro/racao-golden-special-caes-adultos-frango-e-carne-15kg" }
+        - { nome: "Popular Pet", url: "https://popularpet.com.br/produto/racao-golden-special-sabor-frango-e-carne-para-caes-adultos-15kg/" }
+        - { nome: "Lojanimal", url: "https://www.lojanimal.com.br/caes/racoes-secas/racao-golden-special-caes-adultos-frango-carne-15kg" }
+        - { nome: "Petnautas", url: "https://www.petnautasloja.com.br/golden-caes-special-adulto-15kg/p/3659" }
     idealPara: "Cães adultos saudáveis, castrados ou pouco ativos, e tutores com mais de um cão que precisam controlar o gasto mensal"
     naoIndicadoPara: "Cães com pele sensível, pelo opaco, fezes moles, rotina muito ativa ou qualquer condição que peça dieta específica"
     notasCriterios:
