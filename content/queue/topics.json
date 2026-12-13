@@ -15625,7 +15625,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "rain-x-repelente-de-chuva-e-bom",
+      "published_at": "2026-12-13"
     },
     {
       "id": "automotivo-comparativo-022",
