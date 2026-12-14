@@ -6207,7 +6207,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "massageador-de-pes-shiatsu-relaxmedic-e-bom",
+      "published_at": "2026-12-14"
     },
     {
       "id": "tecnologia-comparativo-s011",
