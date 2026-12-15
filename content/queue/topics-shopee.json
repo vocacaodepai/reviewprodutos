@@ -6067,7 +6067,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "meguiars-water-spot-remover-e-bom",
+      "published_at": "2026-12-15"
     },
     {
       "id": "automotivo-review-s010",
