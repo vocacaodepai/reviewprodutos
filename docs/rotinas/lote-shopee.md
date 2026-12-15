@@ -34,7 +34,7 @@ node scripts/shopee.mjs item <itemId> <shopId>         # reconfere um anúncio
 - `itemId`, `shopId` e `link` (o `offerLink` curto `https://s.shopee.com.br/...`) vêm **exatamente** da API. Nunca monte nem encurte link à mão, nunca use `productLink` como botão.
 - Para a imagem use o `imagem` da API (`cf.shopee.com.br`), com `fonte: shopee` e `alt` descrevendo o produto. Os scripts de validação conferem se carrega.
 - Especificações, garantia e assistência vêm do **site oficial do fabricante** e de veículos especializados (WebFetch/WebSearch). A API não traz ficha técnica: o que o anúncio da Shopee não confirma e o fabricante não publica, não entra no artigo. Nunca invente.
-- Estrelas, nota e quantidade de vendas da Shopee **não** aparecem no texto (usamos nossa nota de 0 a 10). `avaliacaoConsumidores` só com fonte de fora da Shopee (Reclame Aqui, fóruns).
+- Estrelas (`ratingStar`) e quantidade de vendas (`sales`) do anúncio da Shopee **podem aparecer no texto**, ditas sempre como dados do anúncio, com a data da consulta, avisando que podem somar versões do produto (decisão do dono, 06/12/2026; ver a seção "APIs de produto" abaixo). A nota do artigo continua sendo a nossa, de 0 a 10. `avaliacaoConsumidores` só com fonte de fora da Shopee (Reclame Aqui, fóruns).
 - Preço: segue a regra do site. Nada de R$ no corpo e nada de preço da Shopee publicado. `precoMercado` só se o mesmo modelo aparecer em pelo menos 2 comparadores ou lojas, com páginas realmente abertas, fontes fora da Shopee; sem isso, sem `precoMercado`.
 
 ## 4. Formato do produto no frontmatter
