@@ -8830,7 +8830,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "pro-plan-gatos-filhotes-e-boa",
+      "published_at": "2026-12-16"
     },
     {
       "id": "pets-review-s023",
