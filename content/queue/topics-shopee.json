@@ -8569,7 +8569,9 @@
       ],
       "prioridade": 3,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "britania-bdp04-ou-aqua-sense-bdp02rx-depilador",
+      "published_at": "2026-12-21"
     },
     {
       "id": "beleza-e-cuidados-pessoais-comparativo-s025",
