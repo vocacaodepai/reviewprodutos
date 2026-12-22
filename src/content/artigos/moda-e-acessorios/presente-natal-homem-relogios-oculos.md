@@ -25,7 +25,7 @@ produtos:
   - nome: "Relógio de Pulso Unissex Casio Vintage Digital A158WA-1DF"
     marca: "Casio"
     modelo: "A158WA-1DF"
-    asin: "B0D96MW61S"
+    asin: "B000GAYQJ0"
     imagem:
       src: "https://m.media-amazon.com/images/I/719bhXz4vvL._AC_SL1500_.jpg"
       fonte: amazon
@@ -273,7 +273,7 @@ fontes:
   - { nome: "Zoom — Casio GD-010 (variantes e lojas)", url: "https://www.zoom.com.br/search?q=casio%20gd-010-1dr" }
   - { nome: "Casio — Manual de operação do módulo 593 (A158WA e F-91W)", url: "https://casiofanmag.com/manuals/qw593.pdf" }
   - { nome: "StrapHabit — Casio F91W vs. A158: What's the Difference?", url: "https://straphabit.com/en-gb/blogs/straphabit-reviews/casio-f91w-vs-a158-watch-review-whats-the-difference" }
-  - { nome: "Amazon.com.br — Casio A158WA-1DF (título e modelo)", url: "https://www.amazon.com.br/dp/B0D96MW61S" }
+  - { nome: "Amazon.com.br — Casio A158WA-1DF (título e modelo)", url: "https://www.amazon.com.br/dp/B000GAYQJ0" }
   - { nome: "Amazon.com.br — Casio G-Shock GD-010-1DR (título e modelo)", url: "https://www.amazon.com.br/dp/B0DLBHC32G" }
   - { nome: "Amazon.com.br — Casio W-59 (título e modelo)", url: "https://www.amazon.com.br/dp/9792252916" }
   - { nome: "Amazon.com.br — Ray-Ban Justin 601/71 (título e modelo)", url: "https://www.amazon.com.br/dp/B01FCZXHY8" }

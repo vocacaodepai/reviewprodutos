@@ -77,7 +77,7 @@ produtos:
   - nome: "Relógio de Pulso Unissex Casio Vintage Digital A158WA-1DF"
     marca: "Casio"
     modelo: "A158WA-1DF"
-    asin: "B0D96MW61S"
+    asin: "B000GAYQJ0"
     imagem:
       src: "https://m.media-amazon.com/images/I/719bhXz4vvL._AC_SL1500_.jpg"
       fonte: amazon
@@ -175,7 +175,7 @@ fontes:
   - nome: "Amazon.com.br — Casio F-91W-1DG (título e modelo)"
     url: "https://www.amazon.com.br/dp/B002SG6ZA8"
   - nome: "Amazon.com.br — Casio A158WA-1DF (título e modelo)"
-    url: "https://www.amazon.com.br/dp/B0D96MW61S"
+    url: "https://www.amazon.com.br/dp/B000GAYQJ0"
 testadoFisicamente: false
 rascunho: false
 destaque: false
