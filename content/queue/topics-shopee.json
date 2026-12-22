@@ -7533,7 +7533,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "xiaomi-poco-c85-e-bom",
+      "published_at": "2026-12-22"
     },
     {
       "id": "tecnologia-review-s024",
