@@ -8767,7 +8767,9 @@
       ],
       "prioridade": 3,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "lego-minecraft-21266-ou-21274",
+      "published_at": "2026-12-22"
     },
     {
       "id": "bebes-e-criancas-comparativo-s024",
