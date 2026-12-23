@@ -7982,7 +7982,9 @@
       ],
       "prioridade": 3,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "vonder-lav-1300-ou-karcher-compacta-1500",
+      "published_at": "2026-12-23"
     },
     {
       "id": "cozinha-review-s022",
