@@ -3,7 +3,7 @@
 import Icon from './Icon.astro';
 import ProductImage from './ProductImage.astro';
 import { BADGES } from '@/site.config';
-import { slugify, formatNota, produtoUrl, produtoId, lojaNome, type Produto } from '@/lib/articles';
+import { slugify, formatNota, produtoUrl, produtoId, produtoAlt, lojaNome, type Produto } from '@/lib/articles';
 interface Props { veredito: string; produtos: Produto[]; tipo: 'review' | 'comparativo' | 'lista' | 'guia'; }
 const { veredito, produtos, tipo } = Astro.props;
 const destaques = produtos.filter((p) => p.selo).slice(0, 4);
@@ -16,7 +16,10 @@ const picks = destaques.length ? destaques : produtos.slice(0, Math.min(3, produ
   <div class="p-5 sm:p-6">
     <p class="text-[1.05rem] leading-relaxed">{veredito}</p>
     {tipo === 'review' && produtos[0] && (
-      <a href={produtoUrl(produtos[0])} rel="sponsored nofollow noopener" target="_blank" class="btn-buy mt-4" data-asin={produtoId(produtos[0])} data-track="affiliate-click"><Icon name="cart" size={18} /> Comprar agora na {lojaNome(produtos[0])}</a>
+      <div class="mt-4 flex flex-wrap gap-2">
+        <a href={produtoUrl(produtos[0])} rel="sponsored nofollow noopener" target="_blank" class="btn-buy" data-asin={produtoId(produtos[0])} data-track="affiliate-click"><Icon name="cart" size={18} /> Comprar agora na {lojaNome(produtos[0])}</a>
+        {produtoAlt(produtos[0]) && <a href={produtoAlt(produtos[0])!.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee" data-asin={produtoAlt(produtos[0])!.id} data-track="affiliate-click"><Icon name="cart" size={18} /> Comprar agora na Shopee</a>}
+      </div>
     )}
     {tipo !== 'review' && tipo !== 'guia' && picks.length > 0 && (
       <ul class="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -31,6 +34,7 @@ const picks = destaques.length ? destaques : produtos.slice(0, Math.min(3, produ
               </span>
             </a>
             <a href={produtoUrl(p)} rel="sponsored nofollow noopener" target="_blank" class="btn-buy mt-3 py-2 text-sm" data-asin={produtoId(p)} data-track="affiliate-click"><Icon name="cart" size={16} /> Comprar agora</a>
+            {produtoAlt(p) && <a href={produtoAlt(p)!.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee mt-2 py-2 text-sm" data-asin={produtoAlt(p)!.id} data-track="affiliate-click"><Icon name="cart" size={16} /> Comprar agora na Shopee</a>}
           </li>
         ))}
       </ul>

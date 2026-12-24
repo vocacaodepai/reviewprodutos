@@ -6,7 +6,7 @@
 import Icon from './Icon.astro';
 import ProductImage from './ProductImage.astro';
 import { BADGES } from '@/site.config';
-import { produtoUrl, produtoId, lojaNome, formatNota, type Produto } from '@/lib/articles';
+import { produtoUrl, produtoId, produtoAlt, lojaNome, formatNota, type Produto } from '@/lib/articles';
 interface Props { produtos: Produto[]; destaqueAsin?: string; titulo?: string; variant?: 'capa' | 'final'; }
 const { produtos, destaqueAsin, titulo, variant = 'capa' } = Astro.props;
 const cols = produtos.length >= 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2';
@@ -18,6 +18,7 @@ const eager = variant === 'capa';
     {produtos.map((p, i) => {
       const selo = p.selo ? BADGES[p.selo] : null;
       const url = produtoUrl(p);
+      const alt = produtoAlt(p);
       const destaque = produtoId(p) === destaqueAsin;
       return (
         <div class={`relative flex flex-col rounded-2xl border p-3 text-center ${destaque ? 'border-2 border-star-400/70 bg-star-400/5' : 'border-soft'}`}>
@@ -29,6 +30,7 @@ const eager = variant === 'capa';
           <p class="mt-2 font-bold leading-snug">{p.nome}</p>
           <p class="mt-1 text-xs muted">Nota {formatNota(p.nota)}/10</p>
           <a href={url} rel="sponsored nofollow noopener" target="_blank" class="btn-buy mt-auto w-full pt-0 text-sm" data-asin={produtoId(p)} data-track="affiliate-click"><Icon name="cart" size={16} /> Comprar agora na {lojaNome(p)}</a>
+          {alt && <a href={alt.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee mt-2 w-full text-sm" data-asin={alt.id} data-track="affiliate-click"><Icon name="cart" size={16} /> Comprar agora na Shopee</a>}
         </div>
       );
     })}
