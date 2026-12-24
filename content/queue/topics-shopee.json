@@ -8939,7 +8939,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "quatree-life-ou-golden-castrados-salmao-gatos",
+      "published_at": "2026-12-24"
     },
     {
       "id": "pets-comparativo-s023",
