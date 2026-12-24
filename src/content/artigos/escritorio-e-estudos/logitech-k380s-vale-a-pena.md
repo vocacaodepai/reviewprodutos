@@ -26,6 +26,11 @@ produtos:
     marca: "Logitech"
     modelo: "Pebble Keys 2 K380s (920-014496)"
     asin: "B0HHPPLPNZ"
+    shopeeAlt:
+      itemId: 58270475805
+      shopId: 1930141978
+      link: "https://s.shopee.com.br/5LETsrhiHn"
+      loja: "Kabum"
     variantes:
       - rotulo: "Branco (ABNT2)"
         asin: "B0HHPXVYDT"

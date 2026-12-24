@@ -25,6 +25,11 @@ produtos:
     marca: "JBL"
     modelo: "JBLWBUDS2BLK"
     asin: "B0DHL63KWK"
+    shopeeAlt:
+      itemId: 58212805465
+      shopId: 1668186272
+      link: "https://s.shopee.com.br/1LiHA5kDGy"
+      loja: "lojagigantec"
     variantes:
       - rotulo: "Branco"
         asin: "B0DHLBLFXQ"
@@ -78,6 +83,13 @@ produtos:
     marca: "QCY"
     modelo: "BH22DT10A"
     asin: "B0BWRBKMCK"
+    shopeeAlt:
+      itemId: 27100694175
+      shopId: 239168233
+      link: "https://s.shopee.com.br/4VfNQUzWrX"
+      loja: "QCY Official Store.br"
+      similar: true
+      titulo: "QCY T13 ANC Fones De Ouvido Sem Fio Bluetooth 5.3 Cancelamento De Ruído 4 Microfones Intra-Auriculares ENC"
     variantes:
       - rotulo: "Branco"
         asin: "B0BXDBPGY5"
@@ -169,6 +181,11 @@ produtos:
     marca: "Xiaomi"
     modelo: "Redmi Buds 6 Active"
     asin: "B0D6Y9LDCL"
+    shopeeAlt:
+      itemId: 58216959661
+      shopId: 1731532599
+      link: "https://s.shopee.com.br/7pvku2z47I"
+      loja: "MI HAYLOU"
     imagem:
       src: "https://m.media-amazon.com/images/I/41rWEasz8iL._AC_SL1500_.jpg"
       fonte: amazon
@@ -218,6 +235,11 @@ produtos:
     marca: "Edifier"
     modelo: "X2 Plus"
     asin: "B0FN89TKKZ"
+    shopeeAlt:
+      itemId: 43310117425
+      shopId: 1182771335
+      link: "https://s.shopee.com.br/4qIDms1gD3"
+      loja: "Edifier Oficial Brasil"
     imagem:
       src: "https://m.media-amazon.com/images/I/41uYfj5j4gL._AC_SL1500_.jpg"
       fonte: amazon
@@ -262,6 +284,13 @@ produtos:
     marca: "Baseus"
     modelo: "Bowie WM02"
     asin: "B0CN5KRKG2"
+    shopeeAlt:
+      itemId: 17955612543
+      shopId: 279868721
+      link: "https://s.shopee.com.br/6AnbRsewVb"
+      loja: "Baseus Oficial Store"
+      similar: true
+      titulo: "Baseus Bowie WM02s TWS Fone De Ouvido Bluetooth Estéreo Sem Fio 6.0"
     imagem:
       src: "https://m.media-amazon.com/images/I/41lyEtBHlPL._AC_SL1500_.jpg"
       fonte: amazon

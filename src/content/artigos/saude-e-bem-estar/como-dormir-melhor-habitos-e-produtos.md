@@ -26,6 +26,13 @@ produtos:
     marca: "Nap"
     modelo: "Máscara anatômica 3D"
     asin: "B08T14JGKM"
+    shopeeAlt:
+      itemId: 56656215361
+      shopId: 435277938
+      link: "https://s.shopee.com.br/8poMbMZXeS"
+      loja: "FX SEMIJOIAS"
+      similar: true
+      titulo: "Máscara de Dormir Blackout  Anatômica Espuma Confortavel 3D Tapa Olho Sem Pressão Premium"
     imagem:
       src: "https://m.media-amazon.com/images/I/71PjOc9EyRL._AC_SL1500_.jpg"
       fonte: amazon
@@ -103,6 +110,11 @@ produtos:
     marca: "Taschibra"
     modelo: "Cup"
     asin: "B0F3Z1ZTP5"
+    shopeeAlt:
+      itemId: 22694166539
+      shopId: 683292853
+      link: "https://s.shopee.com.br/5Av4AjASXy"
+      loja: "321 PISCOU COMPROU COMERCIAL LTDA"
     imagem:
       src: "https://m.media-amazon.com/images/I/613tXLIf-2L._AC_SL1500_.jpg"
       fonte: amazon

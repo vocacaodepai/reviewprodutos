@@ -26,6 +26,13 @@ produtos:
     marca: "Tramontina"
     modelo: "Vancouver Effect 20591/420"
     asin: "B0CD4SCM33"
+    shopeeAlt:
+      itemId: 58219345366
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/9KkdAh2pRG"
+      loja: "Magalu"
+      similar: true
+      titulo: "Panela de Pressão Tramontina Antiaderente Preto e Prata Vancouver Effect"
     variantes:
       - rotulo: "Versão 6 L (24 cm)"
         asin: "B0CD4SFMD7"

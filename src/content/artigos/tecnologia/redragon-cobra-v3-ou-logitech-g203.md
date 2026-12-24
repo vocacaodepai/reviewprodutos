@@ -26,6 +26,11 @@ produtos:
     marca: "Logitech"
     modelo: "G203 Lightsync 910-005793"
     asin: "B087CT8PWY"
+    shopeeAlt:
+      itemId: 23399866819
+      shopId: 1930141978
+      link: "https://s.shopee.com.br/2qX9PIkOn2"
+      loja: "Kabum"
     imagem:
       src: "https://m.media-amazon.com/images/I/61oE1NouXuL._AC_SL1500_.jpg"
       fonte: amazon
@@ -74,6 +79,11 @@ produtos:
     marca: "Redragon"
     modelo: "Cobra V3 M711 V3"
     asin: "B07Q437WXK"
+    shopeeAlt:
+      itemId: 8746727497
+      shopId: 428062352
+      link: "https://s.shopee.com.br/7Ag8ZH7ZGa"
+      loja: "EQUITECINFO SOLUÇÕES DE INFORMÁTICA"
     imagem:
       src: "https://m.media-amazon.com/images/I/61saZHQI52L._AC_SL1500_.jpg"
       fonte: amazon

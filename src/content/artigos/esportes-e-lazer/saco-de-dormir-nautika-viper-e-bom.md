@@ -26,6 +26,13 @@ produtos:
     marca: "Nautika"
     modelo: "Viper"
     asin: "B082VWT4PV"
+    shopeeAlt:
+      itemId: 57902611009
+      shopId: 424114018
+      link: "https://s.shopee.com.br/5qAl0smrCh"
+      loja: "Grupo Nautika"
+      similar: true
+      titulo: "Saco de Dormir Solteiro NTK Viper, Conforto Térmico"
     imagem:
       src: "https://m.media-amazon.com/images/I/51dXrW3UOML._AC_SL1500_.jpg"
       fonte: amazon

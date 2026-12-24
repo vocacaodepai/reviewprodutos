@@ -26,6 +26,13 @@ produtos:
     marca: "Calvin Klein"
     modelo: "CK One Eau de Toilette 100 ml"
     asin: "B000C1VTJ8"
+    shopeeAlt:
+      itemId: 22093191183
+      shopId: 602117686
+      link: "https://s.shopee.com.br/4LLxCz8SZS"
+      loja: "Sieno"
+      similar: true
+      titulo: "CK One Calvin Klein Perfume Unissex Eau de Toilette"
     imagem:
       src: "https://m.media-amazon.com/images/I/51bo1RaXzuL._AC_SL1500_.jpg"
       fonte: amazon

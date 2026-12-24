@@ -26,6 +26,11 @@ produtos:
     marca: "Amazon"
     modelo: "Echo Dot (5ª geração)"
     asin: "B09B8VGCR8"
+    shopeeAlt:
+      itemId: 58257356851
+      shopId: 1054129127
+      link: "https://s.shopee.com.br/40j6n1Cvm8"
+      loja: "Lux Prime Ltda"
     variantes:
       - rotulo: "Cor Branca"
         asin: "B09B8XVSDP"

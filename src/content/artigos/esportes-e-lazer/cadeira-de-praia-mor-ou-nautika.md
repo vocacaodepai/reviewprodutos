@@ -26,6 +26,11 @@ produtos:
     marca: "Mor"
     modelo: "Boreal"
     asin: "B07LCQT5RX"
+    shopeeAlt:
+      itemId: 52419958328
+      shopId: 442506479
+      link: "https://s.shopee.com.br/3B9zl5wYUP"
+      loja: "BRESTER MÁQUINAS E FERRAMENTAS"
     imagem:
       src: "https://m.media-amazon.com/images/I/51g5WxNQZmL._AC_SL1500_.jpg"
       fonte: amazon

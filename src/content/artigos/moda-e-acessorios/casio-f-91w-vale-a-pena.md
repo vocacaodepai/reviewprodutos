@@ -26,6 +26,11 @@ produtos:
     marca: "Casio"
     modelo: "F-91W-1DG"
     asin: "B002SG6ZA8"
+    shopeeAlt:
+      itemId: 22895649503
+      shopId: 220800578
+      link: "https://s.shopee.com.br/80FFWkTDmx"
+      loja: "Elister Joias"
     imagem:
       src: "https://m.media-amazon.com/images/I/61j9gAryDhL._AC_SL1500_.jpg"
       fonte: amazon

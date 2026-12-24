@@ -124,6 +124,11 @@ produtos:
     marca: "Multilaser"
     modelo: "HC115"
     asin: "B07HR1MZQP"
+    shopeeAlt:
+      itemId: 22299401747
+      shopId: 1083800536
+      link: "https://s.shopee.com.br/8VBW525VjJ"
+      loja: "Casas Bahia Oficial"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/41Gjg7-IkUL._AC_SL1500_.jpg"
@@ -176,6 +181,13 @@ produtos:
     marca: "Britânia"
     modelo: "BCL05A"
     asin: "B0DGGVB13Q"
+    shopeeAlt:
+      itemId: 58250400713
+      shopId: 984366979
+      link: "https://s.shopee.com.br/30qZfEGXf4"
+      loja: "Maxi Ferramentas"
+      similar: true
+      titulo: "Climatizador de Ar Frio Portátil Itatiaia 20 Litros 4 em 1 - Resfria, Umidifica, Filtra, Ventila "
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"

@@ -26,6 +26,13 @@ produtos:
     marca: "Elgin"
     modelo: "Eco Inverter II 45HJFI09C2WC / 45HJFE09C2CC"
     asin: "B0DY1Q6FDV"
+    shopeeAlt:
+      itemId: 23294139291
+      shopId: 1323031590
+      link: "https://s.shopee.com.br/1LiLdrnqu3"
+      loja: "Friopeças"
+      similar: true
+      titulo: "Ar Condicionado Split Hi Wall Inverter Philco 9000 BTU/h Frio PAC9FC – 220 Volts"
     voltagem: "220V"
     imagem:
       src: "https://m.media-amazon.com/images/I/61znAChB8HL._AC_SL1500_.jpg"
@@ -82,6 +89,13 @@ produtos:
     marca: "Ventisol"
     modelo: "Fênix Inverter LED 17335"
     asin: "B0DWXYFFCZ"
+    shopeeAlt:
+      itemId: 21997455105
+      shopId: 275158536
+      link: "https://s.shopee.com.br/8AYfmQoEiv"
+      loja: "Melhor para Você"
+      similar: true
+      titulo: "Ventilador de Teto Ventisol Fênix Inverter Controle Remoto Led Integrada - Bivolt"
     voltagem: "Bivolt"
     variantes:
       - rotulo: "Versão preta"

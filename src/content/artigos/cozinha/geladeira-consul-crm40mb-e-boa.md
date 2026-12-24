@@ -26,6 +26,11 @@ produtos:
     marca: "Consul"
     modelo: "CRM40MB"
     asin: "B0G448L8S1"
+    shopeeAlt:
+      itemId: 23794523836
+      shopId: 1623409915
+      link: "https://s.shopee.com.br/30qYJ9WS8L"
+      loja: "Consul Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/618WQyJrGJL._AC_SL1500_.jpg"
       fonte: amazon

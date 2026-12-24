@@ -26,6 +26,13 @@ produtos:
     marca: "Guabi"
     modelo: "Natural Cães Adultos Raças Médias Frango e Arroz Integral"
     asin: "B092ZX3K84"
+    shopeeAlt:
+      itemId: 22399186647
+      shopId: 645931940
+      link: "https://s.shopee.com.br/1BOvT18qZG"
+      loja: "Tudo de Bicho II"
+      similar: true
+      titulo: "Ração Fórmula Natural Cães Fresh Meat Adulto Raças Mini E Pequenas 10,1Kg"
     imagem:
       src: "https://m.media-amazon.com/images/I/61M9khMmqsL._AC_SL1500_.jpg"
       fonte: amazon
@@ -65,6 +72,11 @@ produtos:
     marca: "Guabi"
     modelo: "Natural Grain Free Cães Adultos Raças Médias Frango e Lentilha"
     asin: "B08N397S8Z"
+    shopeeAlt:
+      itemId: 17218934749
+      shopId: 645931940
+      link: "https://s.shopee.com.br/9ARCvhvNaq"
+      loja: "Tudo de Bicho II"
     imagem:
       src: "https://m.media-amazon.com/images/I/61kxodSKk-L._AC_SL1500_.jpg"
       fonte: amazon

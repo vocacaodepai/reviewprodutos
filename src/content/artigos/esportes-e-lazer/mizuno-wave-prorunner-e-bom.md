@@ -26,6 +26,11 @@ produtos:
     marca: "Mizuno"
     modelo: "Wave Rider 29"
     asin: "B0GFBQ18WT"
+    shopeeAlt:
+      itemId: 58216910436
+      shopId: 1891322681
+      link: "https://s.shopee.com.br/1Cxzduv6N"
+      loja: "Mizuno"
     variantes:
       - rotulo: "Versão feminina"
         asin: "B0GGJF3RHT"

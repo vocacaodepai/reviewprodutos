@@ -73,6 +73,13 @@ produtos:
     marca: "Sestini"
     modelo: "Bordo 10kg PP TSA"
     asin: "B0DVCHDVMH"
+    shopeeAlt:
+      itemId: 46968593577
+      shopId: 1003763592
+      link: "https://s.shopee.com.br/1BOvSTw7iU"
+      loja: "Falcon Line"
+      similar: true
+      titulo: "Mala de Viagem de Bordo 10KG ANAC em Polipropileno Para Levar na Cabine"
     imagem:
       src: "https://m.media-amazon.com/images/I/71T2Zgf6zKL._AC_SL1500_.jpg"
       fonte: amazon
@@ -112,6 +119,13 @@ produtos:
     marca: "Swissland"
     modelo: "YS21058"
     asin: "B09KM7HHQQ"
+    shopeeAlt:
+      itemId: 58211505062
+      shopId: 422102364
+      link: "https://s.shopee.com.br/9pgtmPtaBn"
+      loja: "BV Malas"
+      similar: true
+      titulo: "Mala Pequena Expansível 10Kg Bordo ANAC Fox Indy® Com Cadeado E Forro Interno"
     imagem:
       src: "https://m.media-amazon.com/images/I/51HLuFN-LGL._AC_SL1500_.jpg"
       fonte: amazon
@@ -150,6 +164,13 @@ produtos:
     marca: "Sestini"
     modelo: "Bordo 10kg PP Cadeado Embutido"
     asin: "B0HLMSSKPW"
+    shopeeAlt:
+      itemId: 46968593577
+      shopId: 1003763592
+      link: "https://s.shopee.com.br/1BOvSTw7iU"
+      loja: "Falcon Line"
+      similar: true
+      titulo: "Mala de Viagem de Bordo 10KG ANAC em Polipropileno Para Levar na Cabine"
     imagem:
       src: "https://m.media-amazon.com/images/I/51JXPBeYEsL._AC_SL1500_.jpg"
       fonte: amazon
@@ -188,6 +209,13 @@ produtos:
     marca: "Swiss Move"
     modelo: "Londres"
     asin: "B07CNY8G4C"
+    shopeeAlt:
+      itemId: 58272183884
+      shopId: 1917671826
+      link: "https://s.shopee.com.br/9V43NoleHB"
+      loja: "SwissMove"
+      similar: true
+      titulo: "Mala de viagem ABS Rodas 360° Removíveis Londres Swiss Move"
     imagem:
       src: "https://m.media-amazon.com/images/I/61L4caYDpIL._AC_SL1500_.jpg"
       fonte: amazon

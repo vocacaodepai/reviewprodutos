@@ -72,6 +72,13 @@ produtos:
     marca: "Faber-Castell"
     modelo: "Textliner Pastel 46 MT/15466"
     asin: "B08C6YGWGY"
+    shopeeAlt:
+      itemId: 8559492428
+      shopId: 400736454
+      link: "https://s.shopee.com.br/7VIyzcFOMz"
+      loja: "Lepok Papelaria"
+      similar: true
+      titulo: "Pincel marca texto Textliner 46 Amarelo Pastel MT/1546AM Faber-Castell"
     imagem:
       src: "https://m.media-amazon.com/images/I/61rYedzsFXL._AC_SL1500_.jpg"
       fonte: amazon

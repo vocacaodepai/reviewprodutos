@@ -26,6 +26,11 @@ produtos:
     marca: "Olympikus"
     modelo: "Atmos feminino (ref. 2I2-4315-010)"
     asin: "B0B2FSFPDY"
+    shopeeAlt:
+      itemId: 58206144838
+      shopId: 1172340783
+      link: "https://s.shopee.com.br/115VCAQbH3"
+      loja: "Shoestime"
     imagem:
       src: "https://m.media-amazon.com/images/I/51J5h12XH-L._AC_SL1500_.jpg"
       fonte: amazon

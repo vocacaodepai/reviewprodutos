@@ -26,6 +26,13 @@ produtos:
     marca: "Black+Decker"
     modelo: "BDCV370"
     asin: "B07TM6SVL7"
+    shopeeAlt:
+      itemId: 57109027586
+      shopId: 1530270722
+      link: "https://s.shopee.com.br/50bdzjiMyz"
+      loja: "Adapta Distribuidora"
+      similar: true
+      titulo: "Aspirador De Pó e Água Sem Fio a Bateria Black + Decker 3 bocais Bivolt APB3600-BR"
     imagem:
       src: "https://m.media-amazon.com/images/I/41-EloZUCJL._AC_SL1500_.jpg"
       fonte: amazon
@@ -75,6 +82,11 @@ produtos:
     marca: "Black+Decker"
     modelo: "BDCV610"
     asin: "B07TM7R9Q6"
+    shopeeAlt:
+      itemId: 23994438484
+      shopId: 1475265282
+      link: "https://s.shopee.com.br/80FFQEuMuV"
+      loja: "BLACK+DECKER"
     imagem:
       src: "https://m.media-amazon.com/images/I/714wsR+ThpL._AC_SL1500_.jpg"
       fonte: amazon

@@ -26,6 +26,11 @@ produtos:
     marca: "G-Tech"
     modelo: "Glass 10 (Balgl10)"
     asin: "B076VXRYGT"
+    shopeeAlt:
+      itemId: 22492931394
+      shopId: 609653471
+      link: "https://s.shopee.com.br/40j5UzAZ9d"
+      loja: "Quickfarm - Distribuidora Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/51strPHxyuL._AC_SL1500_.jpg"
       fonte: amazon

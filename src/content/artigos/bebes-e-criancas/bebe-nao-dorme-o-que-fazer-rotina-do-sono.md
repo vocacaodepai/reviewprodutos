@@ -65,6 +65,13 @@ produtos:
     marca: "Genérico"
     modelo: "Capivara Touch"
     asin: "B0GYHK9KKZ"
+    shopeeAlt:
+      itemId: 22497844890
+      shopId: 977334619
+      link: "https://s.shopee.com.br/40j6o8T3Vq"
+      loja: "GF STUFF"
+      similar: true
+      titulo: "Luminaria Abajur Pintinho Panda Porco Pato Capivara Led Colorido Silicone Touch Recarregavel Para Criança e Decorações"
     imagem:
       src: "https://m.media-amazon.com/images/I/51mc1MnBedL._AC_SL1500_.jpg"
       fonte: amazon
@@ -146,6 +153,13 @@ produtos:
     marca: "Comfort Air"
     modelo: "Comfort Air 2,2 L"
     asin: "B0FRJKVHXD"
+    shopeeAlt:
+      itemId: 58272917384
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/9Kkd9x8HNW"
+      loja: "Magalu"
+      similar: true
+      titulo: "Umidificador de Ar Ultrassônico Portátil Mondial Comfort Air 2 NUA-02 2,2L"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/51nZ+fzfsGL._AC_SL1500_.jpg"
@@ -185,6 +199,13 @@ produtos:
     marca: "SHOW HOME"
     modelo: "Blackout PVC 2,80 x 2,30"
     asin: "B097HT4DL2"
+    shopeeAlt:
+      itemId: 21698076408
+      shopId: 1404185850
+      link: "https://s.shopee.com.br/1Cy2o8HHF"
+      loja: "DG Enxovais."
+      similar: true
+      titulo: "Cortina Blackout PVC 100% Corta Luz Quarto Sala Cozinha Janela Impermeável Térmica Lavável Anti Mofo"
     imagem:
       src: "https://m.media-amazon.com/images/I/61-NZYj8COL._AC_SL1500_.jpg"
       fonte: amazon

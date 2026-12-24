@@ -69,6 +69,11 @@ produtos:
     marca: "Pedigree"
     modelo: "Carne e Vegetais Adultos Raças Médias e Grandes"
     asin: "B07Y2D5L87"
+    shopeeAlt:
+      itemId: 58267035337
+      shopId: 1760687231
+      link: "https://s.shopee.com.br/AUwaWGEl7D"
+      loja: "Petyard - São Paulo"
     imagem:
       src: "https://m.media-amazon.com/images/I/71L0ENSR46L._AC_SL1500_.jpg"
       fonte: amazon

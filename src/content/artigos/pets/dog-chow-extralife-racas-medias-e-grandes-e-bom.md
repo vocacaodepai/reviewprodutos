@@ -26,6 +26,13 @@ produtos:
     marca: "Purina"
     modelo: "Dog Chow Extralife Adultos Médios e Grandes"
     asin: "B09FQGQLWZ"
+    shopeeAlt:
+      itemId: 58211156464
+      shopId: 1760687231
+      link: "https://s.shopee.com.br/AKdANnki0o"
+      loja: "Petyard - São Paulo"
+      similar: true
+      titulo: "Ração Úmida para Cães Adultos Minis e Pequenos Extralife Sabor Frango Dog Chow 100G"
     imagem:
       src: "https://m.media-amazon.com/images/I/61hq3gBQnkL._AC_SL1500_.jpg"
       fonte: amazon

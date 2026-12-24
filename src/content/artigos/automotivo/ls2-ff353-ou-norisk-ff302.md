@@ -26,6 +26,13 @@ produtos:
     marca: "Norisk"
     modelo: "FF302"
     asin: "B07JNNV9X5"
+    shopeeAlt:
+      itemId: 22093231179
+      shopId: 564540214
+      link: "https://s.shopee.com.br/6AnbRP4KUO"
+      loja: "Motoryama"
+      similar: true
+      titulo: "CAPACETE NORISK FF302 MONOCOLOR MATTE BLACK PRETO FOSCO COM ÓCULOS INTERNO"
     imagem:
       src: "https://m.media-amazon.com/images/I/61eT2qEaOlL._AC_SL1500_.jpg"
       fonte: amazon

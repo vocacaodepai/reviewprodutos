@@ -26,6 +26,11 @@ produtos:
     marca: "La Roche-Posay"
     modelo: "Anthelios Airlicium+ FPS 80"
     asin: "B0BJ347WND"
+    shopeeAlt:
+      itemId: 23198017435
+      shopId: 1017612619
+      link: "https://s.shopee.com.br/3g6GJQFgrA"
+      loja: "CMX e-commerce"
     variantes:
       - rotulo: "Com cor 1.0"
         asin: "B0CCT3H2YJ"

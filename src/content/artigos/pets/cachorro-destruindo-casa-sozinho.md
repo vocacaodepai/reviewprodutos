@@ -74,6 +74,11 @@ produtos:
     marca: "Pet Games"
     modelo: "Monstrinho P"
     asin: "B07YBMNYYV"
+    shopeeAlt:
+      itemId: 18597636709
+      shopId: 1128600180
+      link: "https://s.shopee.com.br/2BHSaZTNOR"
+      loja: "Pet Friend Shop"
     imagem:
       src: "https://m.media-amazon.com/images/I/61tZAZVYgWL._AC_SL1500_.jpg"
       fonte: amazon
@@ -212,6 +217,11 @@ produtos:
     marca: "TP-Link"
     modelo: "Tapo C200"
     asin: "B07XLML2YS"
+    shopeeAlt:
+      itemId: 58203881306
+      shopId: 1719323300
+      link: "https://s.shopee.com.br/A00FU9aO2O"
+      loja: "TP-Link Brasil"
     voltagem: "Bivolt (fonte)"
     imagem:
       src: "https://m.media-amazon.com/images/I/41WQe9NiU6L._AC_SL1500_.jpg"

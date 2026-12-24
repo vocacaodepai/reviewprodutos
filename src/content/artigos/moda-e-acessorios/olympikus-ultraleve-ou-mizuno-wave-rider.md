@@ -26,6 +26,11 @@ produtos:
     marca: "Mizuno"
     modelo: "Wave Rider 29"
     asin: "B0GGJF3RHT"
+    shopeeAlt:
+      itemId: 58216910436
+      shopId: 1891322681
+      link: "https://s.shopee.com.br/1Cxzduv6N"
+      loja: "Mizuno"
     variantes:
       - rotulo: "Versão masculina"
         asin: "B0GFBQ18WT"
@@ -78,6 +83,11 @@ produtos:
     marca: "Olympikus"
     modelo: "Ultraleve 130G"
     asin: "B08CY3PKWT"
+    shopeeAlt:
+      itemId: 48561890050
+      shopId: 1559054473
+      link: "https://s.shopee.com.br/9Kkd7bjBkr"
+      loja: "Usee Brasil Sports"
     imagem:
       src: "https://m.media-amazon.com/images/I/51eX8EAvCbL._AC_SL1500_.jpg"
       fonte: amazon

@@ -73,6 +73,13 @@ produtos:
     marca: "Biofresh"
     modelo: "Cães Adultos Raças Médias"
     asin: "B08B4X7VH6"
+    shopeeAlt:
+      itemId: 58267027418
+      shopId: 1760687231
+      link: "https://s.shopee.com.br/4qIDpXMxCd"
+      loja: "Petyard - São Paulo"
+      similar: true
+      titulo: "Ração Seca Biofresh Mix de Carnes para Cães Sênior de Raças Pequenas e Mini 10.1kg"
     imagem:
       src: "https://m.media-amazon.com/images/I/61s+h7GUfML._AC_SL1500_.jpg"
       fonte: amazon

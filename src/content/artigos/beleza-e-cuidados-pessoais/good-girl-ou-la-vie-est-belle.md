@@ -26,6 +26,11 @@ produtos:
     marca: "Lancôme"
     modelo: "La Vie Est Belle"
     asin: "B008SBKTLI"
+    shopeeAlt:
+      itemId: 58216987130
+      shopId: 1856289436
+      link: "https://s.shopee.com.br/4VfNJE1Fdz"
+      loja: "DCC PARFUM"
     imagem:
       src: "https://m.media-amazon.com/images/I/71EoeGFUpHL._AC_SL1500_.jpg"
       fonte: amazon
@@ -75,6 +80,11 @@ produtos:
     marca: "Carolina Herrera"
     modelo: "Good Girl"
     asin: "B01IYBVIL6"
+    shopeeAlt:
+      itemId: 58220414724
+      shopId: 1331826475
+      link: "https://s.shopee.com.br/3B9zilfvd2"
+      loja: "Nova Era Cosméticos"
     imagem:
       src: "https://m.media-amazon.com/images/I/610a4U8dH1L._AC_SL1500_.jpg"
       fonte: amazon

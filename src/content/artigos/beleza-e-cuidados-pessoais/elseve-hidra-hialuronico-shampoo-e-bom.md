@@ -26,6 +26,11 @@ produtos:
     marca: "L'Oréal Paris"
     modelo: "Elseve Hidra Hialurônico"
     asin: "B08XLM1GHX"
+    shopeeAlt:
+      itemId: 57918321141
+      shopId: 1855095856
+      link: "https://s.shopee.com.br/1qec8EZxic"
+      loja: "L'Oréal Paris - Loja Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/61+TswvdRSL._AC_SL1500_.jpg"
       fonte: amazon

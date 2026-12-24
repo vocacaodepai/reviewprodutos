@@ -26,6 +26,11 @@ produtos:
     marca: "Nautika"
     modelo: "Indy GT 3/4"
     asin: "B01ISV1N9Y"
+    shopeeAlt:
+      itemId: 20697759596
+      shopId: 1078949207
+      link: "https://s.shopee.com.br/2qX9MieZ8H"
+      loja: "Mundo da Carabina Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/514nhOsuSwL._AC_SL1500_.jpg"
       fonte: amazon
@@ -68,6 +73,13 @@ produtos:
     marca: "Mor"
     modelo: "Luna 4 (9037)"
     asin: "B078MPP5GQ"
+    shopeeAlt:
+      itemId: 23817259446
+      shopId: 638399297
+      link: "https://s.shopee.com.br/8VBWBjDrSz"
+      loja: "Wala Place"
+      similar: true
+      titulo: "Barraca Iglu Luna 4 Pessoas Acampamento Camping Mor"
     imagem:
       src: "https://m.media-amazon.com/images/I/511nduD+z7L._AC_SL1500_.jpg"
       fonte: amazon

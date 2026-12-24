@@ -62,6 +62,13 @@ produtos:
   - nome: "POPIPEN Almofada Inflável de Suporte Lombar com bomba de ar manual"
     marca: "POPIPEN"
     asin: "B0C6T92FZC"
+    shopeeAlt:
+      itemId: 58256226181
+      shopId: 373288341
+      link: "https://s.shopee.com.br/8fUwMSM9YP"
+      loja: "Cellfy_BR"
+      similar: true
+      titulo: "Almofada Lombar Inflável Ergonômica Viagem Avião Apoio Carro Camping Portátil Suporte Costas"
     imagem:
       src: "https://m.media-amazon.com/images/I/81Dqzzt3ODL._AC_SL1500_.jpg"
       fonte: amazon

@@ -26,6 +26,11 @@ produtos:
     marca: "Mondial"
     modelo: "AFN-50-BI"
     asin: "B08HZBX16R"
+    shopeeAlt:
+      itemId: 16589927812
+      shopId: 898761179
+      link: "https://s.shopee.com.br/20y2LlCwkn"
+      loja: "Rep Store"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"
@@ -88,6 +93,11 @@ produtos:
     marca: "Electrolux"
     modelo: "EAF90"
     asin: "B0BYK9KP3W"
+    shopeeAlt:
+      itemId: 23098514551
+      shopId: 1526836548
+      link: "https://s.shopee.com.br/8AYbGvo9Zt"
+      loja: "Electrolux"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"

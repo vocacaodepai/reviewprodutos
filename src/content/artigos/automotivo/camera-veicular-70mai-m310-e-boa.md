@@ -25,6 +25,11 @@ produtos:
     marca: "70mai"
     modelo: "M310"
     asin: "B09P14VT3C"
+    shopeeAlt:
+      itemId: 58253108384
+      shopId: 1645033694
+      link: "https://s.shopee.com.br/80FF3idAmL"
+      loja: "70mai oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/71MFxs6dIaL._AC_SL1500_.jpg"
       fonte: amazon

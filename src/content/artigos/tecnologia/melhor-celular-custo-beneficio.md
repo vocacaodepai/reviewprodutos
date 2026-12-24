@@ -26,6 +26,13 @@ produtos:
     marca: "Samsung"
     modelo: "SM-A576"
     asin: "B0GVSVS9WH"
+    shopeeAlt:
+      itemId: 58258890166
+      shopId: 1537142489
+      link: "https://s.shopee.com.br/8AYfoX638g"
+      loja: "Samsung"
+      similar: true
+      titulo: "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7\", Recursos AI"
     variantes:
       - rotulo: "Versão 256 GB (azul-escuro)"
         asin: "B0GVSY9479"
@@ -84,6 +91,13 @@ produtos:
     marca: "Motorola"
     modelo: "XT2527"
     asin: "B0FCYPQ91Q"
+    shopeeAlt:
+      itemId: 58256288690
+      shopId: 1083800536
+      link: "https://s.shopee.com.br/1BOvUg2mYo"
+      loja: "Casas Bahia Oficial"
+      similar: true
+      titulo: "Smartphone Motorola Moto G86 5G Tela 6.7 pOLED 256GB 8GB RAM Câmera 50MP 4K IP69 Desbloqueado"
     variantes:
       - rotulo: "Versão 512 GB (verde-escuro)"
         asin: "B0FCYJ336S"
@@ -194,6 +208,11 @@ produtos:
     marca: "Xiaomi"
     modelo: "Redmi Note 15 Pro 5G"
     asin: "B0GH2MYVGG"
+    shopeeAlt:
+      itemId: 58253665587
+      shopId: 1263417865
+      link: "https://s.shopee.com.br/7KzYlPxhnS"
+      loja: "Loja Oficial Ouro"
     imagem:
       src: "https://m.media-amazon.com/images/I/51g7BMFjVjL._AC_SL1500_.jpg"
       fonte: amazon

@@ -26,6 +26,11 @@ produtos:
     marca: "Risqué"
     modelo: "Cremoso Rebu"
     asin: "B07F37Z49H"
+    shopeeAlt:
+      itemId: 43015510443
+      shopId: 560644869
+      link: "https://s.shopee.com.br/3VmqCo1K4u"
+      loja: "ZANUP"
     voltagem: "Não se aplica"
     imagem:
       src: "https://m.media-amazon.com/images/I/51lvv-9WJgL._AC_SL1500_.jpg"
@@ -74,6 +79,11 @@ produtos:
     marca: "Colorama"
     modelo: "Cremoso Vermelho Ivete"
     asin: "B07G35QP78"
+    shopeeAlt:
+      itemId: 55519240726
+      shopId: 560644869
+      link: "https://s.shopee.com.br/7Ag8ZYIA71"
+      loja: "ZANUP"
     voltagem: "Não se aplica"
     imagem:
       src: "https://m.media-amazon.com/images/I/51ghgEWTToL._AC_SL1500_.jpg"

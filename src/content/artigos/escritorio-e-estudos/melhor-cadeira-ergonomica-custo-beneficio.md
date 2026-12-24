@@ -26,6 +26,13 @@ produtos:
     marca: "DT3"
     modelo: "Vita"
     asin: "B0CX5NXZD3"
+    shopeeAlt:
+      itemId: 22194766046
+      shopId: 1552226494
+      link: "https://s.shopee.com.br/3g6GQNqm8j"
+      loja: "Terabyte Oficial"
+      similar: true
+      titulo: "Cadeira De Escritório DT3 Vita Super H, Ajustável, Ergonômica, Mesh, Cinza, 14392-9"
     imagem:
       src: "https://m.media-amazon.com/images/I/51zxmO-w3oL._AC_SL1500_.jpg"
       fonte: amazon
@@ -173,6 +180,11 @@ produtos:
     marca: "Luvinco"
     modelo: "Mônaco BT07"
     asin: "B0DQVLF642"
+    shopeeAlt:
+      itemId: 23193844232
+      shopId: 1495626487
+      link: "https://s.shopee.com.br/6VQRixLBe6"
+      loja: "LuvinCo"
     imagem:
       src: "https://m.media-amazon.com/images/I/61shX0F7OgL._AC_SL1500_.jpg"
       fonte: amazon

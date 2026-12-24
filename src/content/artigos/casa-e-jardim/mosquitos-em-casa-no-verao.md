@@ -26,6 +26,13 @@ produtos:
     marca: "SBP"
     modelo: "45 Noites, aparelho + refil de 35 ml"
     asin: "B07DZ9TWLX"
+    shopeeAlt:
+      itemId: 58219419285
+      shopId: 1311909681
+      link: "https://s.shopee.com.br/5LEUS3TSMc"
+      loja: "UP Decor Outlet"
+      similar: true
+      titulo: " Repelente Elétrico Líquido Raid 45 Noites + 1 Aparelho Bivolt Sem Cheiro Proteção Contra Insetos"
     imagem:
       src: "https://m.media-amazon.com/images/I/71Dp4QBrPML._AC_SL1500_.jpg"
       fonte: amazon
@@ -100,6 +107,13 @@ produtos:
     marca: "Genérica"
     modelo: "Raquete recarregável com LED, bivolt"
     asin: "B0GJGCRTKB"
+    shopeeAlt:
+      itemId: 23295378026
+      shopId: 1028974104
+      link: "https://s.shopee.com.br/3qPgcMBTlg"
+      loja: "Emily Bolsas"
+      similar: true
+      titulo: "Raquete Elétrica 110v~220v Mata Mosquito Recarregável Bivolt Mata Insetos Moscas e Pernilongos 4 Cores"
     imagem:
       src: "https://m.media-amazon.com/images/I/518OqZIAg5L._AC_SL1500_.jpg"
       fonte: amazon

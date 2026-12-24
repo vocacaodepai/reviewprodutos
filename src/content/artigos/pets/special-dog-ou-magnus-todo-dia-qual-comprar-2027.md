@@ -26,6 +26,11 @@ produtos:
     marca: "Special Dog"
     modelo: "Premium Carne Plus Adultos"
     asin: "B09L9QX3MW"
+    shopeeAlt:
+      itemId: 18697800693
+      shopId: 1182703116
+      link: "https://s.shopee.com.br/5qAkxqWkP3"
+      loja: "Super Pett"
     imagem:
       src: "https://m.media-amazon.com/images/I/61O+QHfzHmL._AC_SL1500_.jpg"
       fonte: amazon
@@ -66,6 +71,13 @@ produtos:
     marca: "Magnus (Adimax)"
     modelo: "Todo Dia Cães Adultos Carne"
     asin: "B0BY3K3HVW"
+    shopeeAlt:
+      itemId: 14604313620
+      shopId: 398944029
+      link: "https://s.shopee.com.br/7fcPD9ar0U"
+      loja: "Popular Pet"
+      similar: true
+      titulo: "Ração Magnus Todo Dia Cães Adultos Carne 15kg"
     imagem:
       src: "https://m.media-amazon.com/images/I/61UnjXnUvpL._AC_SL1500_.jpg"
       fonte: amazon

@@ -26,6 +26,11 @@ produtos:
     marca: "Bosch"
     modelo: "GSB 13 RE"
     asin: "B0C4Z6GF7J"
+    shopeeAlt:
+      itemId: 58263157154
+      shopId: 442555366
+      link: "https://s.shopee.com.br/9ARCsCUzFS"
+      loja: "GUIMEPA"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 127V"
@@ -82,6 +87,11 @@ produtos:
     marca: "WAP"
     modelo: "WF 12K4.2"
     asin: "B0F2JMYPQ9"
+    shopeeAlt:
+      itemId: 48206473159
+      shopId: 308244953
+      link: "https://s.shopee.com.br/9V3yrO0kG9"
+      loja: "GOTAGUA"
     voltagem: "Bivolt (carregador)"
     imagem:
       src: "https://m.media-amazon.com/images/I/71Bnm202WgL._AC_SL1500_.jpg"

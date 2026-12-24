@@ -25,6 +25,13 @@ produtos:
     marca: "Yangfit"
     modelo: "Kit Halter Ajustável 50 kg"
     asin: "B0FCPS1211"
+    shopeeAlt:
+      itemId: 58213748835
+      shopId: 1873757607
+      link: "https://s.shopee.com.br/3qPgd283ae"
+      loja: "CharmeLojaOF"
+      similar: true
+      titulo: "Kit Musculação Ajustável 10/15/20kg com Halteres Kettlebell Barra e Anilhas para Treino em Casa"
     imagem:
       src: "https://m.media-amazon.com/images/I/61vUR+CVlLL._AC_SL1500_.jpg"
       fonte: amazon

@@ -26,6 +26,11 @@ produtos:
     marca: "Penalty"
     modelo: "Max 1000 XXVI"
     asin: "B0H512DCL7"
+    shopeeAlt:
+      itemId: 58203299807
+      shopId: 919401703
+      link: "https://s.shopee.com.br/8AYfin4Fh5"
+      loja: "Penalty Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/61tpjYfSweL._AC_SL1500_.jpg"
       fonte: amazon

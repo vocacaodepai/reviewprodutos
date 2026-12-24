@@ -106,6 +106,11 @@ produtos:
     marca: "Sestini"
     modelo: "Rolling Crinkle 075796"
     asin: "B08S6V4Q7J"
+    shopeeAlt:
+      itemId: 58217753547
+      shopId: 1387274713
+      link: "https://s.shopee.com.br/5qAkwyb6Cv"
+      loja: "Droga Célia"
     variantes:
       - rotulo: "Cor Azul Neon"
         asin: "B0CLH8VPQN"
@@ -195,6 +200,11 @@ produtos:
     marca: "Sestini"
     modelo: "Connect"
     asin: "B0FGY84G34"
+    shopeeAlt:
+      itemId: 23298471938
+      shopId: 867958784
+      link: "https://s.shopee.com.br/1LiLaiitCU"
+      loja: "Sestini"
     imagem:
       src: "https://m.media-amazon.com/images/I/51RMonjb3vL._AC_SL1500_.jpg"
       fonte: amazon

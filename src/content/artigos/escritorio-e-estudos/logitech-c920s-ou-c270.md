@@ -26,6 +26,11 @@ produtos:
     marca: "Logitech"
     modelo: "C920s (960-001257)"
     asin: "B07K986YLL"
+    shopeeAlt:
+      itemId: 17829769514
+      shopId: 683223635
+      link: "https://s.shopee.com.br/40j6kCUkzi"
+      loja: "Inpower"
     imagem:
       src: "https://m.media-amazon.com/images/I/61-6uAf8soL._AC_SL1500_.jpg"
       fonte: amazon
@@ -75,6 +80,11 @@ produtos:
     marca: "Logitech"
     modelo: "C270"
     asin: "B01IFBKK3W"
+    shopeeAlt:
+      itemId: 54818992734
+      shopId: 344381236
+      link: "https://s.shopee.com.br/2gDhuY2WHL"
+      loja: "TNTinfoLoja"
     imagem:
       src: "https://m.media-amazon.com/images/I/51ChcfHOxlL._AC_SL1500_.jpg"
       fonte: amazon

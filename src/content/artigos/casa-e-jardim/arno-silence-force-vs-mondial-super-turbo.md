@@ -75,6 +75,11 @@ produtos:
     marca: "Mondial"
     modelo: "VTX-40-8P"
     asin: "B07YL7P5XY"
+    shopeeAlt:
+      itemId: 58219335987
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/4qIDiD8MI2"
+      loja: "Magalu"
     voltagem: "110V"
     variantes:
       - rotulo: "Versão 220V"

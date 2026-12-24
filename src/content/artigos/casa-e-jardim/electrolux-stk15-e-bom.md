@@ -26,6 +26,13 @@ produtos:
     marca: "Electrolux"
     modelo: "STK15"
     asin: "B094X2N4HV"
+    shopeeAlt:
+      itemId: 22693991306
+      shopId: 1526836548
+      link: "https://s.shopee.com.br/7KzYpeoGE6"
+      loja: "Electrolux"
+      similar: true
+      titulo: "Aspirador de Pó Vertical com Fio Electrolux 1450W 2 em 1 Ultra Filtro HEPA Cinza (STK15)"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"

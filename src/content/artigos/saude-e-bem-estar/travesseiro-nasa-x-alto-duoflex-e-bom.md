@@ -26,6 +26,11 @@ produtos:
     marca: "Duoflex"
     modelo: "NS3100"
     asin: "B07J2P72BH"
+    shopeeAlt:
+      itemId: 22098575102
+      shopId: 827328577
+      link: "https://s.shopee.com.br/1gLC0YCZqs"
+      loja: "PASCH ENXOVAIS"
     imagem:
       src: "https://m.media-amazon.com/images/I/51cEPzlydzL._AC_SL1500_.jpg"
       fonte: amazon

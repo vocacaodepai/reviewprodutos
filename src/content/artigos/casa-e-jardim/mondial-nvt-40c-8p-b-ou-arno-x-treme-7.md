@@ -26,6 +26,13 @@ produtos:
     marca: "Arno"
     modelo: "X-TREME 7 VE72"
     asin: "B0F8Y5473Y"
+    shopeeAlt:
+      itemId: 23793513220
+      shopId: 1059412251
+      link: "https://s.shopee.com.br/40j6raHGk0"
+      loja: "Webcontinental ES"
+      similar: true
+      titulo: "Ventilador de Coluna Arno VE7C X-treme 40CM 7 Pás Preto e Azul 127V"
     voltagem: "110V"
     variantes:
       - rotulo: "Versão 220V"
@@ -74,6 +81,11 @@ produtos:
     marca: "Mondial"
     modelo: "Turbo NVT-40C-8P-B"
     asin: "B0D9C6BF2F"
+    shopeeAlt:
+      itemId: 58269791215
+      shopId: 1388709282
+      link: "https://s.shopee.com.br/5LEUJUshCe"
+      loja: "Belmicro Oficial"
     voltagem: "110V"
     variantes:
       - rotulo: "Versão 220V"

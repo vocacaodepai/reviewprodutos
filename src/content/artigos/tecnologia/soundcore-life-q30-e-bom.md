@@ -26,6 +26,13 @@ produtos:
     marca: "Anker (Soundcore)"
     modelo: "Life Q30 (A3028)"
     asin: "B08HMWZBXC"
+    shopeeAlt:
+      itemId: 50161107933
+      shopId: 1006215031
+      link: "https://s.shopee.com.br/1Cy5amJLp"
+      loja: "Choice Oficial"
+      similar: true
+      titulo: "Almofadas de Ouvido de Proteína para Fones Anker Soundcore Life Q30 Q35"
     imagem:
       src: "https://m.media-amazon.com/images/I/61djooiCKWL._AC_SL1500_.jpg"
       fonte: amazon

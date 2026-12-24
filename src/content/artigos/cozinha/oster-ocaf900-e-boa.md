@@ -26,6 +26,11 @@ produtos:
     marca: "Oster"
     modelo: "OCAF900"
     asin: "B0CY2Z1KPS"
+    shopeeAlt:
+      itemId: 22594065041
+      shopId: 594505542
+      link: "https://s.shopee.com.br/2BHSYWagEU"
+      loja: "NS Service"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"

@@ -68,6 +68,11 @@ produtos:
     marca: "Samsung"
     modelo: "HW-B450F"
     asin: "B0FRHSY74T"
+    shopeeAlt:
+      itemId: 58269760751
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/6fjrxtGeHv"
+      loja: "Magalu"
     imagem:
       src: "https://m.media-amazon.com/images/I/41CBZQid2xL._AC_SL1500_.jpg"
       fonte: amazon
@@ -116,6 +121,11 @@ produtos:
     marca: "LG"
     modelo: "S40T"
     asin: "B0D9KJHRXN"
+    shopeeAlt:
+      itemId: 58259028136
+      shopId: 1083800536
+      link: "https://s.shopee.com.br/8AYbIg1Ndk"
+      loja: "Casas Bahia Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/71E+8TlqHUL._AC_SL1500_.jpg"
       fonte: amazon
@@ -164,6 +174,13 @@ produtos:
     marca: "JBL"
     modelo: "Cinema SB180"
     asin: "B0CT922NH7"
+    shopeeAlt:
+      itemId: 58220457820
+      shopId: 1930141978
+      link: "https://s.shopee.com.br/5Av4FxTEtq"
+      loja: "Kabum"
+      similar: true
+      titulo: "Soundbar JBL Cinema SB180, Bluetooth, 110W, com Subwoofer, 2.1 Canais, Preta - JBLSB180BLKBR"
     imagem:
       src: "https://m.media-amazon.com/images/I/51rDbX0su5L._AC_SL1500_.jpg"
       fonte: amazon

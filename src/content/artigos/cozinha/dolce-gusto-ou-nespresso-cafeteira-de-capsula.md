@@ -83,6 +83,11 @@ produtos:
     marca: "Arno"
     modelo: "Genio S Basic DGS1"
     asin: "B08JPFLYGW"
+    shopeeAlt:
+      itemId: 15895285972
+      shopId: 889942432
+      link: "https://s.shopee.com.br/60UB7FY5JZ"
+      loja: "LojasBenoit"
     voltagem: "110V"
     variantes:
       - rotulo: "Versão 220V"

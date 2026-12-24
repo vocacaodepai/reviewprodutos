@@ -26,6 +26,11 @@ produtos:
     marca: "Acte Sports"
     modelo: "T61"
     asin: "B07FQQ6DKD"
+    shopeeAlt:
+      itemId: 23993723122
+      shopId: 424114018
+      link: "https://s.shopee.com.br/9V43IfwCF3"
+      loja: "Grupo Nautika"
     imagem:
       src: "https://m.media-amazon.com/images/I/51YU0PfaHKL._AC_SL1500_.jpg"
       fonte: amazon

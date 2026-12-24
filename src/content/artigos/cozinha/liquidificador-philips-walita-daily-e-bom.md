@@ -25,6 +25,11 @@ produtos:
     marca: "Philips Walita"
     modelo: "RI2110"
     asin: "B07PYJLG2R"
+    shopeeAlt:
+      itemId: 22499799591
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/8VBRfYzolO"
+      loja: "Magalu"
     imagem:
       src: "https://m.media-amazon.com/images/I/61bTk01CtCS._AC_SL1500_.jpg"
       fonte: amazon

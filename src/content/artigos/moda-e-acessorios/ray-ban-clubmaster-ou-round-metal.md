@@ -26,6 +26,13 @@ produtos:
     marca: "Ray-Ban"
     modelo: "Clubmaster Classic RB3016 W0366 51"
     asin: "B00346VLGE"
+    shopeeAlt:
+      itemId: 23294339827
+      shopId: 418189829
+      link: "https://s.shopee.com.br/2qX9RlNmQF"
+      loja: "Relógios Campana"
+      similar: true
+      titulo: "Óculos De Sol Ray Ban Wayfarer Classic RB2140 Tamanho 50"
     imagem:
       src: "https://m.media-amazon.com/images/I/51JveG4Vy-L._AC_SL1500_.jpg"
       fonte: amazon
@@ -74,6 +81,13 @@ produtos:
     marca: "Ray-Ban"
     modelo: "Round Metal RB3447 001 50"
     asin: "B0047026MY"
+    shopeeAlt:
+      itemId: 23294339827
+      shopId: 418189829
+      link: "https://s.shopee.com.br/2qX9RlNmQF"
+      loja: "Relógios Campana"
+      similar: true
+      titulo: "Óculos De Sol Ray Ban Wayfarer Classic RB2140 Tamanho 50"
     imagem:
       src: "https://m.media-amazon.com/images/I/51IZhvVBltL._AC_SL1500_.jpg"
       fonte: amazon

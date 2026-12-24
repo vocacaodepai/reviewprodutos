@@ -26,6 +26,11 @@ produtos:
     marca: "Waterpik"
     modelo: "WP-100"
     asin: "B006PH6146"
+    shopeeAlt:
+      itemId: 20603471721
+      shopId: 243567861
+      link: "https://s.shopee.com.br/AKdAKHSpdR"
+      loja: "home & living"
     voltagem: "110V"
     imagem:
       src: "https://m.media-amazon.com/images/I/517P4srEEEL._AC_SL1500_.jpg"
@@ -70,6 +75,13 @@ produtos:
     marca: "Oral-B"
     modelo: "Essential Floss 50 m"
     asin: "B0101ARBSC"
+    shopeeAlt:
+      itemId: 13846302804
+      shopId: 353664457
+      link: "https://s.shopee.com.br/AAJkBtFNqR"
+      loja: "P&G Brasil Loja Oficial By Sage’s"
+      similar: true
+      titulo: "Fio dental Oral-B Essential Floss 50m"
     imagem:
       src: "https://m.media-amazon.com/images/I/617Fptg0azL._AC_SL1500_.jpg"
       fonte: amazon

@@ -70,6 +70,13 @@ produtos:
     marca: "Philco"
     modelo: "Soft Brush (055401022)"
     asin: "B076X59GL4"
+    shopeeAlt:
+      itemId: 23093477713
+      shopId: 442555366
+      link: "https://s.shopee.com.br/9ARCy04MGb"
+      loja: "GUIMEPA"
+      similar: true
+      titulo: "Escova Secadora de Cabelos Soft Brush 1200W Philco 220V"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"

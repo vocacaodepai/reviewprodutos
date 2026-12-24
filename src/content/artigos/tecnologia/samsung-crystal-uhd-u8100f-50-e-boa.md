@@ -26,6 +26,13 @@ produtos:
     marca: "Samsung"
     modelo: "UN50U8100FGXZD"
     asin: "B0F5X5D7PQ"
+    shopeeAlt:
+      itemId: 58270527385
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/2BHSfWasLO"
+      loja: "Magalu"
+      similar: true
+      titulo: "Smart TV 50\" Samsung 4K UHD Crystal UHD UN50U8000HGXZD One UI Tizen 2026"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/81QsB0GMcyL._AC_SL1500_.jpg"

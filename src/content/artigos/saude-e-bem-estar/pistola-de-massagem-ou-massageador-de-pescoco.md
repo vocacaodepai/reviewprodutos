@@ -26,6 +26,11 @@ produtos:
     marca: "Relaxmedic"
     modelo: "Mini Deep Therapy"
     asin: "B0BNP2LMQL"
+    shopeeAlt:
+      itemId: 19899305263
+      shopId: 1050227476
+      link: "https://s.shopee.com.br/9Kkbq67dES"
+      loja: "Relaxmedic"
     variantes:
       - rotulo: "Versão cinza"
         asin: "B0BNP1JFYK"
@@ -82,6 +87,11 @@ produtos:
     marca: "Genis Relax"
     modelo: "Neck Spa"
     asin: "B0DSCG4DL4"
+    shopeeAlt:
+      itemId: 22798120578
+      shopId: 810071078
+      link: "https://s.shopee.com.br/2LasnktKDz"
+      loja: "Polishop"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/61ZhX1iROUL._AC_SL1500_.jpg"

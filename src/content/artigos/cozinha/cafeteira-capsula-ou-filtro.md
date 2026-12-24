@@ -75,6 +75,11 @@ produtos:
     marca: "Oster"
     modelo: "OCAF650"
     asin: "B002NLADVU"
+    shopeeAlt:
+      itemId: 21398880976
+      shopId: 1059412251
+      link: "https://s.shopee.com.br/8VBUrG2eAU"
+      loja: "Webcontinental ES"
     voltagem: "127V"
     imagem:
       src: "https://m.media-amazon.com/images/I/519BDmdlA2L._AC_SL1500_.jpg"

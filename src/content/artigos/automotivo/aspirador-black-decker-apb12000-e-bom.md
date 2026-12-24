@@ -26,6 +26,11 @@ produtos:
     marca: "Black+Decker"
     modelo: "APB12000"
     asin: "B09ZKP7HBB"
+    shopeeAlt:
+      itemId: 29043447072
+      shopId: 1042011939
+      link: "https://s.shopee.com.br/80FFQDhEI4"
+      loja: "INTER LEVEL BRASIL"
     imagem:
       src: "https://m.media-amazon.com/images/I/41JulnXoQ2L._AC_SL1500_.jpg"
       fonte: amazon

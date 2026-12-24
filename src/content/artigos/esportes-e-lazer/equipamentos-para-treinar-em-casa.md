@@ -70,6 +70,13 @@ produtos:
     marca: "Yangfit"
     modelo: "Tapete NBR 183 x 61 x 1,0 cm com bolsa"
     asin: "B07PF174GF"
+    shopeeAlt:
+      itemId: 23397744395
+      shopId: 1025221483
+      link: "https://s.shopee.com.br/907mmTBerh"
+      loja: "SUPER VITTA COLOR"
+      similar: true
+      titulo: "Tapete de yoga NBR novo material Tapete de Pilates 10mm  espesso 60x180cm Com alça de transporte Leve Antiderrapante"
     imagem:
       src: "https://m.media-amazon.com/images/I/515rXAnnOkL._AC_SL1500_.jpg"
       fonte: amazon
@@ -107,6 +114,11 @@ produtos:
     marca: "Yangfit"
     modelo: "Speed Rope Rolamento e Pegada Anatômica"
     asin: "B096PQNBKD"
+    shopeeAlt:
+      itemId: 8463851310
+      shopId: 443802549
+      link: "https://s.shopee.com.br/9V43IoS5tb"
+      loja: "Yangfit"
     imagem:
       src: "https://m.media-amazon.com/images/I/61EiguyttIS._AC_SL1500_.jpg"
       fonte: amazon
@@ -144,6 +156,13 @@ produtos:
     marca: "Yangfit"
     modelo: "Kit HomeGym 25 kg (KITPESO25KGAMA)"
     asin: "B0C1PJYVTG"
+    shopeeAlt:
+      itemId: 22098719730
+      shopId: 1224330887
+      link: "https://s.shopee.com.br/6q3ICUtW76"
+      loja: "Tudo Esportes"
+      similar: true
+      titulo: "Kit Halteres Anilhas Barras e Kettlebell Ajustável BLACK - até 20kg  Treino completo em casa"
     imagem:
       src: "https://m.media-amazon.com/images/I/61KHQJ+Z+bL._AC_SL1500_.jpg"
       fonte: amazon

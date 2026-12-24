@@ -26,6 +26,11 @@ produtos:
     marca: "Sony"
     modelo: "DualSense CFI-ZCT1W"
     asin: "B0CQKLS4RP"
+    shopeeAlt:
+      itemId: 58270468354
+      shopId: 1930141978
+      link: "https://s.shopee.com.br/AKdAKbP9WN"
+      loja: "Kabum"
     imagem:
       src: "https://m.media-amazon.com/images/I/51PmeLGEkML._AC_SL1500_.jpg"
       fonte: amazon

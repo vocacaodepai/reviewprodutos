@@ -78,6 +78,13 @@ produtos:
     marca: "Pedigree"
     modelo: "Filhotes Raças Médias e Grandes"
     asin: "B07XL1JZNR"
+    shopeeAlt:
+      itemId: 58261150136
+      shopId: 1760687231
+      link: "https://s.shopee.com.br/60UBE0AQxQ"
+      loja: "Petyard - São Paulo"
+      similar: true
+      titulo: "Ração Seca para Cães Filhotes Sabor Carne, Frango e Cereais Pedigree 900g"
     imagem:
       src: "https://m.media-amazon.com/images/I/71Vm9pg7wxL._AC_SL1500_.jpg"
       fonte: amazon

@@ -25,6 +25,13 @@ produtos:
   - nome: "Baseus Suporte Veicular Magnético 360° Universal para Celular"
     marca: "Baseus"
     asin: "B01LXJRK27"
+    shopeeAlt:
+      itemId: 20999447436
+      shopId: 763682080
+      link: "https://s.shopee.com.br/5Auzj7RDBC"
+      loja: "jinlin019"
+      similar: true
+      titulo: "H'maston CJ-51 Suporte Veicular Magnético Para Carro Celular Universal 360°"
     imagem:
       src: "https://m.media-amazon.com/images/I/51R3zeTgRcL._AC_SL1500_.jpg"
       fonte: amazon

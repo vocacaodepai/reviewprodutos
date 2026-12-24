@@ -26,6 +26,11 @@ produtos:
     marca: "Fischer"
     modelo: "Gourmet Grill 44L"
     asin: "B0B574HHY8"
+    shopeeAlt:
+      itemId: 29340285869
+      shopId: 1343318906
+      link: "https://s.shopee.com.br/AUwaTYC5ab"
+      loja: "NegociuN"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"

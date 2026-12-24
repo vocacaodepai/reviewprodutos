@@ -26,6 +26,11 @@ produtos:
     marca: "Black+Decker"
     modelo: "TM500K"
     asin: "B076YCRPP8"
+    shopeeAlt:
+      itemId: 15432825382
+      shopId: 380456261
+      link: "https://s.shopee.com.br/1gLBwOkOqu"
+      loja: "C-JAU Ferramentas"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 110 V (TM500KBR)"
@@ -70,6 +75,11 @@ produtos:
     marca: "Makita"
     modelo: "M0801B"
     asin: "B01GFYOX5M"
+    shopeeAlt:
+      itemId: 58263454087
+      shopId: 380456261
+      link: "https://s.shopee.com.br/1W1lk6BmBy"
+      loja: "C-JAU Ferramentas"
     voltagem: "220V"
     imagem:
       src: "https://m.media-amazon.com/images/I/517Z1L03MpL._AC_SL1500_.jpg"

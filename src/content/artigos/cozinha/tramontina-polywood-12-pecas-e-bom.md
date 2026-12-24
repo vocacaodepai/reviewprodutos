@@ -24,6 +24,13 @@ produtos:
     marca: "Tramontina"
     modelo: "21199711"
     asin: "B00KD7ANL6"
+    shopeeAlt:
+      itemId: 23095288479
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/2Laspr2GpX"
+      loja: "Magalu"
+      similar: true
+      titulo: "Jogo de Talheres Tramontina Inox para Churrasco Dynamic Jumbo Quantidade 12 Peças"
     imagem:
       src: "https://m.media-amazon.com/images/I/81MLC0cnJqL._AC_SL1500_.jpg"
       fonte: amazon

@@ -26,6 +26,13 @@ produtos:
     marca: "Dux Nutrition (Dux Human Health)"
     modelo: "Whey Protein Concentrado 900 g"
     asin: "B07MS89BTP"
+    shopeeAlt:
+      itemId: 14756783306
+      shopId: 434195734
+      link: "https://s.shopee.com.br/7Ag8cQGnEB"
+      loja: "DaFabricaSuplementos"
+      similar: true
+      titulo: "Whey Protein Concentrado 900g Dux Nutrition Human Health"
     imagem:
       src: "https://m.media-amazon.com/images/I/71gzdbMsTKL._AC_SL1500_.jpg"
       fonte: amazon
@@ -73,6 +80,13 @@ produtos:
     marca: "Max Titanium"
     modelo: "100% Whey 900 g (pote)"
     asin: "B08N355S9G"
+    shopeeAlt:
+      itemId: 42874795763
+      shopId: 1160496125
+      link: "https://s.shopee.com.br/qm54n5AKV"
+      loja: "xtuned_store2"
+      similar: true
+      titulo: "100% Whey Protein Pote - 900g - Max Titanium"
     imagem:
       src: "https://m.media-amazon.com/images/I/51-nffFN1AL._AC_SL1500_.jpg"
       fonte: amazon
@@ -214,6 +228,13 @@ produtos:
     marca: "Integralmédica"
     modelo: "Whey 100% Pure 907 g"
     asin: "B07LCRNJGV"
+    shopeeAlt:
+      itemId: 17459797702
+      shopId: 446247790
+      link: "https://s.shopee.com.br/1BOvTQTxXO"
+      loja: "Loja do Suplemento Oficial"
+      similar: true
+      titulo: "Whey Protein Concentrado 100% Pure 900g WPC 80 - Espartanos"
     imagem:
       src: "https://m.media-amazon.com/images/I/71qtK+-rkdL._AC_SL1500_.jpg"
       fonte: amazon
@@ -260,6 +281,13 @@ produtos:
     marca: "Black Skull"
     modelo: "Whey 100% HD 900 g"
     asin: "B09NR163WM"
+    shopeeAlt:
+      itemId: 58213449448
+      shopId: 854081664
+      link: "https://s.shopee.com.br/BWOHbJkdl"
+      loja: "BLACK SKULL ®"
+      similar: true
+      titulo: "Combo Whey 100% HD 900g + Coqueteleira - Black Skull"
     imagem:
       src: "https://m.media-amazon.com/images/I/61Z2-OTg0mL._AC_SL1500_.jpg"
       fonte: amazon

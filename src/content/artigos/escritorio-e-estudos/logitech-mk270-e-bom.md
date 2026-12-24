@@ -26,6 +26,11 @@ produtos:
     marca: "Logitech"
     modelo: "MK270 920-004433"
     asin: "B074WL3VZF"
+    shopeeAlt:
+      itemId: 22794161645
+      shopId: 778397589
+      link: "https://s.shopee.com.br/20y2MRVafD"
+      loja: "ITX-GAMER"
     imagem:
       src: "https://m.media-amazon.com/images/I/81XYvcl5rlL._AC_SL1500_.jpg"
       fonte: amazon

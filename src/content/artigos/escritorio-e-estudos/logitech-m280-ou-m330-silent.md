@@ -26,6 +26,11 @@ produtos:
     marca: "Logitech"
     modelo: "M280"
     asin: "B00UC1R80C"
+    shopeeAlt:
+      itemId: 58218241555
+      shopId: 1668186272
+      link: "https://s.shopee.com.br/W9EZpSqyf"
+      loja: "lojagigantec"
     imagem:
       src: "https://m.media-amazon.com/images/I/61zkMRx+mpL._AC_SL1500_.jpg"
       fonte: amazon

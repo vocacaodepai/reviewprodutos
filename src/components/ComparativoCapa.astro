@@ -30,7 +30,8 @@ const eager = variant === 'capa';
           <p class="mt-2 font-bold leading-snug">{p.nome}</p>
           <p class="mt-1 text-xs muted">Nota {formatNota(p.nota)}/10</p>
           <a href={url} rel="sponsored nofollow noopener" target="_blank" class="btn-buy mt-auto w-full pt-0 text-sm" data-asin={produtoId(p)} data-track="affiliate-click"><Icon name="cart" size={16} /> Comprar agora na {lojaNome(p)}</a>
-          {alt && <a href={alt.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee mt-2 w-full text-sm" data-asin={alt.id} data-track="affiliate-click"><Icon name="cart" size={16} /> Comprar agora na Shopee</a>}
+          {alt && <a href={alt.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee mt-2 w-full text-sm" data-asin={alt.id} data-track="affiliate-click"><Icon name="cart" size={16} /> {alt.rotulo}</a>}
+          {alt?.similar && <p class="mt-1 text-[11px] leading-snug muted">{alt.nota}</p>}
         </div>
       );
     })}

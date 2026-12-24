@@ -26,6 +26,13 @@ produtos:
     marca: "JBL"
     modelo: "Go 4"
     asin: "B0CX5C6WP3"
+    shopeeAlt:
+      itemId: 23998775294
+      shopId: 1573953914
+      link: "https://s.shopee.com.br/5frKqvm3Rl"
+      loja: "Inova Loja Oficial"
+      similar: true
+      titulo: "Inova caixa de som blootooth Portátil Go 4 Com Bateria Esportiva À Prova D 'Água pen drive FM TWS caixinha de som"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/71HdLDJEEUL._AC_SL1500_.jpg"

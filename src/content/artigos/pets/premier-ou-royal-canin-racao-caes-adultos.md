@@ -76,6 +76,13 @@ produtos:
     marca: "Royal Canin"
     modelo: "Medium Adult (Size Health Nutrition)"
     asin: "B0FC4DCWX1"
+    shopeeAlt:
+      itemId: 22095012396
+      shopId: 1760687231
+      link: "https://s.shopee.com.br/5Av4EWcrWW"
+      loja: "Petyard - São Paulo"
+      similar: true
+      titulo: "Ração Seca Royal Canin Medium Adult para Cães Adultos de Porte Médio - 2,5 Kg"
     imagem:
       src: "https://m.media-amazon.com/images/I/61JCrLPhqEL._AC_SL1500_.jpg"
       fonte: amazon

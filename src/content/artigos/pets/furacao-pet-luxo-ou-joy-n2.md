@@ -26,6 +26,13 @@ produtos:
     marca: "Furacão Pet"
     modelo: "Luxo Nº 2"
     asin: "B07TYXFC3H"
+    shopeeAlt:
+      itemId: 21597667565
+      shopId: 1231313722
+      link: "https://s.shopee.com.br/1qecHJbKDa"
+      loja: "MgnStore."
+      similar: true
+      titulo: "Caixa de Transporte Luxo Furacão Pet N2 Médio até 12kg para Cães e Gatos com Trava de Segurança"
     imagem:
       src: "https://m.media-amazon.com/images/I/51FeOSowPAL._AC_SL1500_.jpg"
       fonte: amazon
@@ -75,6 +82,13 @@ produtos:
     marca: "Furacão Pet"
     modelo: "Joy Nº 2"
     asin: "B0BZG9T1C5"
+    shopeeAlt:
+      itemId: 21597667565
+      shopId: 1231313722
+      link: "https://s.shopee.com.br/1qecHJbKDa"
+      loja: "MgnStore."
+      similar: true
+      titulo: "Caixa de Transporte Luxo Furacão Pet N2 Médio até 12kg para Cães e Gatos com Trava de Segurança"
     imagem:
       src: "https://m.media-amazon.com/images/I/51TcgG6MBLL._AC_SL1500_.jpg"
       fonte: amazon

@@ -67,6 +67,11 @@ produtos:
     marca: "Adidas"
     modelo: "Adizero SL"
     asin: "B0CRFTSHPX"
+    shopeeAlt:
+      itemId: 58213661531
+      shopId: 1172340783
+      link: "https://s.shopee.com.br/LpoORK0PL"
+      loja: "Shoestime"
     imagem:
       src: "https://m.media-amazon.com/images/I/71tjr+SJwGL._AC_SL1500_.jpg"
       fonte: amazon

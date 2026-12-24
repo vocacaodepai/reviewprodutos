@@ -50,6 +50,10 @@ const produto = z.object({
       shopId: z.number().int().positive(),
       link: z.url().refine((u) => /^https:\/\/s\.shopee\.com\.br\//.test(u), { error: 'link da Shopee precisa ser o offerLink curto (https://s.shopee.com.br/...) gerado pela API de Afiliados' }),
       loja: z.string().min(2).max(80).optional(),
+      /** true = não há o mesmo produto na Shopee: o botão vira "Ver opção similar na Shopee" e o artigo explica que é um similar. */
+      similar: z.boolean().default(false),
+      /** Título do anúncio similar, mostrado na explicação. */
+      titulo: z.string().min(3).max(160).optional(),
     })
     .optional(),
   /**

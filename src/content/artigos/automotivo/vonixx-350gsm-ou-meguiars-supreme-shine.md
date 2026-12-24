@@ -64,6 +64,11 @@ produtos:
     marca: "Vonixx"
     modelo: "Toalha de Secagem 50x90 350GSM"
     asin: "B094RFG1JH"
+    shopeeAlt:
+      itemId: 43084390403
+      shopId: 1186578336
+      link: "https://s.shopee.com.br/2gDj7APfYh"
+      loja: "destra distribuidora"
     imagem:
       src: "https://m.media-amazon.com/images/I/517Qzppk33L._AC_SL1500_.jpg"
       fonte: amazon

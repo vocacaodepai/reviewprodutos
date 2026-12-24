@@ -26,6 +26,13 @@ produtos:
     marca: "Lola Cosmetics"
     modelo: "Meu Cacho Minha Vida Máscara 450 g"
     asin: "B07SLGHB35"
+    shopeeAlt:
+      itemId: 23197335980
+      shopId: 322432427
+      link: "https://s.shopee.com.br/LpoRgQo52"
+      loja: "Amor de Make Oficial"
+      similar: true
+      titulo: "Condicionador Lola Cosmetics Meu Cacho Minha Vida 500g"
     imagem:
       src: "https://m.media-amazon.com/images/I/61xqM0kKJjL._AC_SL1500_.jpg"
       fonte: amazon

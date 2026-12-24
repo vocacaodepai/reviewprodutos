@@ -26,6 +26,13 @@ produtos:
     marca: "Philips Walita"
     modelo: "HD9202/91 (127 V) e HD9202/90 (220 V)"
     asin: "B0CQRYMXN6"
+    shopeeAlt:
+      itemId: 23594659279
+      shopId: 854082976
+      link: "https://s.shopee.com.br/115TugfmPQ"
+      loja: "Fast Shop Oficial"
+      similar: true
+      titulo: "Fritadeira Airfryer Philips Walita Série 3000 - NA341"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V (HD9202/90)"

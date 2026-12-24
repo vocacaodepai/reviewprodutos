@@ -26,6 +26,13 @@ produtos:
     marca: "Ray-Ban"
     modelo: "Aviator Clássico RB3025L L0205 58"
     asin: "B01G8LC44O"
+    shopeeAlt:
+      itemId: 23294339827
+      shopId: 418189829
+      link: "https://s.shopee.com.br/2qX9RlNmQF"
+      loja: "Relógios Campana"
+      similar: true
+      titulo: "Óculos De Sol Ray Ban Wayfarer Classic RB2140 Tamanho 50"
     imagem:
       src: "https://m.media-amazon.com/images/I/51uQa4bj9tL._AC_SL1500_.jpg"
       fonte: amazon

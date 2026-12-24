@@ -26,6 +26,13 @@ produtos:
     marca: "Acer"
     modelo: "Aspire Go 15 AG15-71P-53GM"
     asin: "B0GXX88438"
+    shopeeAlt:
+      itemId: 58219487598
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/7Ag8dbzcSx"
+      loja: "Magalu"
+      similar: true
+      titulo: "Notebook Acer Aspire Go 15 AG15-51P-35JZ Intel Core i3 8GB RAM 256GB SSD 15,3\" Windows 11 NX.JGFAL.005"
     imagem:
       src: "https://m.media-amazon.com/images/I/51Hlm4AAaIL._AC_SL1500_.jpg"
       fonte: amazon
@@ -77,6 +84,13 @@ produtos:
     marca: "Lenovo"
     modelo: "IdeaPad Slim 3 15AMN8 83V80000BO"
     asin: "B0H9BR4QDP"
+    shopeeAlt:
+      itemId: 58269245894
+      shopId: 1927888676
+      link: "https://s.shopee.com.br/2VuJ52mfAo"
+      loja: "LENOVO LOJA OFICIAL"
+      similar: true
+      titulo: "Notebook Lenovo IdeaPad Slim 3 15AMN8 AMD Ryzen 5 7520U 8GB 512GB SSD Windows 11 Home 15.6\" - 83V80000BO"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/51pjE57Ze8L._AC_SL1500_.jpg"

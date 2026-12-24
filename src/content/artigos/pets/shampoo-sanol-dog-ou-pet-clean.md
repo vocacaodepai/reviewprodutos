@@ -26,6 +26,11 @@ produtos:
     marca: "Sanol Dog"
     modelo: "Pele Sensível 500 ml"
     asin: "B07XS8Z4JG"
+    shopeeAlt:
+      itemId: 58254815708
+      shopId: 284829548
+      link: "https://s.shopee.com.br/5Av4Abe5Zy"
+      loja: "Agropet Store Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/71COkFnN5tL._AC_SL1500_.jpg"
       fonte: amazon

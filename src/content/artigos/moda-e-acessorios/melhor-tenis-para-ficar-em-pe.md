@@ -75,6 +75,11 @@ produtos:
     marca: "Skechers"
     modelo: "Go Walk Arch Fit 2.0 - Cassy (125346)"
     asin: "B0GM3QQBZ3"
+    shopeeAlt:
+      itemId: 58259316215
+      shopId: 373767126
+      link: "https://s.shopee.com.br/1Cy0JHbzw"
+      loja: "TAYSA CALCADOS E CONFECCOES"
     imagem:
       src: "https://m.media-amazon.com/images/I/71OZ1Pl4tJL._AC_SL1500_.jpg"
       fonte: amazon
@@ -122,6 +127,13 @@ produtos:
     marca: "Olympikus"
     modelo: "Corre Max"
     asin: "B0DS6MT45F"
+    shopeeAlt:
+      itemId: 58206116695
+      shopId: 1314243679
+      link: "https://s.shopee.com.br/7pvpOrKqgP"
+      loja: "Tubarão Max"
+      similar: true
+      titulo: "Tênis de Corrida Corre Max Unissex Confortável - Olympikus"
     imagem:
       src: "https://m.media-amazon.com/images/I/511mSOWs7KL._AC_SL1500_.jpg"
       fonte: amazon
@@ -171,6 +183,11 @@ produtos:
     marca: "Olympikus"
     modelo: "Atmos"
     asin: "B0B2FSFPDY"
+    shopeeAlt:
+      itemId: 58206144838
+      shopId: 1172340783
+      link: "https://s.shopee.com.br/115VCAQbH3"
+      loja: "Shoestime"
     imagem:
       src: "https://m.media-amazon.com/images/I/51J5h12XH-L._AC_SL1500_.jpg"
       fonte: amazon

@@ -66,6 +66,11 @@ produtos:
     marca: "G-Tech"
     modelo: "GP300"
     asin: "B07MBWJ5L4"
+    shopeeAlt:
+      itemId: 18199035394
+      shopId: 341217898
+      link: "https://s.shopee.com.br/9fNTX5UYuB"
+      loja: "Fabricante Online - Saúde e Beleza"
     imagem:
       src: "https://m.media-amazon.com/images/I/71SsbRvigNL._AC_SL1500_.jpg"
       fonte: amazon

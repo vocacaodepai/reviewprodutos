@@ -26,6 +26,13 @@ produtos:
     marca: "Golden (PremieRpet)"
     modelo: "Golden Special Gatos Castrados Frango e Carne"
     asin: "B0CYR56FP9"
+    shopeeAlt:
+      itemId: 22793537897
+      shopId: 645931940
+      link: "https://s.shopee.com.br/8AYfnrj0wA"
+      loja: "Tudo de Bicho II"
+      similar: true
+      titulo: "Ração Premier Golden para Gatos Adultos Castrados Frango e Carne 10,1kg"
     imagem:
       src: "https://m.media-amazon.com/images/I/61jZZPMhr0L._AC_SL1500_.jpg"
       fonte: amazon
@@ -73,6 +80,13 @@ produtos:
     marca: "Premier"
     modelo: "Fórmula Gatos Castrados Frango"
     asin: "B0GK27QJY6"
+    shopeeAlt:
+      itemId: 23796653237
+      shopId: 442964228
+      link: "https://s.shopee.com.br/2qX9S4Y7GK"
+      loja: "GP ECOMMERCE."
+      similar: true
+      titulo: "Ração Fórmula Natural Life Gatos Castrados Sabor Salmão 10,1kg Adimax"
     imagem:
       src: "https://m.media-amazon.com/images/I/51IS9umChtL._AC_SL1500_.jpg"
       fonte: amazon

@@ -25,6 +25,11 @@ produtos:
     marca: "Motorola"
     modelo: "VM50G"
     asin: "B0G2YW3VC1"
+    shopeeAlt:
+      itemId: 23299140684
+      shopId: 624228750
+      link: "https://s.shopee.com.br/6fjp4ubb1R"
+      loja: "Planeta_Max"
     imagem:
       src: "https://m.media-amazon.com/images/I/518kOOE6SqL._AC_SL1500_.jpg"
       fonte: amazon

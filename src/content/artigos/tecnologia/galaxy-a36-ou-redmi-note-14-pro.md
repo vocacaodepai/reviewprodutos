@@ -26,6 +26,13 @@ produtos:
     marca: "Xiaomi"
     modelo: "Redmi Note 14 Pro 5G (24090RA29G)"
     asin: "B0DSL4W1D8"
+    shopeeAlt:
+      itemId: 28220901694
+      shopId: 564422273
+      link: "https://s.shopee.com.br/9V43PwTWct"
+      loja: "MODU.BR-- Mobile Phone Case Store"
+      similar: true
+      titulo: "Caixa Para Redmi Note 14 13 14C 13C 12C 10 10C 12 PRO PLUS 4G 5G 11 11S 10S 13R Anti Queda Transparente Galvanizado Supo"
     imagem:
       src: "https://m.media-amazon.com/images/I/410rTW7sY1L._AC_SL1500_.jpg"
       fonte: amazon

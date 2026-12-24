@@ -26,6 +26,11 @@ produtos:
     marca: "Tramontina"
     modelo: "78300001"
     asin: "B00NFLFXX0"
+    shopeeAlt:
+      itemId: 12902625831
+      shopId: 443727238
+      link: "https://s.shopee.com.br/3LTPw2uiuO"
+      loja: "Arlomix Comércio de Variedades"
     imagem:
       src: "https://m.media-amazon.com/images/I/51LNZTLbLCL._AC_SL1500_.jpg"
       fonte: amazon

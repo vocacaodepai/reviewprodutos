@@ -26,6 +26,11 @@ produtos:
     marca: "Tramontina"
     modelo: "Paris 28599701"
     asin: "B086XNNSDN"
+    shopeeAlt:
+      itemId: 23494230355
+      shopId: 1215229492
+      link: "https://s.shopee.com.br/3Vmq90z75E"
+      loja: "Webcontinental Marketplace"
     imagem:
       src: "https://m.media-amazon.com/images/I/51ZFTDfbbiL._AC_SL1000_.jpg"
       fonte: amazon

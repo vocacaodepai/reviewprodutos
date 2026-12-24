@@ -26,6 +26,13 @@ produtos:
     marca: "TP-Link"
     modelo: "Archer C54"
     asin: "B08GKZ4YW9"
+    shopeeAlt:
+      itemId: 58260087298
+      shopId: 1719323300
+      link: "https://s.shopee.com.br/7VIz1DbLC5"
+      loja: "TP-Link Brasil"
+      similar: true
+      titulo: "TP-Link EX1500 Roteador Wi-Fi 6 AX1500 Dual Band, 4 portas Gigabit"
     imagem:
       src: "https://m.media-amazon.com/images/I/51+im9PWChL._AC_SL1500_.jpg"
       fonte: amazon

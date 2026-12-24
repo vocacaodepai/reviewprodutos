@@ -26,6 +26,11 @@ produtos:
     marca: "Electrolux"
     modelo: "PE11B"
     asin: "B076HT9V42"
+    shopeeAlt:
+      itemId: 21498264195
+      shopId: 1526836548
+      link: "https://s.shopee.com.br/907lpM5Qx4"
+      loja: "Electrolux"
     voltagem: "Bivolt"
     variantes:
       - rotulo: "PE11X cinza prata"

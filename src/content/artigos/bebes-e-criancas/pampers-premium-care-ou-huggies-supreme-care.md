@@ -26,6 +26,11 @@ produtos:
     marca: "Pampers"
     modelo: "Premium Care M"
     asin: "B07GPXZR89"
+    shopeeAlt:
+      itemId: 23593134183
+      shopId: 1062557396
+      link: "https://s.shopee.com.br/3LTPumiEYo"
+      loja: " Pampers By Sage's"
     imagem:
       src: "https://m.media-amazon.com/images/I/617DyZfmY-L._AC_SL1500_.jpg"
       fonte: amazon

@@ -69,6 +69,11 @@ produtos:
     marca: "Western Digital"
     modelo: "WDBUZG0010BBK"
     asin: "B00NHDQHPY"
+    shopeeAlt:
+      itemId: 58267890166
+      shopId: 1668186272
+      link: "https://s.shopee.com.br/8Ks4euDMR6"
+      loja: "lojagigantec"
     imagem:
       src: "https://m.media-amazon.com/images/I/51jKsOkMg+L._AC_SL1500_.jpg"
       fonte: amazon

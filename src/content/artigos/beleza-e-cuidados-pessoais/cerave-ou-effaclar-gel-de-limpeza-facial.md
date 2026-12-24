@@ -26,6 +26,11 @@ produtos:
     marca: "La Roche-Posay"
     modelo: "Effaclar Gel Concentrado"
     asin: "B07KYVSKWR"
+    shopeeAlt:
+      itemId: 58204088236
+      shopId: 1674883556
+      link: "https://s.shopee.com.br/1BOqghLO93"
+      loja: "Beleza na Web Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/51HF85R8cZL._AC_SL1500_.jpg"
       fonte: amazon

@@ -26,6 +26,11 @@ produtos:
     marca: "Oral-B"
     modelo: "PRO Series 1 (Vitality 100)"
     asin: "B07FFRJSJ4"
+    shopeeAlt:
+      itemId: 22794404327
+      shopId: 1467864110
+      link: "https://s.shopee.com.br/7Ag8YRoVFt"
+      loja: "Drogal"
     imagem:
       src: "https://m.media-amazon.com/images/I/61XWKdF5SzL._AC_SL1500_.jpg"
       fonte: amazon
@@ -75,6 +80,11 @@ produtos:
     marca: "Oral-B"
     modelo: "Indicator (Clean Indicator)"
     asin: "B07FT5X4FV"
+    shopeeAlt:
+      itemId: 58214561640
+      shopId: 1751991908
+      link: "https://s.shopee.com.br/6L71YvI8uK"
+      loja: "DiaDiaVariedadesShop"
     imagem:
       src: "https://m.media-amazon.com/images/I/61f8eFcG-IL._AC_SL1500_.jpg"
       fonte: amazon

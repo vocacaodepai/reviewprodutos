@@ -26,6 +26,13 @@ produtos:
     marca: "Atlas"
     modelo: "Mônaco Plus 5 bocas"
     asin: "B091TST6WM"
+    shopeeAlt:
+      itemId: 22399433033
+      shopId: 1082747237
+      link: "https://s.shopee.com.br/2LassZmneo"
+      loja: "Gazin Oficial"
+      similar: true
+      titulo: "Fogão Mônaco Plus 5 Bocas Automático Mesa de Inox Forno Atlas"
     voltagem: "Bivolt"
     variantes:
       - rotulo: "Versão preta"

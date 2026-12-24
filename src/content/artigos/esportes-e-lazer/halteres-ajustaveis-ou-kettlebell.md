@@ -26,6 +26,11 @@ produtos:
     marca: "Gallant"
     modelo: "Elite Pro GDB24R0A-PT"
     asin: "B0CM6VFG4L"
+    shopeeAlt:
+      itemId: 22998163308
+      shopId: 1059412251
+      link: "https://s.shopee.com.br/8Ks5ukqaEm"
+      loja: "Webcontinental ES"
     imagem:
       src: "https://m.media-amazon.com/images/I/51JGIEXObvL._AC_SL1500_.jpg"
       fonte: amazon

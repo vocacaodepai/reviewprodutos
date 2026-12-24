@@ -26,6 +26,13 @@ produtos:
     marca: "Oster"
     modelo: "OLIQ610"
     asin: "B08DFJRCJB"
+    shopeeAlt:
+      itemId: 58219288665
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/3g6GT2uAzF"
+      loja: "Magalu"
+      similar: true
+      titulo: "Liquidificador Oster 1400 Full OLIQ610 Preto"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 127V"

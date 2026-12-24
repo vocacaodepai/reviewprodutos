@@ -26,6 +26,13 @@ produtos:
     marca: "Philips Avent"
     modelo: "SCF291/00"
     asin: "B09Q2P5J45"
+    shopeeAlt:
+      itemId: 23397985153
+      shopId: 319880864
+      link: "https://s.shopee.com.br/8fUwMmIKv4"
+      loja: "MK MEGA STORE"
+      similar: true
+      titulo: "Esterilizador De Mamadeira A Vapor Para Microondas Philips Avent"
     imagem:
       src: "https://m.media-amazon.com/images/I/41ctW2-N4NL._AC_SL1500_.jpg"
       fonte: amazon

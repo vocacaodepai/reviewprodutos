@@ -26,6 +26,13 @@ produtos:
     marca: "WAP"
     modelo: "Ousada Plus 2200 (FW005356)"
     asin: "B077PT41YL"
+    shopeeAlt:
+      itemId: 45618555698
+      shopId: 939446263
+      link: "https://s.shopee.com.br/1LiLdsaBFH"
+      loja: "Deend"
+      similar: true
+      titulo: "Lavadora de Alta Pressão 1500W 1750PSI Ousada Plus 2200 127V WAP"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"

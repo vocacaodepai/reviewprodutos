@@ -26,6 +26,11 @@ produtos:
     marca: "Electrolux"
     modelo: "MI41S"
     asin: "B076XCSJ4Q"
+    shopeeAlt:
+      itemId: 18299949228
+      shopId: 1526836548
+      link: "https://s.shopee.com.br/2gDhuXoq67"
+      loja: "Electrolux"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"

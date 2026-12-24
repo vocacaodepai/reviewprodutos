@@ -26,6 +26,11 @@ produtos:
     marca: "JBL"
     modelo: "Tune 720BT"
     asin: "B0BWVQKSSY"
+    shopeeAlt:
+      itemId: 52615208612
+      shopId: 778397589
+      link: "https://s.shopee.com.br/1BOvQ2mNYc"
+      loja: "ITX-GAMER"
     variantes:
       - { rotulo: "Versão branca", asin: "B0BYWL962Q" }
     imagem:
@@ -81,6 +86,11 @@ produtos:
     marca: "JBL"
     modelo: "Tune 520BT"
     asin: "B0C3V5X3QT"
+    shopeeAlt:
+      itemId: 47406482981
+      shopId: 778397589
+      link: "https://s.shopee.com.br/80FB6LKpjc"
+      loja: "ITX-GAMER"
     variantes:
       - { rotulo: "Versão azul", asin: "B0C4CCMNQT" }
     imagem:

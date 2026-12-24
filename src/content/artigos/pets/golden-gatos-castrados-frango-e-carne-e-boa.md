@@ -26,6 +26,13 @@ produtos:
     marca: "Golden (PremieRpet)"
     modelo: "Golden Special Gatos Castrados Frango e Carne"
     asin: "B0CYR56FP9"
+    shopeeAlt:
+      itemId: 22793537897
+      shopId: 645931940
+      link: "https://s.shopee.com.br/8AYfnrj0wA"
+      loja: "Tudo de Bicho II"
+      similar: true
+      titulo: "Ração Premier Golden para Gatos Adultos Castrados Frango e Carne 10,1kg"
     imagem:
       src: "https://m.media-amazon.com/images/I/61jZZPMhr0L._AC_SL1500_.jpg"
       fonte: amazon

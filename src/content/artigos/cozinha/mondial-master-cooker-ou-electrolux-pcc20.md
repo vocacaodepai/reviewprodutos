@@ -26,6 +26,11 @@ produtos:
     marca: "Electrolux"
     modelo: "PCC20"
     asin: "B076HYKFL7"
+    shopeeAlt:
+      itemId: 22693991409
+      shopId: 1526836548
+      link: "https://s.shopee.com.br/6q3HB9nBm8"
+      loja: "Electrolux"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"
@@ -73,6 +78,11 @@ produtos:
     marca: "Mondial"
     modelo: "PE-60-6L-I"
     asin: "B0CXY6F62Z"
+    shopeeAlt:
+      itemId: 58269301383
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/6AnaNwkvJO"
+      loja: "Magalu"
     voltagem: "110V"
     imagem:
       src: "https://m.media-amazon.com/images/I/71vu2WDRtsL._AC_SL1500_.jpg"

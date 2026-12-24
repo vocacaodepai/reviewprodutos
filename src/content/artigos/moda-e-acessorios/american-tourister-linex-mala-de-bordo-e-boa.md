@@ -26,6 +26,11 @@ produtos:
     marca: "American Tourister"
     modelo: "Linex Pequena"
     asin: "B0CX99385D"
+    shopeeAlt:
+      itemId: 22195214846
+      shopId: 378521219
+      link: "https://s.shopee.com.br/4VfNMH8V4a"
+      loja: "Maxco Store"
     imagem:
       src: "https://m.media-amazon.com/images/I/41oPP9O9hEL._AC_SL1500_.jpg"
       fonte: amazon

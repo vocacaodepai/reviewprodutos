@@ -96,6 +96,13 @@ produtos:
     marca: "Dux Human Health"
     modelo: "Creatina Monohidratada 300 g"
     asin: "B0BHL6FKYY"
+    shopeeAlt:
+      itemId: 23913531717
+      shopId: 904040298
+      link: "https://s.shopee.com.br/1qecGYcZfm"
+      loja: "Suplementos Mobile"
+      similar: true
+      titulo: "Creatina Monohidratada Sem Sabor Pote 300G Alta Pureza - DUX HUMAN HEALTH"
     imagem:
       src: "https://m.media-amazon.com/images/I/61bsDAbRQfL._AC_SL1500_.jpg"
       fonte: amazon

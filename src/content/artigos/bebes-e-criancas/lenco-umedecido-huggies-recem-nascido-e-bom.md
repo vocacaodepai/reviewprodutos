@@ -26,6 +26,13 @@ produtos:
     marca: "Huggies"
     modelo: "Recém-Nascido Sem Fragrância (Pure Care) 30225562"
     asin: "B07D2FWH41"
+    shopeeAlt:
+      itemId: 58200098629
+      shopId: 1609010660
+      link: "https://s.shopee.com.br/3g6GPcAImx"
+      loja: "Panvel Farmácias"
+      similar: true
+      titulo: "Lenços Umedecidos Huggies Recém-nascido Sem Fragrância Leve 4 Pague 3 - 192 Unidades"
     variantes:
       - rotulo: "Caixa com 6 pacotes (288 lenços)"
         asin: "B07FN7T2LK"

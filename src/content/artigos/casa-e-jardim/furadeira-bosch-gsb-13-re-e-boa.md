@@ -26,6 +26,11 @@ produtos:
     marca: "Bosch"
     modelo: "GSB 13 RE"
     asin: "B0C4Z6GF7J"
+    shopeeAlt:
+      itemId: 58263157154
+      shopId: 442555366
+      link: "https://s.shopee.com.br/9ARCsCUzFS"
+      loja: "GUIMEPA"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 127V"

@@ -71,6 +71,11 @@ produtos:
     marca: "Paco Rabanne"
     modelo: "1 Million"
     asin: "B002XQ1X4G"
+    shopeeAlt:
+      itemId: 23692884736
+      shopId: 315926834
+      link: "https://s.shopee.com.br/5frKhRhevs"
+      loja: "Beleza Care"
     imagem:
       src: "https://m.media-amazon.com/images/I/61YdQ2CluHL._AC_SL1500_.jpg"
       fonte: amazon
@@ -117,6 +122,11 @@ produtos:
     marca: "Lattafa"
     modelo: "Asad"
     asin: "B0B8TQ7YRW"
+    shopeeAlt:
+      itemId: 58268648090
+      shopId: 1856289436
+      link: "https://s.shopee.com.br/7VIyslp9y4"
+      loja: "DCC PARFUM"
     imagem:
       src: "https://m.media-amazon.com/images/I/61gxV0Gl6hL._AC_SL1500_.jpg"
       fonte: amazon

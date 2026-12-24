@@ -24,6 +24,13 @@ produtos:
     marca: "3M Post-it"
     modelo: "Super Adesivas, Amarelo Sol, 76x76 mm, 90 folhas"
     asin: "B09583VM3Z"
+    shopeeAlt:
+      itemId: 18914021496
+      shopId: 400736454
+      link: "https://s.shopee.com.br/AUwaZ6VB7V"
+      loja: "Lepok Papelaria"
+      similar: true
+      titulo: "Bloco de notas adesivas Post-it coleção Para Viajar 3 blocos de 76x76mm 270 folhas 3M"
     imagem:
       src: "https://m.media-amazon.com/images/I/51w1wIfqBCL._AC_SL1500_.jpg"
       fonte: amazon

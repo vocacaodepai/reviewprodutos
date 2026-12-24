@@ -26,6 +26,13 @@ produtos:
     marca: "Xiaomi"
     modelo: "Redmi Buds 6 Play (XM812)"
     asin: "B0DXSC8HY8"
+    shopeeAlt:
+      itemId: 56717795565
+      shopId: 337570318
+      link: "https://s.shopee.com.br/8AYfoZw2W5"
+      loja: "LOJAS MINEIRAS  LOJA OFICIAL "
+      similar: true
+      titulo: "Xiaomi Redmi Buds 6 Play Fone Bluetooth 5.4 TWS Sem Fio Driver 10mm IPX4 Rosa"
     imagem:
       src: "https://m.media-amazon.com/images/I/41OG4iaTHLL._AC_SL1500_.jpg"
       fonte: amazon

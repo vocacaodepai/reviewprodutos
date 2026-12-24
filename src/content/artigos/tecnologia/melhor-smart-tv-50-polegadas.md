@@ -26,6 +26,13 @@ produtos:
     marca: "LG"
     modelo: "50UA85"
     asin: "B0F5X1GYX8"
+    shopeeAlt:
+      itemId: 58219428516
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/LpoU9hr45"
+      loja: "Magalu"
+      similar: true
+      titulo: "Smart TV 50\" Samsung 4K UHD Mini LED M75H One UI Tizen UN50M75HAGXZD 2027"
     imagem:
       src: "https://images-na.ssl-images-amazon.com/images/P/B0F5X1GYX8.01._SL500_.jpg"
       fonte: amazon
@@ -75,6 +82,11 @@ produtos:
     marca: "TCL"
     modelo: "50P7K"
     asin: "B0F1H26GFQ"
+    shopeeAlt:
+      itemId: 58216600627
+      shopId: 1083800536
+      link: "https://s.shopee.com.br/2qX8TVflb8"
+      loja: "Casas Bahia Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/816KGIj16bL._AC_SL1500_.jpg"
       fonte: amazon
@@ -122,6 +134,13 @@ produtos:
     marca: "Samsung"
     modelo: "UN50U8600FGXZD"
     asin: "B0F5X4LL89"
+    shopeeAlt:
+      itemId: 58270527385
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/2BHSfWasLO"
+      loja: "Magalu"
+      similar: true
+      titulo: "Smart TV 50\" Samsung 4K UHD Crystal UHD UN50U8000HGXZD One UI Tizen 2026"
     imagem:
       src: "https://m.media-amazon.com/images/I/71iGUDQvOYL._AC_SL1500_.jpg"
       fonte: amazon
@@ -171,6 +190,13 @@ produtos:
     marca: "Samsung"
     modelo: "QN50Q7FAAGXZD"
     asin: "B0F5X5CP4G"
+    shopeeAlt:
+      itemId: 22894200231
+      shopId: 1537142489
+      link: "https://s.shopee.com.br/3LTQ48TWCV"
+      loja: "Samsung"
+      similar: true
+      titulo: "Samsung Vision AI TV 50\" QLED Ultra 4K Q7F 2025, Pontos Quânticos, Processador com AI, Art Store, Alexa"
     imagem:
       src: "https://m.media-amazon.com/images/I/81JGZqS1yKL._AC_SL1500_.jpg"
       fonte: amazon
@@ -212,6 +238,13 @@ produtos:
     marca: "Philips"
     modelo: "50PUG7019/78"
     asin: "B0DFRSDH9P"
+    shopeeAlt:
+      itemId: 58219428516
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/LpoU9hr45"
+      loja: "Magalu"
+      similar: true
+      titulo: "Smart TV 50\" Samsung 4K UHD Mini LED M75H One UI Tizen UN50M75HAGXZD 2027"
     imagem:
       src: "https://m.media-amazon.com/images/I/615UmEOpLML._AC_SL1500_.jpg"
       fonte: amazon

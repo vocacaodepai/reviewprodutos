@@ -26,6 +26,13 @@ produtos:
     marca: "Furacão Pet"
     modelo: "Casinha Plástica N.3.0"
     asin: "B07XC8GMBV"
+    shopeeAlt:
+      itemId: 23094225079
+      shopId: 1482896012
+      link: "https://s.shopee.com.br/9KkdBs8fyy"
+      loja: "OUT PET SHOPPING"
+      similar: true
+      titulo: "Casa Casinha Cães Cachorro Gato Porte Pequeno Protege Plástico Frio Conforto Furacão Pet Iglu N2"
     imagem:
       src: "https://m.media-amazon.com/images/I/51mhhaQlDlL._AC_SL1500_.jpg"
       fonte: amazon

@@ -86,6 +86,13 @@ produtos:
     marca: "Cosco Kids"
     modelo: "Wizz com base DRC001"
     asin: "B0FL1YQW7C"
+    shopeeAlt:
+      itemId: 58270464432
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/7VIyyYOSB8"
+      loja: "Magalu"
+      similar: true
+      titulo: "Bebê Conforto Cosco Kids 1 Posição Wizz"
     imagem:
       src: "https://m.media-amazon.com/images/I/61ZJCpPdahL._AC_SL1500_.jpg"
       fonte: amazon

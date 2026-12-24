@@ -26,6 +26,11 @@ produtos:
     marca: "Asics"
     modelo: "Gel-Cumulus 26"
     asin: "B0CTB75TR5"
+    shopeeAlt:
+      itemId: 22999121524
+      shopId: 1328619083
+      link: "https://s.shopee.com.br/7fcP7rFq8m"
+      loja: "Protenista Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/71YtfotNP8L._AC_SL1500_.jpg"
       fonte: amazon

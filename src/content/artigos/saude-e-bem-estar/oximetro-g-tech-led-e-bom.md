@@ -26,6 +26,13 @@ produtos:
     marca: "G-Tech"
     modelo: "LED"
     asin: "B092PJV5D4"
+    shopeeAlt:
+      itemId: 21497176417
+      shopId: 602117686
+      link: "https://s.shopee.com.br/80FFchLIcO"
+      loja: "Sieno"
+      similar: true
+      titulo: "Oximetro Digital De Dedo Medidor De Saturação e Oxigênio No Sangue G-tech"
     imagem:
       src: "https://m.media-amazon.com/images/I/61W4PaWj4YL._AC_SL1500_.jpg"
       fonte: amazon

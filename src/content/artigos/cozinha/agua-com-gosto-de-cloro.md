@@ -26,6 +26,11 @@ produtos:
     marca: "Electrolux"
     modelo: "PE11B"
     asin: "B076HT9V42"
+    shopeeAlt:
+      itemId: 21498264195
+      shopId: 1526836548
+      link: "https://s.shopee.com.br/907lpM5Qx4"
+      loja: "Electrolux"
     voltagem: "Bivolt"
     variantes:
       - rotulo: "PE11X cinza prata"
@@ -78,6 +83,13 @@ produtos:
     marca: "Lorenzetti"
     modelo: "Acqua Bella 7411817"
     asin: "B076JKK14G"
+    shopeeAlt:
+      itemId: 20997751029
+      shopId: 939334135
+      link: "https://s.shopee.com.br/5LEUPFGDX5"
+      loja: "MEGA SHOP LMV"
+      similar: true
+      titulo: "Torneira Com Filtro Purificador De Água Acqua Bella Parede Lorenzetti Branco Bica Alta Cozinha"
     imagem:
       src: "https://m.media-amazon.com/images/I/41rSj97RSbL._AC_SL1500_.jpg"
       fonte: amazon
@@ -125,6 +137,13 @@ produtos:
     marca: "Cerâmica Stéfani"
     modelo: "São João Veneza 8 L"
     asin: "B076T8YQ8W"
+    shopeeAlt:
+      itemId: 52809861873
+      shopId: 216574762
+      link: "https://s.shopee.com.br/7Ag8acZZFQ"
+      loja: "Ponto Mix BR"
+      similar: true
+      titulo: "Boia de Filtro de Barro Original Stéfani Filtro São João Filtro por gravidade"
     imagem:
       src: "https://m.media-amazon.com/images/I/416E5u0bMlL._AC_SL1500_.jpg"
       fonte: amazon

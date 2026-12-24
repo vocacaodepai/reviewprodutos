@@ -26,6 +26,11 @@ produtos:
     marca: "Flash Limp"
     modelo: "MOP5010"
     asin: "B07NQ9PFKN"
+    shopeeAlt:
+      itemId: 15672122130
+      shopId: 741045633
+      link: "https://s.shopee.com.br/4LLwhEKkgt"
+      loja: "Flash Limp - OFICIAL"
     imagem:
       src: "https://m.media-amazon.com/images/I/71z-3rqPaUL._AC_SL1500_.jpg"
       fonte: amazon

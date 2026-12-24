@@ -26,6 +26,11 @@ produtos:
     marca: "Pantene"
     modelo: "Pro-V Hidratação Intensa"
     asin: "B07DG3HKTL"
+    shopeeAlt:
+      itemId: 58223047608
+      shopId: 707848030
+      link: "https://s.shopee.com.br/AUwaSKpaas"
+      loja: "rockamericopassostannuri"
     imagem:
       src: "https://m.media-amazon.com/images/I/61hbMw9qfYL._AC_SL1500_.jpg"
       fonte: amazon
@@ -66,6 +71,11 @@ produtos:
     marca: "Pantene"
     modelo: "Pro-V Hidratação Máscara Intensiva"
     asin: "B082KZYRGQ"
+    shopeeAlt:
+      itemId: 21699666034
+      shopId: 574652998
+      link: "https://s.shopee.com.br/1gLBw7a0mY"
+      loja: "TOP POP COSMÉTICOS"
     imagem:
       src: "https://m.media-amazon.com/images/I/61geMmdVGmL._AC_SL1500_.jpg"
       fonte: amazon

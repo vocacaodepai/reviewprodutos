@@ -26,6 +26,11 @@ produtos:
     marca: "Lattafa"
     modelo: "Asad"
     asin: "B0B8TQ7YRW"
+    shopeeAlt:
+      itemId: 58268648090
+      shopId: 1856289436
+      link: "https://s.shopee.com.br/7VIyslp9y4"
+      loja: "DCC PARFUM"
     imagem:
       src: "https://m.media-amazon.com/images/I/61gxV0Gl6hL._AC_SL1500_.jpg"
       fonte: amazon

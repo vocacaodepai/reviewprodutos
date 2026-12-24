@@ -24,6 +24,13 @@ produtos:
     marca: "Brinox"
     modelo: "Decorline 5 L"
     asin: "B076PQF1DY"
+    shopeeAlt:
+      itemId: 22992916408
+      shopId: 408653169
+      link: "https://s.shopee.com.br/2gDjEAmPZY"
+      loja: "SELLNEEDS"
+      similar: true
+      titulo: "Lixeira Inox 5 Litros Cesto Com Pedal E Balde Removível"
     imagem:
       src: "https://m.media-amazon.com/images/I/51O3OT1s6eL._AC_SL1500_.jpg"
       fonte: amazon
@@ -61,6 +68,11 @@ produtos:
     marca: "Tramontina"
     modelo: "Loop 5 L"
     asin: "B0F4SPQ2W6"
+    shopeeAlt:
+      itemId: 45318515905
+      shopId: 638399297
+      link: "https://s.shopee.com.br/7Ag8UmwXHe"
+      loja: "Wala Place"
     imagem:
       src: "https://m.media-amazon.com/images/I/5168lvuU82L._AC_SL1500_.jpg"
       fonte: amazon

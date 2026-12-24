@@ -26,6 +26,11 @@ produtos:
     marca: "Lenovo"
     modelo: "IdeaPad Slim 3 15IRU10 (83NU0000BR)"
     asin: "B0G3CY35DN"
+    shopeeAlt:
+      itemId: 58269497316
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/1W1hMRqkmq"
+      loja: "Magalu"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/51ls0CGtwwL._AC_SL1500_.jpg"

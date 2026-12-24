@@ -66,6 +66,13 @@ produtos:
     marca: "FIFO PET SHOP"
     modelo: "Rasqueadeira autolimpante azul"
     asin: "B0CL8NBDPK"
+    shopeeAlt:
+      itemId: 51155915339
+      shopId: 908280603
+      link: "https://s.shopee.com.br/8fUwOlhRmr"
+      loja: "Pet Charm"
+      similar: true
+      titulo: "Escova Pet Automática Rasqueadeira Tira Pelos Gatos e Cães Animais Limpeza Rápida"
     imagem:
       src: "https://m.media-amazon.com/images/I/61XY17r7lEL._AC_SL1500_.jpg"
       fonte: amazon

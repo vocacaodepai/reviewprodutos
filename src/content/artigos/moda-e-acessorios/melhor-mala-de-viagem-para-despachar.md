@@ -232,6 +232,13 @@ produtos:
     marca: "American Tourister"
     modelo: "Frankfurt Média"
     asin: "B096L1J55Z"
+    shopeeAlt:
+      itemId: 22893982755
+      shopId: 220800578
+      link: "https://s.shopee.com.br/5LEUQ7XWMu"
+      loja: "Elister Joias"
+      similar: true
+      titulo: "Mala de Bordo American Tourister Frankfurt P Samsonite Azul"
     imagem:
       src: "https://m.media-amazon.com/images/I/51Yc8V8dEmS._AC_SL1500_.jpg"
       fonte: amazon

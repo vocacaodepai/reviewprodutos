@@ -26,6 +26,11 @@ produtos:
     marca: "Redragon"
     modelo: "Kumara Pro K552RGB-PRO"
     asin: "B09XVMCS2F"
+    shopeeAlt:
+      itemId: 23594216123
+      shopId: 627750190
+      link: "https://s.shopee.com.br/6fjryMVOwG"
+      loja: "Pichau"
     imagem:
       src: "https://m.media-amazon.com/images/I/61nvk16RZrL._AC_SL1500_.jpg"
       fonte: amazon

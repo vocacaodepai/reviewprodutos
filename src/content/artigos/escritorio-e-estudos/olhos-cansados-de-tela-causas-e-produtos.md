@@ -121,6 +121,13 @@ produtos:
     marca: "Octoo"
     modelo: "Uptable"
     asin: "B07BTC67VS"
+    shopeeAlt:
+      itemId: 58255443539
+      shopId: 1507727314
+      link: "https://s.shopee.com.br/1Cy3mEMHu"
+      loja: "MBASTOR"
+      similar: true
+      titulo: "Suporte Para Notebook Reforçado Uptable Octoo"
     imagem:
       src: "https://m.media-amazon.com/images/I/41jxnh6o8dL._AC_SL1500_.jpg"
       fonte: amazon
@@ -166,6 +173,13 @@ produtos:
     marca: "Xiaomi"
     modelo: "Mi Computer Monitor Light Bar"
     asin: "B08W2C5W59"
+    shopeeAlt:
+      itemId: 58258107344
+      shopId: 1494184486
+      link: "https://s.shopee.com.br/907mmKFm6v"
+      loja: "eduardopatrick001eduardo"
+      similar: true
+      titulo: "Barra de Luz para Monitor RGB / Luminária para Monitor USB / Monitor Light Bar"
     imagem:
       src: "https://m.media-amazon.com/images/I/51XVpQn0xVL._AC_SL1500_.jpg"
       fonte: amazon

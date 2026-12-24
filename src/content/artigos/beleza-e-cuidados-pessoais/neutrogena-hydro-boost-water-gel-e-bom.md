@@ -26,6 +26,11 @@ produtos:
     marca: "Neutrogena"
     modelo: "Hydro Boost Water Gel"
     asin: "B06XQ27YLL"
+    shopeeAlt:
+      itemId: 23598044477
+      shopId: 1045085918
+      link: "https://s.shopee.com.br/1BOvKvZz15"
+      loja: "Droga Clara"
     imagem:
       src: "https://m.media-amazon.com/images/I/517yaXCD5oL._AC_SL1500_.jpg"
       fonte: amazon

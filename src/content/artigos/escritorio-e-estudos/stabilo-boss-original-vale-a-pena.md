@@ -26,6 +26,11 @@ produtos:
     marca: "Stabilo"
     modelo: "Boss Original 70/4"
     asin: "B07BNNFGV2"
+    shopeeAlt:
+      itemId: 23399044078
+      shopId: 1650067061
+      link: "https://s.shopee.com.br/6q3I7iPYxc"
+      loja: "Loja Stabilo Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/71yZM4BOBFL._AC_SL1500_.jpg"
       fonte: amazon

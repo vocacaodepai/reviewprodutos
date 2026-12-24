@@ -26,6 +26,11 @@ produtos:
     marca: "La Roche-Posay"
     modelo: "Effaclar Duo+M"
     asin: "B0CGJLC8G9"
+    shopeeAlt:
+      itemId: 58223202110
+      shopId: 1674883556
+      link: "https://s.shopee.com.br/1CxwrBf8D"
+      loja: "Beleza na Web Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/71KzB80wCpL._AC_SL1500_.jpg"
       fonte: amazon

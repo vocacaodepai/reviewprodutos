@@ -26,6 +26,13 @@ produtos:
     marca: "Absolute"
     modelo: "Nero"
     asin: "B07L8X1TL9"
+    shopeeAlt:
+      itemId: 21937698538
+      shopId: 369650932
+      link: "https://s.shopee.com.br/AUwaZD6Lzd"
+      loja: "RM BIKES"
+      similar: true
+      titulo: "CAPACETE CICLISMO ABSOLUTE NERO COM LED PISCA MTB SPEED"
     imagem:
       src: "https://m.media-amazon.com/images/I/512-wF4rgrL._AC_SL1500_.jpg"
       fonte: amazon

@@ -26,6 +26,11 @@ produtos:
     marca: "Colgate"
     modelo: "Total 12 Advanced Fresh"
     asin: "B07DG3HVT5"
+    shopeeAlt:
+      itemId: 58205319721
+      shopId: 1010974641
+      link: "https://s.shopee.com.br/6VQRl9JWo4"
+      loja: "Perfumaria Sumirê"
     imagem:
       src: "https://m.media-amazon.com/images/I/61-+Fgl8WnL._AC_SL1500_.jpg"
       fonte: amazon
@@ -64,6 +69,11 @@ produtos:
     marca: "Sensodyne"
     modelo: "Repair & Protect"
     asin: "B07DG3J95G"
+    shopeeAlt:
+      itemId: 42258622456
+      shopId: 560644869
+      link: "https://s.shopee.com.br/70MiM4lwPt"
+      loja: "ZANUP"
     imagem:
       src: "https://m.media-amazon.com/images/I/617uXlh7jzL._AC_SL1500_.jpg"
       fonte: amazon

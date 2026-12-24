@@ -26,6 +26,11 @@ produtos:
     marca: "Lattafa"
     modelo: "Khamrah"
     asin: "B0B92Y18GT"
+    shopeeAlt:
+      itemId: 22399543039
+      shopId: 1832289901
+      link: "https://s.shopee.com.br/5VXuVBlPeS"
+      loja: "Lattafa Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/61lIaaNDDqL._AC_SL1500_.jpg"
       fonte: amazon
@@ -73,6 +78,11 @@ produtos:
     marca: "Lattafa"
     modelo: "Asad"
     asin: "B0B8TQ7YRW"
+    shopeeAlt:
+      itemId: 58268648090
+      shopId: 1856289436
+      link: "https://s.shopee.com.br/7VIyslp9y4"
+      loja: "DCC PARFUM"
     imagem:
       src: "https://m.media-amazon.com/images/I/61gxV0Gl6hL._AC_SL1500_.jpg"
       fonte: amazon
@@ -168,6 +178,11 @@ produtos:
     marca: "Ferrari"
     modelo: "Scuderia Ferrari Black"
     asin: "B0007PCDUI"
+    shopeeAlt:
+      itemId: 58212117523
+      shopId: 490500323
+      link: "https://s.shopee.com.br/4VfNJMss7k"
+      loja: "kassioperfumaria"
     imagem:
       src: "https://m.media-amazon.com/images/I/71TfgA2rwjL._AC_SL1500_.jpg"
       fonte: amazon
@@ -214,6 +229,11 @@ produtos:
     marca: "Nautica"
     modelo: "Voyage"
     asin: "B01I54ITP0"
+    shopeeAlt:
+      itemId: 23397641169
+      shopId: 602117686
+      link: "https://s.shopee.com.br/50bduIHMn6"
+      loja: "Sieno"
     imagem:
       src: "https://m.media-amazon.com/images/I/51Oo8I9g96L._AC_SL1500_.jpg"
       fonte: amazon

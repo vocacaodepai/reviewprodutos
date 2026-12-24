@@ -26,6 +26,11 @@ produtos:
     marca: "Bosch"
     modelo: "GSB 13 RE-M"
     asin: "B0C4Z6GF7J"
+    shopeeAlt:
+      itemId: 58263157154
+      shopId: 442555366
+      link: "https://s.shopee.com.br/9ARCsCUzFS"
+      loja: "GUIMEPA"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 127V"
@@ -80,6 +85,11 @@ produtos:
     marca: "Makita"
     modelo: "HP1640"
     asin: "B002QB1ADW"
+    shopeeAlt:
+      itemId: 22798479930
+      shopId: 965617276
+      link: "https://s.shopee.com.br/6AnbIhBCpJ"
+      loja: "Uai Express"
     voltagem: "220V"
     imagem:
       src: "https://m.media-amazon.com/images/I/51eDDWWHnnL._AC_SL1500_.jpg"

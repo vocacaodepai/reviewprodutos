@@ -26,6 +26,13 @@ produtos:
     marca: "Philips Walita"
     modelo: "NA150"
     asin: "B0DY2MB9WT"
+    shopeeAlt:
+      itemId: 22199033297
+      shopId: 854082976
+      link: "https://s.shopee.com.br/6L71dvBiAt"
+      loja: "Fast Shop Oficial"
+      similar: true
+      titulo: "Fritadeira Airfryer Série 1000 Duplo Cesto 7,1L Philips Walita 1850W"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"
@@ -70,6 +77,11 @@ produtos:
     marca: "Mondial"
     modelo: "AFD-01-BI"
     asin: "B0C6FS1S7K"
+    shopeeAlt:
+      itemId: 46316377663
+      shopId: 359168917
+      link: "https://s.shopee.com.br/7VIytrIoJE"
+      loja: "LOI BRASIL"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 110V"

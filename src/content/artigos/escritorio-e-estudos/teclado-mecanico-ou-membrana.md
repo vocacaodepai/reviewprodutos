@@ -76,6 +76,11 @@ produtos:
     marca: "Logitech"
     modelo: "K120 (920-004423)"
     asin: "B074WL3ZHZ"
+    shopeeAlt:
+      itemId: 22794085553
+      shopId: 778397589
+      link: "https://s.shopee.com.br/4VfNLTohBV"
+      loja: "ITX-GAMER"
     imagem:
       src: "https://m.media-amazon.com/images/I/61quwkR0YzL._AC_SL1500_.jpg"
       fonte: amazon

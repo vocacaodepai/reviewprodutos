@@ -26,6 +26,11 @@ produtos:
     marca: "Mondial"
     modelo: "PE-42-10X"
     asin: "B082DNSZN6"
+    shopeeAlt:
+      itemId: 9895932983
+      shopId: 489001115
+      link: "https://s.shopee.com.br/80FFVFes50"
+      loja: "Dutra Máquinas"
     imagem:
       src: "https://m.media-amazon.com/images/I/81xvI-fpGpL._AC_SL1500_.jpg"
       fonte: amazon

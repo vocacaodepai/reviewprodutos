@@ -214,7 +214,7 @@ const tocExtras = isGuia
       <div class="mx-auto flex max-w-xl items-center gap-3">
         <span class="min-w-0 flex-1 truncate text-sm font-semibold">{topPick.nome}</span>
         <a href={produtoUrl(topPick)} rel="sponsored nofollow noopener" target="_blank" class="btn-buy shrink-0 px-4 py-2 text-sm" data-asin={produtoId(topPick)} data-track="affiliate-click">Comprar agora</a>
-        {produtoAlt(topPick) && <a href={produtoAlt(topPick)!.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee shrink-0 px-4 py-2 text-sm" data-asin={produtoAlt(topPick)!.id} data-track="affiliate-click">Shopee</a>}
+        {produtoAlt(topPick) && <a href={produtoAlt(topPick)!.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee shrink-0 px-4 py-2 text-sm" data-asin={produtoAlt(topPick)!.id} data-track="affiliate-click">{produtoAlt(topPick)!.similar ? 'Similar na Shopee' : 'Shopee'}</a>}
       </div>
     </div>
   )}

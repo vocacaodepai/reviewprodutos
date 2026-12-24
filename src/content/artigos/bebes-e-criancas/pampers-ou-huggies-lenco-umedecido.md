@@ -26,6 +26,11 @@ produtos:
     marca: "Pampers"
     modelo: "Higiene Completa"
     asin: "B08T82FC9P"
+    shopeeAlt:
+      itemId: 23296759937
+      shopId: 1062557396
+      link: "https://s.shopee.com.br/LpoLFyWkk"
+      loja: " Pampers By Sage's"
     imagem:
       src: "https://m.media-amazon.com/images/I/51nDbLMaNGL._AC_SL1500_.jpg"
       fonte: amazon

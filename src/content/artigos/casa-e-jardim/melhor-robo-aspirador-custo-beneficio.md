@@ -172,6 +172,13 @@ produtos:
     marca: "WAP"
     modelo: "Robot W100 (FW007429)"
     asin: "B0849PHXW1"
+    shopeeAlt:
+      itemId: 58263853397
+      shopId: 357976609
+      link: "https://s.shopee.com.br/50be3PR8Ko"
+      loja: "Radioarte"
+      similar: true
+      titulo: "Kit Par Escova Rotativa Robô Aspirador De Pó Wap Robot W100"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/81w-AyhZt-L._AC_SL1500_.jpg"

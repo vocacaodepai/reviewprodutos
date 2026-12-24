@@ -26,6 +26,13 @@ produtos:
     marca: "Vonixx"
     modelo: "Blend Cleaner Wax 500 ml"
     asin: "B09WJLYP48"
+    shopeeAlt:
+      itemId: 58252116741
+      shopId: 349667948
+      link: "https://s.shopee.com.br/60UBF5EEhC"
+      loja: "GENUINE AUTOMOTIVE"
+      similar: true
+      titulo: "Blend Cleaner Wax 500 ML"
     imagem:
       src: "https://m.media-amazon.com/images/I/61JgYmn1H9L._AC_SL1500_.jpg"
       fonte: amazon
@@ -65,6 +72,13 @@ produtos:
     marca: "Vonixx"
     modelo: "Blend Ceramic & Carnaúba Paste Wax 100 ml"
     asin: "B07Y5LQGLL"
+    shopeeAlt:
+      itemId: 58216148731
+      shopId: 549745076
+      link: "https://s.shopee.com.br/20y2QFfRK2"
+      loja: "LAP7 Performance Parts"
+      similar: true
+      titulo: "Vonixx Blend Cera Carnaúba Sílica Paste Wax Black 100 ml"
     imagem:
       src: "https://m.media-amazon.com/images/I/518mAykUTuL._AC_SL1500_.jpg"
       fonte: amazon

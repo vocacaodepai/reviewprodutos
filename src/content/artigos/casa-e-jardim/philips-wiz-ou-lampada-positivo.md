@@ -26,6 +26,13 @@ produtos:
     marca: "WiZ"
     modelo: "A60 E27 Wi-Fi Color 8,8 W"
     asin: "B08QJLCQB6"
+    shopeeAlt:
+      itemId: 24897571457
+      shopId: 1297519240
+      link: "https://s.shopee.com.br/2qX4wyoTED"
+      loja: "Avant SP"
+      similar: true
+      titulo: "Lampada Led Smart Inteligente Wifi 2.4 Bulbo Hp 20w 30w 40w 50w 2700K 6500K RGB Bivolt Neo Avant"
     voltagem: "127V"
     imagem:
       src: "https://m.media-amazon.com/images/I/51zIJhRY2tL._AC_SL1500_.jpg"

@@ -26,6 +26,13 @@ produtos:
     marca: "Relaxmedic"
     modelo: "RM-BD2403A"
     asin: "B0GX7PV8NC"
+    shopeeAlt:
+      itemId: 22692202458
+      shopId: 1050227476
+      link: "https://s.shopee.com.br/50be2JNnwP"
+      loja: "Relaxmedic"
+      similar: true
+      titulo: "Balança Digital Corporal Bioimpedância Smart Aplicativo Relaxmedic"
     imagem:
       src: "https://m.media-amazon.com/images/I/51fHkS8LUUL._AC_SL1500_.jpg"
       fonte: amazon

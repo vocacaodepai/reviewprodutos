@@ -26,6 +26,11 @@ produtos:
     marca: "Relaxmedic"
     modelo: "Mini Deep Therapy RM-MP0113A"
     asin: "B0BNP2LMQL"
+    shopeeAlt:
+      itemId: 19899305263
+      shopId: 1050227476
+      link: "https://s.shopee.com.br/9Kkbq67dES"
+      loja: "Relaxmedic"
     variantes:
       - rotulo: "Versão cinza"
         asin: "B0BNP1JFYK"

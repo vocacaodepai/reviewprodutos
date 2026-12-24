@@ -26,6 +26,11 @@ produtos:
     marca: "Vichy"
     modelo: "Minéral 89"
     asin: "B07BWHF8VQ"
+    shopeeAlt:
+      itemId: 58204162326
+      shopId: 1674883556
+      link: "https://s.shopee.com.br/7VIyt4pnpk"
+      loja: "Beleza na Web Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/51uM+yRQcJL._AC_SL1500_.jpg"
       fonte: amazon

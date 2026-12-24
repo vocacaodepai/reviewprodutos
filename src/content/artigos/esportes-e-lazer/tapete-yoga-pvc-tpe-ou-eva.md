@@ -26,6 +26,13 @@ produtos:
     marca: "Yopi"
     modelo: "TPE 183 x 61 x 0,6 cm"
     asin: "B0G66XFJXL"
+    shopeeAlt:
+      itemId: 20099071671
+      shopId: 1050867160
+      link: "https://s.shopee.com.br/8VBWBYDYse"
+      loja: "BEXLU"
+      similar: true
+      titulo: "Tapete Yoga TPE Ecológico Antiderrapante Dupla Face Com Bolsa"
     imagem:
       src: "https://m.media-amazon.com/images/I/511ZkZ1KtnL._AC_SL1500_.jpg"
       fonte: amazon

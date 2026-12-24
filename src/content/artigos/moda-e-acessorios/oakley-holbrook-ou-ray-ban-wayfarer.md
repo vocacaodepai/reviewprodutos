@@ -75,6 +75,13 @@ produtos:
     marca: "Ray-Ban"
     modelo: "Original Wayfarer Classic RB2140 901 54"
     asin: "B0027ZVP8W"
+    shopeeAlt:
+      itemId: 23294339827
+      shopId: 418189829
+      link: "https://s.shopee.com.br/2qX9RlNmQF"
+      loja: "Relógios Campana"
+      similar: true
+      titulo: "Óculos De Sol Ray Ban Wayfarer Classic RB2140 Tamanho 50"
     imagem:
       src: "https://m.media-amazon.com/images/I/417RdorwjtL._AC_SL1500_.jpg"
       fonte: amazon

@@ -24,6 +24,11 @@ produtos:
     marca: "JBL"
     modelo: "Quantum 100"
     asin: "B084CWCJTW"
+    shopeeAlt:
+      itemId: 49615031569
+      shopId: 984932739
+      link: "https://s.shopee.com.br/4LLxBqNwPQ"
+      loja: "WISE SHOPPING-"
     imagem:
       src: "https://m.media-amazon.com/images/I/61l906x+fZL._AC_SL1500_.jpg"
       fonte: amazon

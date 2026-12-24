@@ -26,6 +26,13 @@ produtos:
     marca: "Philips Avent"
     modelo: "Pétala 3.0 SCY903/01"
     asin: "B0CB6VHWHY"
+    shopeeAlt:
+      itemId: 23094042496
+      shopId: 789987783
+      link: "https://s.shopee.com.br/8fUwMozWfJ"
+      loja: "Loja do Naka"
+      similar: true
+      titulo: "Mamadeira Philips Avent Pétala 3.0 125ml 0m+ Bico N°2 - Fluxo Lento Silicone Rn Recém Nascido Transparente 0% BPA"
     imagem:
       src: "https://m.media-amazon.com/images/I/41kTHaf5GpL._AC_SL1500_.jpg"
       fonte: amazon

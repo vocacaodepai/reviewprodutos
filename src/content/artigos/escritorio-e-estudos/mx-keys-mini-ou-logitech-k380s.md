@@ -26,6 +26,11 @@ produtos:
     marca: "Logitech"
     modelo: "MX Keys Mini (920-010506)"
     asin: "B09LYZP1LG"
+    shopeeAlt:
+      itemId: 51370004944
+      shopId: 683223635
+      link: "https://s.shopee.com.br/9pgthAK5b5"
+      loja: "Inpower"
     imagem:
       src: "https://m.media-amazon.com/images/I/71zMNFAsOnL._AC_SL1500_.jpg"
       fonte: amazon
@@ -78,6 +83,11 @@ produtos:
     marca: "Logitech"
     modelo: "Pebble Keys 2 K380s"
     asin: "B0HHPPLPNZ"
+    shopeeAlt:
+      itemId: 58270475805
+      shopId: 1930141978
+      link: "https://s.shopee.com.br/5LETsrhiHn"
+      loja: "Kabum"
     imagem:
       src: "https://m.media-amazon.com/images/I/61mEjD1m9sL._AC_SL1500_.jpg"
       fonte: amazon
