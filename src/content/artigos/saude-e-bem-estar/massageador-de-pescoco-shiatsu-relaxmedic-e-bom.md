@@ -25,6 +25,13 @@ produtos:
     marca: "Relaxmedic"
     modelo: "RM-MP0340A"
     asin: "B0DBB4BKSG"
+    shopeeAlt:
+      itemId: 22697649696
+      shopId: 1050227476
+      link: "https://s.shopee.com.br/7VIz0zpnWH"
+      loja: "Relaxmedic"
+      similar: true
+      titulo: "Massageador Pescoço Elétrico Shiatsu Sem Fio 6D Relaxmedic"
     imagem:
       src: "https://m.media-amazon.com/images/I/51CZPP0e94L._AC_SL1500_.jpg"
       fonte: amazon

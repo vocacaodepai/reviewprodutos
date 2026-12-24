@@ -76,6 +76,11 @@ produtos:
     marca: "Intelbras"
     modelo: "iM3 C"
     asin: "B09Q3JVDYS"
+    shopeeAlt:
+      itemId: 19161663337
+      shopId: 859766415
+      link: "https://s.shopee.com.br/9AR8SZtasi"
+      loja: "Intelbras Oficial"
     voltagem: "Bivolt"
     variantes:
       - rotulo: "Versão preta"

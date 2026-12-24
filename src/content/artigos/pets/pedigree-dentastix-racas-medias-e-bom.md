@@ -26,6 +26,11 @@ produtos:
     marca: "Pedigree"
     modelo: "Dentastix Cuidado Oral Raças Médias"
     asin: "B07XQCLMJL"
+    shopeeAlt:
+      itemId: 58250628029
+      shopId: 1248266601
+      link: "https://s.shopee.com.br/20y2OeKJcx"
+      loja: "Chegô"
     imagem:
       src: "https://m.media-amazon.com/images/I/71gkgK2wOeL._AC_SL1500_.jpg"
       fonte: amazon

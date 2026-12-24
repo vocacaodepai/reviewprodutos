@@ -26,6 +26,13 @@ produtos:
     marca: "Omron"
     modelo: "HEM-6124"
     asin: "B07H5QZX5V"
+    shopeeAlt:
+      itemId: 20199713818
+      shopId: 415175805
+      link: "https://s.shopee.com.br/1Cy5IpfDo"
+      loja: "Isabela Top"
+      similar: true
+      titulo: "Monitor De Pressão Arterial De Pulso Recarregável Alta XYY-2551"
     imagem:
       src: "https://m.media-amazon.com/images/I/81VQDxZTLGS._AC_SL1500_.jpg"
       fonte: amazon

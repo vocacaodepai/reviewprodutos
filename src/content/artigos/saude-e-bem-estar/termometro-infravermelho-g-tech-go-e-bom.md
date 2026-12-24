@@ -26,6 +26,11 @@ produtos:
     marca: "G-Tech"
     modelo: "Go"
     asin: "B08QDZHNQ2"
+    shopeeAlt:
+      itemId: 18999674474
+      shopId: 602117686
+      link: "https://s.shopee.com.br/4qIDmMA4LK"
+      loja: "Sieno"
     imagem:
       src: "https://m.media-amazon.com/images/I/51E7Jwxi+SL._AC_SL1500_.jpg"
       fonte: amazon

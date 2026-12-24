@@ -26,6 +26,11 @@ produtos:
     marca: "Electrolux"
     modelo: "PCC20"
     asin: "B076HYKFL7"
+    shopeeAlt:
+      itemId: 22693991409
+      shopId: 1526836548
+      link: "https://s.shopee.com.br/6q3HB9nBm8"
+      loja: "Electrolux"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"
@@ -83,6 +88,13 @@ produtos:
     marca: "Tramontina"
     modelo: "Vancouver Effect 20591/420"
     asin: "B0CD4SCM33"
+    shopeeAlt:
+      itemId: 58219345366
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/9KkdAh2pRG"
+      loja: "Magalu"
+      similar: true
+      titulo: "Panela de Pressão Tramontina Antiaderente Preto e Prata Vancouver Effect"
     imagem:
       src: "https://m.media-amazon.com/images/I/81ubjq2DfxL._AC_SL1500_.jpg"
       fonte: amazon

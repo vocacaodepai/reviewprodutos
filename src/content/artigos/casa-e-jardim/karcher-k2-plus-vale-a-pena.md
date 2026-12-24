@@ -26,6 +26,13 @@ produtos:
     marca: "Kärcher"
     modelo: "K2 Plus (ref. 19943720)"
     asin: "B0BSHC9TM1"
+    shopeeAlt:
+      itemId: 23291808611
+      shopId: 848951954
+      link: "https://s.shopee.com.br/4LLxDAzDFk"
+      loja: "Kärcher"
+      similar: true
+      titulo: "Lavadora de Alta Pressão K2 Plus Car 1740 PSI/Libras 1400W 300L/h com Aplicador de Detergente e Auto escova"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"

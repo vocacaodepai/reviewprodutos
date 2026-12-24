@@ -80,6 +80,11 @@ produtos:
     marca: "Mondial"
     modelo: "AFN-50-BI"
     asin: "B08HZBX16R"
+    shopeeAlt:
+      itemId: 16589927812
+      shopId: 898761179
+      link: "https://s.shopee.com.br/20y2LlCwkn"
+      loja: "Rep Store"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"
@@ -135,6 +140,13 @@ produtos:
     marca: "Midea"
     modelo: "FWM55P1"
     asin: "B0F3Q8WDYG"
+    shopeeAlt:
+      itemId: 58206635261
+      shopId: 1736335904
+      link: "https://s.shopee.com.br/9ARD1AZJZx"
+      loja: "Midea Oficial"
+      similar: true
+      titulo: "Fritadeira Air Fryer 5,5L Widemax Preto e Inox Midea"
     voltagem: "110V"
     imagem:
       src: "https://m.media-amazon.com/images/I/51cbN58nUVL._AC_SL1500_.jpg"
@@ -187,6 +199,11 @@ produtos:
     marca: "Oster"
     modelo: "OFRT930"
     asin: "B0DGJCT1RH"
+    shopeeAlt:
+      itemId: 58219290238
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/9V43Hp8jnU"
+      loja: "Magalu"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 110V (1.500 W)"
@@ -241,6 +258,11 @@ produtos:
     marca: "Britânia"
     modelo: "BAF45A"
     asin: "B0DN3RJ8B9"
+    shopeeAlt:
+      itemId: 58207680283
+      shopId: 1083800536
+      link: "https://s.shopee.com.br/3B9wsp4TLe"
+      loja: "Casas Bahia Oficial"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 127V"

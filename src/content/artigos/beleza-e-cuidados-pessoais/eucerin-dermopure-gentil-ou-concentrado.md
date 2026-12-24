@@ -26,6 +26,11 @@ produtos:
     marca: "Eucerin"
     modelo: "DermoPure Clinical Gentil"
     asin: "B07B57L1V9"
+    shopeeAlt:
+      itemId: 54712008875
+      shopId: 1635011474
+      link: "https://s.shopee.com.br/30qZWPYdDt"
+      loja: "Eucerin Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/71a63GE2c5L._AC_SL1500_.jpg"
       fonte: amazon
@@ -72,6 +77,11 @@ produtos:
     marca: "Eucerin"
     modelo: "DermoPure Clinical Concentrado"
     asin: "B0CRWRY23C"
+    shopeeAlt:
+      itemId: 23793637083
+      shopId: 893869193
+      link: "https://s.shopee.com.br/20y2KaC7Ms"
+      loja: "Drogaria  Araujo"
     imagem:
       src: "https://m.media-amazon.com/images/I/710WfZoU22L._AC_SL1500_.jpg"
       fonte: amazon

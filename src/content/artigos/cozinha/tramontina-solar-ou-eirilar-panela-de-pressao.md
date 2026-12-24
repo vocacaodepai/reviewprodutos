@@ -76,6 +76,13 @@ produtos:
     marca: "Eirilar"
     modelo: "Polida 4,5 L fechamento interno"
     asin: "B07VWYCV18"
+    shopeeAlt:
+      itemId: 58262858997
+      shopId: 822103155
+      link: "https://s.shopee.com.br/3qPgccnMBw"
+      loja: "Efácil Oficial"
+      similar: true
+      titulo: "Panela de Pressão Panelux  Polida - 3L, 4,5L,7L e 10L"
     imagem:
       src: "https://m.media-amazon.com/images/I/41gM0HbbRSL._AC_SL1500_.jpg"
       fonte: amazon

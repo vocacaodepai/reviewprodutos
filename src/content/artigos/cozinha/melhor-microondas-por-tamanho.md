@@ -26,6 +26,11 @@ produtos:
     marca: "LG"
     modelo: "MS3091BC"
     asin: "B08657FW96"
+    shopeeAlt:
+      itemId: 58269301375
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/1qec9nvtUx"
+      loja: "Magalu"
     voltagem: "127V"
     imagem:
       src: "https://m.media-amazon.com/images/I/61OxCDVOMZL._AC_SL1500_.jpg"
@@ -77,6 +82,11 @@ produtos:
     marca: "Electrolux"
     modelo: "MI41S"
     asin: "B076XCSJ4Q"
+    shopeeAlt:
+      itemId: 18299949228
+      shopId: 1526836548
+      link: "https://s.shopee.com.br/2gDhuXoq67"
+      loja: "Electrolux"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"
@@ -181,6 +191,11 @@ produtos:
     marca: "Panasonic"
     modelo: "NN-ST25LWRU"
     asin: "B08JN318M2"
+    shopeeAlt:
+      itemId: 23198815057
+      shopId: 1552434969
+      link: "https://s.shopee.com.br/1gLBxVjL2G"
+      loja: "Panasonic"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"

@@ -51,7 +51,7 @@ const criterios = Array.from(new Set(produtos.flatMap((p) => Object.keys(p.notas
         </tr>
         <tr class="border-t border-soft bg-soft">
           <th scope="row" class="px-3 py-3 text-left font-semibold">Onde comprar</th>
-          {produtos.map((p) => <td class="px-3 py-3"><a href={produtoUrl(p)} rel="sponsored nofollow noopener" target="_blank" class="btn-buy px-3 py-1.5 text-xs">Ver na Amazon</a>{produtoAlt(p) && <a href={produtoAlt(p)!.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee ml-1 mt-1 px-3 py-1.5 text-xs">Ver na Shopee</a>}</td>)}
+          {produtos.map((p) => <td class="px-3 py-3"><a href={produtoUrl(p)} rel="sponsored nofollow noopener" target="_blank" class="btn-buy px-3 py-1.5 text-xs">Ver na Amazon</a>{produtoAlt(p) && <a href={produtoAlt(p)!.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee ml-1 mt-1 px-3 py-1.5 text-xs">{produtoAlt(p)!.similar ? 'Similar na Shopee' : 'Ver na Shopee'}</a>}</td>)}
         </tr>
       </tbody>
     </table>

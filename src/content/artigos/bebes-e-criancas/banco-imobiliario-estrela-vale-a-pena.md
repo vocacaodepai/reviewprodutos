@@ -26,6 +26,13 @@ produtos:
     marca: "Estrela"
     modelo: "1201602800027"
     asin: "B07BZ1K7D5"
+    shopeeAlt:
+      itemId: 21297813354
+      shopId: 464326997
+      link: "https://s.shopee.com.br/2qX9Pxgch7"
+      loja: "Canal 40"
+      similar: true
+      titulo: "JOGO BANCO IMOBILIÁRIO BRASIL ESTRELA BRINQUEDO MESA TABULEIRO DIVERSÃO RJ FAMÍLIA PONTOS TURÍSTICOS"
     imagem:
       src: "https://m.media-amazon.com/images/I/81eUysuQ0wL._AC_SL1500_.jpg"
       fonte: amazon

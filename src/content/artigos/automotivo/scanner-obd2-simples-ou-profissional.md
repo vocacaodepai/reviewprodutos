@@ -26,6 +26,13 @@ produtos:
     marca: "BATYY"
     modelo: "CAR0451204-PL0826"
     asin: "B09DPTTPSG"
+    shopeeAlt:
+      itemId: 58264997358
+      shopId: 1555286005
+      link: "https://s.shopee.com.br/gSeptvI7B"
+      loja: "JEHNNY.STORE"
+      similar: true
+      titulo: "Scanner Automotivo OBD2 Bluetooth ELM327 Diagnóstico Carro Android iPhone"
     imagem:
       src: "https://m.media-amazon.com/images/I/51kL7t-elIL._AC_SL1500_.jpg"
       fonte: amazon

@@ -26,6 +26,11 @@ produtos:
     marca: "L'Oréal Paris"
     modelo: "Elseve Óleo Extraordinário"
     asin: "B07H113TPQ"
+    shopeeAlt:
+      itemId: 22792524071
+      shopId: 1010974641
+      link: "https://s.shopee.com.br/1BOvKsoOTF"
+      loja: "Perfumaria Sumirê"
     imagem:
       src: "https://m.media-amazon.com/images/I/61bsBAPQB7L._AC_SL1500_.jpg"
       fonte: amazon
@@ -72,6 +77,11 @@ produtos:
     marca: "Salon Line"
     modelo: "Super Controle"
     asin: "B09WJSFNGS"
+    shopeeAlt:
+      itemId: 19538607100
+      shopId: 616222685
+      link: "https://s.shopee.com.br/3g6GJU5Pe8"
+      loja: "Salon Line"
     imagem:
       src: "https://m.media-amazon.com/images/I/7117xTGTcmL._AC_SL1500_.jpg"
       fonte: amazon
@@ -117,6 +127,11 @@ produtos:
     marca: "Kérastase"
     modelo: "Elixir Ultime L'Huile Originale"
     asin: "B0D2LV7DHF"
+    shopeeAlt:
+      itemId: 58260339868
+      shopId: 977813626
+      link: "https://s.shopee.com.br/6VQRghKt3E"
+      loja: "Expressa Cosméticos"
     imagem:
       src: "https://m.media-amazon.com/images/I/81B0AZfCQhL._AC_SL1500_.jpg"
       fonte: amazon
@@ -163,6 +178,11 @@ produtos:
     marca: "Lola Cosmetics"
     modelo: "Xapadinha Máscara Disciplinante"
     asin: "B0CGBKKDTX"
+    shopeeAlt:
+      itemId: 22594449321
+      shopId: 1635942078
+      link: "https://s.shopee.com.br/9V43GDeGQb"
+      loja: "Perfumaria Fina Beauty"
     imagem:
       src: "https://m.media-amazon.com/images/I/71-yLeGcKwL._AC_SL1500_.jpg"
       fonte: amazon

@@ -26,6 +26,11 @@ produtos:
     marca: "Guepardo"
     modelo: "Zeus 5"
     asin: "B0779LYSYJ"
+    shopeeAlt:
+      itemId: 52908636570
+      shopId: 844004880
+      link: "https://s.shopee.com.br/2gDjAO20Ut"
+      loja: "MBC FERRAMENTAS"
     variantes:
       - rotulo: "Zeus 6 pessoas"
         asin: "B07G4D3QTN"
@@ -71,6 +76,11 @@ produtos:
     marca: "Nautika"
     modelo: "Falcon 2"
     asin: "B0779LSMXB"
+    shopeeAlt:
+      itemId: 18797520027
+      shopId: 404617501
+      link: "https://s.shopee.com.br/7pvpJtCn9Y"
+      loja: "AR15Sport"
     imagem:
       src: "https://m.media-amazon.com/images/I/51LLlbyUwIL._AC_SL1500_.jpg"
       fonte: amazon
@@ -122,6 +132,11 @@ produtos:
     marca: "Nautika"
     modelo: "Falcon 4"
     asin: "B0779HGDZ6"
+    shopeeAlt:
+      itemId: 21109242975
+      shopId: 335160199
+      link: "https://s.shopee.com.br/1gLByZ9SvR"
+      loja: "Tubarão Center"
     imagem:
       src: "https://m.media-amazon.com/images/I/51LLlbyUwIL._AC_SL1500_.jpg"
       fonte: amazon
@@ -172,6 +187,11 @@ produtos:
     marca: "Nautika"
     modelo: "Indy 4"
     asin: "B0106BFJ08"
+    shopeeAlt:
+      itemId: 21198889683
+      shopId: 1063297286
+      link: "https://s.shopee.com.br/4VfNLmYDkV"
+      loja: "Dispropil A Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/61KIavoj2xL._AC_SL1500_.jpg"
       fonte: amazon
@@ -213,6 +233,11 @@ produtos:
     marca: "Mor"
     modelo: "Luna 6"
     asin: "B076PMZDDL"
+    shopeeAlt:
+      itemId: 16191993440
+      shopId: 638399297
+      link: "https://s.shopee.com.br/AAJk6ChRkK"
+      loja: "Wala Place"
     variantes:
       - rotulo: "Luna 4 pessoas"
         asin: "B078MPP5GQ"

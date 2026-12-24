@@ -69,6 +69,11 @@ produtos:
     marca: "Huawei"
     modelo: "Band 10"
     asin: "B0DWFPS6W6"
+    shopeeAlt:
+      itemId: 19899648802
+      shopId: 1494995608
+      link: "https://s.shopee.com.br/115VB55byw"
+      loja: "HUAWEI Loja Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/61sXhF0iXTL._AC_SL1500_.jpg"
       fonte: amazon

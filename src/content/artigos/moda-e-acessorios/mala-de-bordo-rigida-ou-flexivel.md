@@ -26,6 +26,11 @@ produtos:
     marca: "American Tourister"
     modelo: "Linex Pequena"
     asin: "B0CX99385D"
+    shopeeAlt:
+      itemId: 22195214846
+      shopId: 378521219
+      link: "https://s.shopee.com.br/4VfNMH8V4a"
+      loja: "Maxco Store"
     imagem:
       src: "https://m.media-amazon.com/images/I/41oPP9O9hEL._AC_SL1500_.jpg"
       fonte: amazon
@@ -77,6 +82,13 @@ produtos:
     marca: "American Tourister"
     modelo: "Frankfurt Pequena"
     asin: "B096L26FQX"
+    shopeeAlt:
+      itemId: 22893982755
+      shopId: 220800578
+      link: "https://s.shopee.com.br/5LEUQ7XWMu"
+      loja: "Elister Joias"
+      similar: true
+      titulo: "Mala de Bordo American Tourister Frankfurt P Samsonite Azul"
     imagem:
       src: "https://m.media-amazon.com/images/I/41PEd2HjRAL._AC_SL1500_.jpg"
       fonte: amazon

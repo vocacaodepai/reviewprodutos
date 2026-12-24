@@ -26,6 +26,11 @@ produtos:
     marca: "Purina Cat Chow"
     modelo: "Castrados Frango"
     asin: "B07Y27YRKY"
+    shopeeAlt:
+      itemId: 58267913546
+      shopId: 1289860164
+      link: "https://s.shopee.com.br/BWOCz3hPS"
+      loja: "Pet Maxi"
     imagem:
       src: "https://m.media-amazon.com/images/I/61Id1eUVFXL._AC_SL1500_.jpg"
       fonte: amazon
@@ -66,6 +71,11 @@ produtos:
     marca: "Whiskas"
     modelo: "Gatos Adultos Castrados Carne"
     asin: "B07XQDTR2F"
+    shopeeAlt:
+      itemId: 22698182279
+      shopId: 677549245
+      link: "https://s.shopee.com.br/30qZaCJF6m"
+      loja: "PdPet"
     imagem:
       src: "https://m.media-amazon.com/images/I/61mXDuggDML._AC_SL1500_.jpg"
       fonte: amazon

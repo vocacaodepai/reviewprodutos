@@ -106,6 +106,13 @@ produtos:
     marca: "Sonos"
     modelo: "6622"
     asin: "B0FMGVZBZ4"
+    shopeeAlt:
+      itemId: 22998794067
+      shopId: 1553205290
+      link: "https://s.shopee.com.br/6q3IDTUsN9"
+      loja: "Grupo Sonos"
+      similar: true
+      titulo: "Cama Pequena Confort Pet Sonos com Pillow Removível "
     imagem:
       src: "https://m.media-amazon.com/images/I/51hT5vkcliL._AC_SL1500_.jpg"
       fonte: amazon
@@ -145,6 +152,13 @@ produtos:
     marca: "Luppet"
     modelo: "LP80200-GG"
     asin: "B08FYDNTFK"
+    shopeeAlt:
+      itemId: 22797117969
+      shopId: 496884233
+      link: "https://s.shopee.com.br/1LiLfNBsjE"
+      loja: "Meta Enxovais"
+      similar: true
+      titulo: "Cama Pet DOG SILICONIZADA Caminha PARA Cachorro Médio LUXO ENCHIMENTO MACIO+  travesseirinho"
     imagem:
       src: "https://m.media-amazon.com/images/I/714FRsALVgL._AC_SL1500_.jpg"
       fonte: amazon

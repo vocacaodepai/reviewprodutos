@@ -26,6 +26,11 @@ produtos:
     marca: "Logitech"
     modelo: "MX Keys Mini"
     asin: "B09LYZP1LG"
+    shopeeAlt:
+      itemId: 51370004944
+      shopId: 683223635
+      link: "https://s.shopee.com.br/9pgthAK5b5"
+      loja: "Inpower"
     imagem:
       src: "https://m.media-amazon.com/images/I/71zMNFAsOnL._AC_SL1500_.jpg"
       fonte: amazon

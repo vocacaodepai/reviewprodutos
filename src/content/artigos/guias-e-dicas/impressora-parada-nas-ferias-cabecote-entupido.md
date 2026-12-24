@@ -27,6 +27,11 @@ produtos:
     marca: "Epson"
     modelo: "EcoTank L3250"
     asin: "B098YHFT9S"
+    shopeeAlt:
+      itemId: 23098542899
+      shopId: 1085831546
+      link: "https://s.shopee.com.br/70MiJeL1KF"
+      loja: "Mega Byte Magazine"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/51Go2vIg0ML._AC_SL1500_.jpg"

@@ -25,6 +25,11 @@ produtos:
     marca: "Taiff"
     modelo: "Tourmaline Íon 2100W"
     asin: "B0FKTQHMMV"
+    shopeeAlt:
+      itemId: 11098381324
+      shopId: 683941545
+      link: "https://s.shopee.com.br/4VfNJQ5GtW"
+      loja: "Lojas REDE"
     voltagem: "127V"
     imagem:
       src: "https://m.media-amazon.com/images/I/51Lgv2qWQOL._AC_SL1500_.jpg"
@@ -80,6 +85,13 @@ produtos:
     marca: "GA.MA Italy"
     modelo: "BECHD02793"
     asin: "B0C9FVPXFC"
+    shopeeAlt:
+      itemId: 58269351940
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/1Cy37rGIi"
+      loja: "Magalu"
+      similar: true
+      titulo: "Escova Secadora GA.MA Italy Eleganza Plus 64W Cerâmica com Íons HDCBR0000000691"
     voltagem: "127V"
     imagem:
       src: "https://m.media-amazon.com/images/I/61ldoe7m-2L._AC_SL1500_.jpg"
@@ -175,6 +187,11 @@ produtos:
     marca: "Mondial"
     modelo: "SCN-01"
     asin: "B094X8RLDT"
+    shopeeAlt:
+      itemId: 58259509164
+      shopId: 1083800536
+      link: "https://s.shopee.com.br/2BHSXA4cGe"
+      loja: "Casas Bahia Oficial"
     voltagem: "220V"
     imagem:
       src: "https://m.media-amazon.com/images/I/61ifAqTf5eL._AC_SL1500_.jpg"
@@ -226,6 +243,11 @@ produtos:
     marca: "Britânia"
     modelo: "SP3100N"
     asin: "B075XM63GM"
+    shopeeAlt:
+      itemId: 18575458861
+      shopId: 811879342
+      link: "https://s.shopee.com.br/5qAktv3JaZ"
+      loja: "Britânia Oficial"
     voltagem: "127V"
     imagem:
       src: "https://m.media-amazon.com/images/I/41RqxbuGclL._AC_SL1500_.jpg"

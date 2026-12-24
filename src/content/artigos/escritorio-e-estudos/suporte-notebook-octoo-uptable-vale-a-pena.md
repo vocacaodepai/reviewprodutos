@@ -26,6 +26,13 @@ produtos:
     marca: "Octoo"
     modelo: "Uptable"
     asin: "B07BTC67VS"
+    shopeeAlt:
+      itemId: 58255443539
+      shopId: 1507727314
+      link: "https://s.shopee.com.br/1Cy3mEMHu"
+      loja: "MBASTOR"
+      similar: true
+      titulo: "Suporte Para Notebook Reforçado Uptable Octoo"
     imagem:
       src: "https://m.media-amazon.com/images/I/41jxnh6o8dL._AC_SL1500_.jpg"
       fonte: amazon

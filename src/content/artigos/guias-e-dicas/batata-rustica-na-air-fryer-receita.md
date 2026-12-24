@@ -27,6 +27,11 @@ produtos:
     marca: "Mondial"
     modelo: "AFN-40-BI"
     asin: "B093M9941C"
+    shopeeAlt:
+      itemId: 58272922253
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/4VfNKL3phH"
+      loja: "Magalu"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 127V (AFN-40-BFS)"

@@ -26,6 +26,11 @@ produtos:
     marca: "Seda"
     modelo: "Cachos Definidos 325 ml"
     asin: "B01CVA09IY"
+    shopeeAlt:
+      itemId: 41631844871
+      shopId: 408581013
+      link: "https://s.shopee.com.br/8fUwHDLJ69"
+      loja: "Bela & Corte"
     imagem:
       src: "https://m.media-amazon.com/images/I/61MSivUk8tL._AC_SL1500_.jpg"
       fonte: amazon

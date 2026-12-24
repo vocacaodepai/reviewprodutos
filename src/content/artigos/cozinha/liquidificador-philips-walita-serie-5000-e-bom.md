@@ -26,6 +26,11 @@ produtos:
     marca: "Philips Walita"
     modelo: "Série 5000 RI2244"
     asin: "B08TLH52PQ"
+    shopeeAlt:
+      itemId: 20997809268
+      shopId: 762384544
+      link: "https://s.shopee.com.br/gSdWsMqrH"
+      loja: "Xcomm"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"

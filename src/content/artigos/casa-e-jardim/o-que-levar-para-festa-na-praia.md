@@ -211,6 +211,11 @@ produtos:
     marca: "Mor"
     modelo: "Cadeira Reclinável 8 Posições Alumínio"
     asin: "B076WXPCYM"
+    shopeeAlt:
+      itemId: 22795693059
+      shopId: 638399297
+      link: "https://s.shopee.com.br/gSdtY9brY"
+      loja: "Wala Place"
     variantes:
       - rotulo: "Cor anis"
         asin: "B0FBCF1LGP"

@@ -25,6 +25,11 @@ produtos:
     marca: "La Roche-Posay"
     modelo: "Anthelios Airlicium+ FPS 80"
     asin: "B0BJ347WND"
+    shopeeAlt:
+      itemId: 23198017435
+      shopId: 1017612619
+      link: "https://s.shopee.com.br/3g6GJQFgrA"
+      loja: "CMX e-commerce"
     variantes:
       - rotulo: "Com cor 1.0"
         asin: "B0CCT3H2YJ"
@@ -77,6 +82,11 @@ produtos:
     marca: "Neostrata"
     modelo: "Minesol Oil Control FPS 70"
     asin: "B07Y2BK4GJ"
+    shopeeAlt:
+      itemId: 23599293094
+      shopId: 1674883556
+      link: "https://s.shopee.com.br/4LLx74p7C1"
+      loja: "Beleza na Web Oficial"
     variantes:
       - rotulo: "Tom pele morena"
         asin: "B08NVMXC23"
@@ -129,6 +139,11 @@ produtos:
     marca: "Vichy"
     modelo: "Capital Soleil UV-Clear FPS 60"
     asin: "B0DB8TRNZX"
+    shopeeAlt:
+      itemId: 21799378411
+      shopId: 893869193
+      link: "https://s.shopee.com.br/8VBW4kLicV"
+      loja: "Drogaria  Araujo"
     imagem:
       src: "https://m.media-amazon.com/images/I/510S9i7edFL._AC_SL1500_.jpg"
       fonte: amazon
@@ -226,6 +241,11 @@ produtos:
     marca: "Nivea"
     modelo: "Sun Toque Seco Antissinais FPS 70"
     asin: "B0BD6755LC"
+    shopeeAlt:
+      itemId: 23011885914
+      shopId: 502619181
+      link: "https://s.shopee.com.br/70MiI0M90l"
+      loja: "NIVEA OFICIAL"
     imagem:
       src: "https://m.media-amazon.com/images/I/613ze9ScETL._AC_SL1500_.jpg"
       fonte: amazon

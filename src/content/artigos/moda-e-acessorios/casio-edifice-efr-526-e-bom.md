@@ -26,6 +26,11 @@ produtos:
     marca: "Casio"
     modelo: "EFR-526D-5CVUDF"
     asin: "B0BSLD7NRF"
+    shopeeAlt:
+      itemId: 23393072492
+      shopId: 451301819
+      link: "https://s.shopee.com.br/80FFWk2p6V"
+      loja: "Nelly Della Marta Ruy ME"
     imagem:
       src: "https://m.media-amazon.com/images/I/61rocAI6UoL._AC_SL1500_.jpg"
       fonte: amazon

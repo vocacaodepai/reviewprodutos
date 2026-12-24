@@ -26,6 +26,13 @@ produtos:
     marca: "70mai"
     modelo: "M310 Plus 2K"
     asin: "B0GTQGRKMM"
+    shopeeAlt:
+      itemId: 58253108384
+      shopId: 1645033694
+      link: "https://s.shopee.com.br/BWOIOdth3"
+      loja: "70mai oficial"
+      similar: true
+      titulo: "Câmera Veicular 70mai M310 Plus 2k 1440P Wdr F1.55 App Wi-Fi 360°  24h Super Visão Noturna Sensor G"
     imagem:
       src: "https://m.media-amazon.com/images/I/61FYcG5mRNL._AC_SL1500_.jpg"
       fonte: amazon
@@ -72,6 +79,11 @@ produtos:
     marca: "Intelbras"
     modelo: "DC1"
     asin: "B0GS3WC3HF"
+    shopeeAlt:
+      itemId: 58205974523
+      shopId: 859766415
+      link: "https://s.shopee.com.br/60U6ipg0Tj"
+      loja: "Intelbras Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/41Dduy0BuuL._AC_SL1500_.jpg"
       fonte: amazon
@@ -172,6 +184,11 @@ produtos:
     marca: "Intelbras"
     modelo: "DC 3201 2K+"
     asin: "B0BX4S8BH3"
+    shopeeAlt:
+      itemId: 23294083396
+      shopId: 859766415
+      link: "https://s.shopee.com.br/5Av3G4dHhU"
+      loja: "Intelbras Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/418FshXu3KL._AC_SL1500_.jpg"
       fonte: amazon
@@ -224,6 +241,11 @@ produtos:
     marca: "70mai"
     modelo: "M310"
     asin: "B09P14VT3C"
+    shopeeAlt:
+      itemId: 58253108384
+      shopId: 1645033694
+      link: "https://s.shopee.com.br/80FF3idAmL"
+      loja: "70mai oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/71MFxs6dIaL._AC_SL1500_.jpg"
       fonte: amazon

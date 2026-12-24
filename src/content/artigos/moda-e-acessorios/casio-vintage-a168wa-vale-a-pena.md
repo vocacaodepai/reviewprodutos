@@ -26,6 +26,11 @@ produtos:
     marca: "Casio"
     modelo: "A168WA-1WDF"
     asin: "B00JAK1PMI"
+    shopeeAlt:
+      itemId: 17415868953
+      shopId: 405524229
+      link: "https://s.shopee.com.br/115VBufrXm"
+      loja: "RealTimes"
     imagem:
       src: "https://m.media-amazon.com/images/I/61HSEOPqAKL._AC_SL1500_.jpg"
       fonte: amazon

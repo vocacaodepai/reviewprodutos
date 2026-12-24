@@ -26,6 +26,11 @@ produtos:
     marca: "Logitech"
     modelo: "MX Master 3S (910-007502)"
     asin: "B0FNV6GP6K"
+    shopeeAlt:
+      itemId: 58220452267
+      shopId: 1930141978
+      link: "https://s.shopee.com.br/40j6kJ5zze"
+      loja: "Kabum"
     imagem:
       src: "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_SL1500_.jpg"
       fonte: amazon
@@ -78,6 +83,11 @@ produtos:
     marca: "Logitech"
     modelo: "MX Anywhere 3S (910-006932)"
     asin: "B0C6K2DH73"
+    shopeeAlt:
+      itemId: 58270475750
+      shopId: 1930141978
+      link: "https://s.shopee.com.br/3B9zkmZ5YC"
+      loja: "Kabum"
     imagem:
       src: "https://m.media-amazon.com/images/I/61dYSaNVRaL._AC_SL1500_.jpg"
       fonte: amazon

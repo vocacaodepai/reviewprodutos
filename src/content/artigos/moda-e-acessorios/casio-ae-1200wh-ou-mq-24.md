@@ -26,6 +26,11 @@ produtos:
     marca: "Casio"
     modelo: "AE-1200WH-1AVDF"
     asin: "B0094B79PA"
+    shopeeAlt:
+      itemId: 23298974144
+      shopId: 418189829
+      link: "https://s.shopee.com.br/50bdxCWeRN"
+      loja: "Relógios Campana"
     imagem:
       src: "https://cf.shopee.com.br/file/sg-11134201-8261f-mkcf2ynfo7pjb3"
       fonte: shopee

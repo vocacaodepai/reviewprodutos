@@ -26,6 +26,13 @@ produtos:
     marca: "Premier"
     modelo: "Fórmula Gatos Castrados Frango"
     asin: "B0GK27QJY6"
+    shopeeAlt:
+      itemId: 23796653237
+      shopId: 442964228
+      link: "https://s.shopee.com.br/2qX9S4Y7GK"
+      loja: "GP ECOMMERCE."
+      similar: true
+      titulo: "Ração Fórmula Natural Life Gatos Castrados Sabor Salmão 10,1kg Adimax"
     imagem:
       src: "https://m.media-amazon.com/images/I/51IS9umChtL._AC_SL1500_.jpg"
       fonte: amazon
@@ -75,6 +82,11 @@ produtos:
     marca: "Royal Canin"
     modelo: "Sterilised (Feline Health Nutrition)"
     asin: "B07YS3WP92"
+    shopeeAlt:
+      itemId: 22294562657
+      shopId: 1248266601
+      link: "https://s.shopee.com.br/1Cy14yDqR"
+      loja: "Chegô"
     imagem:
       src: "https://m.media-amazon.com/images/I/51VKYc-zbgL._AC_SL1500_.jpg"
       fonte: amazon

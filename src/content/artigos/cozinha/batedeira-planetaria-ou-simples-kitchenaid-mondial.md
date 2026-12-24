@@ -79,6 +79,11 @@ produtos:
     marca: "Mondial"
     modelo: "B-44-B"
     asin: "B08BXBFCTN"
+    shopeeAlt:
+      itemId: 23099169510
+      shopId: 489001115
+      link: "https://s.shopee.com.br/2BHSY7bqGW"
+      loja: "Dutra Máquinas"
     voltagem: "110V"
     imagem:
       src: "https://m.media-amazon.com/images/I/71a-aiH-n+L._AC_SL1500_.jpg"

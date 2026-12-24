@@ -26,6 +26,11 @@ produtos:
     marca: "Mondial"
     modelo: "AFON-12L-BI"
     asin: "B0BZJDB39Z"
+    shopeeAlt:
+      itemId: 58219288599
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/LpoN5inIb"
+      loja: "Magalu"
     voltagem: "220V"
     imagem:
       src: "https://m.media-amazon.com/images/I/51G4AxVAJxL._AC_SL1500_.jpg"
@@ -78,6 +83,11 @@ produtos:
     marca: "Mondial"
     modelo: "AFD-01-BI"
     asin: "B0C6FS1S7K"
+    shopeeAlt:
+      itemId: 46316377663
+      shopId: 359168917
+      link: "https://s.shopee.com.br/7VIytrIoJE"
+      loja: "LOI BRASIL"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 110V"

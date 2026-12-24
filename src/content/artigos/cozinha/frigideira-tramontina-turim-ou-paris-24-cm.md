@@ -24,6 +24,13 @@ produtos:
     marca: "Tramontina"
     modelo: "Turim 24 cm"
     asin: "B077C74HMD"
+    shopeeAlt:
+      itemId: 58209348088
+      shopId: 892347965
+      link: "https://s.shopee.com.br/BWOIbLRlw"
+      loja: "AKARI UTENSILIOS"
+      similar: true
+      titulo: "Frigideira Antiaderente 16 20 e 24 Cm Turim Tramontina Starflon Max Textura Paris"
     imagem:
       src: "https://m.media-amazon.com/images/I/813LRFs3wbL._AC_SL1500_.jpg"
       fonte: amazon
@@ -61,6 +68,13 @@ produtos:
     marca: "Tramontina"
     modelo: "Paris 24 cm"
     asin: "B09Y7CQKBZ"
+    shopeeAlt:
+      itemId: 58209348088
+      shopId: 892347965
+      link: "https://s.shopee.com.br/BWOIbLRlw"
+      loja: "AKARI UTENSILIOS"
+      similar: true
+      titulo: "Frigideira Antiaderente 16 20 e 24 Cm Turim Tramontina Starflon Max Textura Paris"
     imagem:
       src: "https://m.media-amazon.com/images/I/819FZBuiG4L._AC_SL1500_.jpg"
       fonte: amazon

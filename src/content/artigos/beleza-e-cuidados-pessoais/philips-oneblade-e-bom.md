@@ -26,6 +26,11 @@ produtos:
     marca: "Philips"
     modelo: "QP2724/10"
     asin: "B0C2J8DQC1"
+    shopeeAlt:
+      itemId: 58215407274
+      shopId: 854082976
+      link: "https://s.shopee.com.br/7VIyszNVS7"
+      loja: "Fast Shop Oficial"
     voltagem: "Bivolt (USB-A 5 V)"
     imagem:
       src: "https://m.media-amazon.com/images/I/71QS7WTTChL._AC_SL1500_.jpg"

@@ -26,6 +26,13 @@ produtos:
     marca: "Furacão Pet"
     modelo: "Caixa de Transporte Luxo Nº 3"
     asin: "B07WG9N2GN"
+    shopeeAlt:
+      itemId: 21597667565
+      shopId: 1231313722
+      link: "https://s.shopee.com.br/1qecHJbKDa"
+      loja: "MgnStore."
+      similar: true
+      titulo: "Caixa de Transporte Luxo Furacão Pet N2 Médio até 12kg para Cães e Gatos com Trava de Segurança"
     variantes:
       - { rotulo: "Vermelha e cinza", asin: "B07TYYWFSY" }
     imagem:

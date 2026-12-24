@@ -25,6 +25,13 @@ produtos:
     marca: "Nulaxy"
     modelo: "Suporte duplo ajustável"
     asin: "B0CKZ5P9P7"
+    shopeeAlt:
+      itemId: 21198784631
+      shopId: 990887809
+      link: "https://s.shopee.com.br/6AnbOyGW2W"
+      loja: "POWERPUP ELETRONICOS"
+      similar: true
+      titulo: "Suporte Para Notebook Ipad Tablet em Alumínio Ajustável Dobrável Ergonômico Resistente"
     imagem:
       src: "https://m.media-amazon.com/images/I/61JlNO4AKnL._AC_SL1500_.jpg"
       fonte: amazon
@@ -105,6 +112,13 @@ produtos:
     marca: "DT3"
     modelo: "Vita"
     asin: "B0CX5NXZD3"
+    shopeeAlt:
+      itemId: 22194766046
+      shopId: 1552226494
+      link: "https://s.shopee.com.br/3g6GQNqm8j"
+      loja: "Terabyte Oficial"
+      similar: true
+      titulo: "Cadeira De Escritório DT3 Vita Super H, Ajustável, Ergonômica, Mesh, Cinza, 14392-9"
     imagem:
       src: "https://m.media-amazon.com/images/I/51zxmO-w3oL._AC_SL1500_.jpg"
       fonte: amazon
@@ -152,6 +166,13 @@ produtos:
     marca: "Souza & Cia"
     modelo: "3704"
     asin: "B077P59SWX"
+    shopeeAlt:
+      itemId: 23293748026
+      shopId: 1065375211
+      link: "https://s.shopee.com.br/7pvpJ9N3U0"
+      loja: "Melishop oficial"
+      similar: true
+      titulo: "Apoio Ergonômico para Pés MDF Black Piano Descanso Confortável Souza e Cia (3704)"
     imagem:
       src: "https://m.media-amazon.com/images/I/613fgYihdgL._AC_SL1500_.jpg"
       fonte: amazon
@@ -196,6 +217,11 @@ produtos:
     marca: "Logitech"
     modelo: "MK270 (920-004433)"
     asin: "B074WL3VZF"
+    shopeeAlt:
+      itemId: 22794161645
+      shopId: 778397589
+      link: "https://s.shopee.com.br/20y2MRVafD"
+      loja: "ITX-GAMER"
     imagem:
       src: "https://m.media-amazon.com/images/I/81XYvcl5rlL._AC_SL1500_.jpg"
       fonte: amazon

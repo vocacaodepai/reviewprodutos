@@ -18,7 +18,8 @@ const picks = destaques.length ? destaques : produtos.slice(0, Math.min(3, produ
     {tipo === 'review' && produtos[0] && (
       <div class="mt-4 flex flex-wrap gap-2">
         <a href={produtoUrl(produtos[0])} rel="sponsored nofollow noopener" target="_blank" class="btn-buy" data-asin={produtoId(produtos[0])} data-track="affiliate-click"><Icon name="cart" size={18} /> Comprar agora na {lojaNome(produtos[0])}</a>
-        {produtoAlt(produtos[0]) && <a href={produtoAlt(produtos[0])!.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee" data-asin={produtoAlt(produtos[0])!.id} data-track="affiliate-click"><Icon name="cart" size={18} /> Comprar agora na Shopee</a>}
+        {produtoAlt(produtos[0]) && <a href={produtoAlt(produtos[0])!.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee" data-asin={produtoAlt(produtos[0])!.id} data-track="affiliate-click"><Icon name="cart" size={18} /> {produtoAlt(produtos[0])!.rotulo}</a>}
+        {produtoAlt(produtos[0])?.similar && <p class="basis-full text-xs muted">{produtoAlt(produtos[0])!.nota}</p>}
       </div>
     )}
     {tipo !== 'review' && tipo !== 'guia' && picks.length > 0 && (
@@ -34,7 +35,7 @@ const picks = destaques.length ? destaques : produtos.slice(0, Math.min(3, produ
               </span>
             </a>
             <a href={produtoUrl(p)} rel="sponsored nofollow noopener" target="_blank" class="btn-buy mt-3 py-2 text-sm" data-asin={produtoId(p)} data-track="affiliate-click"><Icon name="cart" size={16} /> Comprar agora</a>
-            {produtoAlt(p) && <a href={produtoAlt(p)!.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee mt-2 py-2 text-sm" data-asin={produtoAlt(p)!.id} data-track="affiliate-click"><Icon name="cart" size={16} /> Comprar agora na Shopee</a>}
+            {produtoAlt(p) && <a href={produtoAlt(p)!.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee mt-2 py-2 text-sm" data-asin={produtoAlt(p)!.id} data-track="affiliate-click"><Icon name="cart" size={16} /> {produtoAlt(p)!.rotulo}</a>}
           </li>
         ))}
       </ul>

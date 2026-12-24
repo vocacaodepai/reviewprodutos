@@ -26,6 +26,11 @@ produtos:
     marca: "Garnier"
     modelo: "SkinActive Água Micelar Tudo em 1"
     asin: "B017PCGABI"
+    shopeeAlt:
+      itemId: 58254362004
+      shopId: 1674883556
+      link: "https://s.shopee.com.br/9V43GNaIFB"
+      loja: "Beleza na Web Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/61qrHCKF0jL._AC_SL1500_.jpg"
       fonte: amazon

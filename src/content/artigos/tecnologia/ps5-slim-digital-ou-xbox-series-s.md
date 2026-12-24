@@ -78,6 +78,11 @@ produtos:
     marca: "Microsoft"
     modelo: "Xbox Series S 512 GB"
     asin: "B09WW3TG58"
+    shopeeAlt:
+      itemId: 13597835187
+      shopId: 365810151
+      link: "https://s.shopee.com.br/3qPgb7YGTB"
+      loja: "LOJAS PLAY.COM"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/61UgLcb2cpL._AC_SL1500_.jpg"

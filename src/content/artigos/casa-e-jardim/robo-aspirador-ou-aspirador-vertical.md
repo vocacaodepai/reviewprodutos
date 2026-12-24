@@ -26,6 +26,13 @@ produtos:
     marca: "WAP"
     modelo: "Robot W100 (FW007429)"
     asin: "B0849PHXW1"
+    shopeeAlt:
+      itemId: 58263853397
+      shopId: 357976609
+      link: "https://s.shopee.com.br/50be3PR8Ko"
+      loja: "Radioarte"
+      similar: true
+      titulo: "Kit Par Escova Rotativa Robô Aspirador De Pó Wap Robot W100"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/81w-AyhZt-L._AC_SL1500_.jpg"
@@ -79,6 +86,13 @@ produtos:
     marca: "WAP"
     modelo: "High Speed (FW00653)"
     asin: "B07XY7TWRL"
+    shopeeAlt:
+      itemId: 22693991306
+      shopId: 1526836548
+      link: "https://s.shopee.com.br/5LEUP9ityE"
+      loja: "Electrolux"
+      similar: true
+      titulo: "Aspirador de Pó Vertical com Fio Electrolux 1450W 2 em 1 Ultra Filtro HEPA Cinza (STK15)"
     voltagem: "127V"
     imagem:
       src: "https://m.media-amazon.com/images/I/71NeP84mBuL._AC_SL1500_.jpg"

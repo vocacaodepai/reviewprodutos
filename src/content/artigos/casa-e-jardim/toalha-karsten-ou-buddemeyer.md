@@ -26,6 +26,13 @@ produtos:
     marca: "Buddemeyer"
     modelo: "Gigante Algodão Egípcio 1829"
     asin: "B0BW9N6T6D"
+    shopeeAlt:
+      itemId: 22696116616
+      shopId: 987393206
+      link: "https://s.shopee.com.br/6VQRnKi7Yl"
+      loja: "Amavi Têxtil"
+      similar: true
+      titulo: "Jogo/Kit 3 Toalhas de Banho Banhão Gigante Grossa Macia Felpuda Alta Absorção Superluxo 100% Algodão"
     imagem:
       src: "https://m.media-amazon.com/images/I/71X6NszbkWL._AC_SL1500_.jpg"
       fonte: amazon
@@ -64,6 +71,11 @@ produtos:
     marca: "Karsten"
     modelo: "Lumina Banhão"
     asin: "B07PXGM79D"
+    shopeeAlt:
+      itemId: 17823182301
+      shopId: 356841149
+      link: "https://s.shopee.com.br/9Kkd55tTcE"
+      loja: "MANIA DE ENXOVAL - A MELHOR"
     imagem:
       src: "https://m.media-amazon.com/images/I/615pnQBTlmL._AC_SL1500_.jpg"
       fonte: amazon

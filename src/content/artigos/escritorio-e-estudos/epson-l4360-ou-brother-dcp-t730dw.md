@@ -26,6 +26,11 @@ produtos:
     marca: "Brother"
     modelo: "DCP-T730DW"
     asin: "B0DM6GQBQM"
+    shopeeAlt:
+      itemId: 58257489258
+      shopId: 1650187351
+      link: "https://s.shopee.com.br/1Cxyo77qv"
+      loja: "IMPRESSORAJATO"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/71RyyYikavL._AC_SL1500_.jpg"
@@ -82,6 +87,11 @@ produtos:
     marca: "Epson"
     modelo: "EcoTank L4360"
     asin: "B0GJ7H8WLW"
+    shopeeAlt:
+      itemId: 58269663348
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/60UB7otYY1"
+      loja: "Magalu"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/51SHpx83VNL._AC_SL1500_.jpg"

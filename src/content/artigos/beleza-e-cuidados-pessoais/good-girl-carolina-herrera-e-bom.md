@@ -26,6 +26,11 @@ produtos:
     marca: "Carolina Herrera"
     modelo: "Good Girl"
     asin: "B01IYBVIL6"
+    shopeeAlt:
+      itemId: 58220414724
+      shopId: 1331826475
+      link: "https://s.shopee.com.br/3B9zilfvd2"
+      loja: "Nova Era Cosméticos"
     imagem:
       src: "https://m.media-amazon.com/images/I/610a4U8dH1L._AC_SL1500_.jpg"
       fonte: amazon

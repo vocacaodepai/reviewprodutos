@@ -188,6 +188,11 @@ produtos:
     marca: "BLACK+DECKER"
     modelo: "APS1200PET"
     asin: "B08B73LCQZ"
+    shopeeAlt:
+      itemId: 23092529997
+      shopId: 425803788
+      link: "https://s.shopee.com.br/2qX9OHN2Q3"
+      loja: "Eletron Service"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"

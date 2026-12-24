@@ -73,6 +73,11 @@ produtos:
     marca: "Mondial"
     modelo: "Power Shave BE-02"
     asin: "B09WB57WV8"
+    shopeeAlt:
+      itemId: 58219340511
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/60UB5kwnP4"
+      loja: "Magalu"
     voltagem: "Bivolt (127V e 220V)"
     imagem:
       src: "https://m.media-amazon.com/images/I/718PJEorxZL._AC_SL1500_.jpg"

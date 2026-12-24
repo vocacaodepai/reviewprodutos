@@ -26,6 +26,11 @@ produtos:
     marca: "LEGO"
     modelo: "10696"
     asin: "B00NHQFA1I"
+    shopeeAlt:
+      itemId: 10046855751
+      shopId: 446413605
+      link: "https://s.shopee.com.br/1qec7rwS6M"
+      loja: "Mais Barato Brinquedos"
     imagem:
       src: "https://m.media-amazon.com/images/I/8160QjpuoOL._AC_SL1500_.jpg"
       fonte: amazon

@@ -26,6 +26,11 @@ produtos:
     marca: "Casio"
     modelo: "A158WA-1DF"
     asin: "B000GAYQJ0"
+    shopeeAlt:
+      itemId: 22492518167
+      shopId: 356201012
+      link: "https://s.shopee.com.br/70MhDj612l"
+      loja: "RBM WEBSHOP"
     imagem:
       src: "https://m.media-amazon.com/images/I/719bhXz4vvL._AC_SL1500_.jpg"
       fonte: amazon
@@ -79,6 +84,11 @@ produtos:
     marca: "Casio"
     modelo: "GD-010-1DR"
     asin: "B0DLBHC32G"
+    shopeeAlt:
+      itemId: 22798798072
+      shopId: 589442593
+      link: "https://s.shopee.com.br/40j6loTxW7"
+      loja: "CWB TIME"
     imagem:
       src: "https://m.media-amazon.com/images/I/81kF0JkS2lL._AC_SL1500_.jpg"
       fonte: amazon
@@ -161,6 +171,13 @@ produtos:
     marca: "Ray-Ban"
     modelo: "Justin RB4165L 601/71"
     asin: "B01FCZXHY8"
+    shopeeAlt:
+      itemId: 23294339827
+      shopId: 418189829
+      link: "https://s.shopee.com.br/2qX9RlNmQF"
+      loja: "Relógios Campana"
+      similar: true
+      titulo: "Óculos De Sol Ray Ban Wayfarer Classic RB2140 Tamanho 50"
     imagem:
       src: "https://m.media-amazon.com/images/I/51BFB+CU3sL._AC_SL1500_.jpg"
       fonte: amazon

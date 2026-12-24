@@ -24,6 +24,13 @@ produtos:
     marca: "Logitech"
     modelo: "MK470 Slim"
     asin: "B07Z88XJV2"
+    shopeeAlt:
+      itemId: 24370977331
+      shopId: 614916388
+      link: "https://s.shopee.com.br/8Ks61eKU9Q"
+      loja: "JOMAA8.br"
+      similar: true
+      titulo: "JOMAA 2.4G Teclado Sem Fio E Mouse Combo Com Luz De Fundo , Bluetooth Multi-Dispositivo Recarregável Portátil Numérico"
     imagem:
       src: "https://m.media-amazon.com/images/I/61+yOHonHBL._AC_SL1500_.jpg"
       fonte: amazon
@@ -63,6 +70,13 @@ produtos:
     marca: "Logitech"
     modelo: "MK295"
     asin: "B08JD18BD3"
+    shopeeAlt:
+      itemId: 24370977331
+      shopId: 614916388
+      link: "https://s.shopee.com.br/8Ks61eKU9Q"
+      loja: "JOMAA8.br"
+      similar: true
+      titulo: "JOMAA 2.4G Teclado Sem Fio E Mouse Combo Com Luz De Fundo , Bluetooth Multi-Dispositivo Recarregável Portátil Numérico"
     imagem:
       src: "https://m.media-amazon.com/images/I/51QntPP0mdL._AC_SL1500_.jpg"
       fonte: amazon

@@ -26,6 +26,11 @@ produtos:
     marca: "La Roche-Posay"
     modelo: "Cicaplast Baume B5+"
     asin: "B07977G649"
+    shopeeAlt:
+      itemId: 58253120985
+      shopId: 1674883556
+      link: "https://s.shopee.com.br/3LTLGgD8kE"
+      loja: "Beleza na Web Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/61M7BOMBaiL._AC_SL1500_.jpg"
       fonte: amazon
@@ -75,6 +80,13 @@ produtos:
     marca: "Bepantol (Bayer)"
     modelo: "Bepantol Derma Multirrestaurador"
     asin: "B07M6LYL65"
+    shopeeAlt:
+      itemId: 22394291532
+      shopId: 624228750
+      link: "https://s.shopee.com.br/W9Edvnr4v"
+      loja: "Planeta_Max"
+      similar: true
+      titulo: "Hidratante Multirrestaurador Rosa Mosqueta 20g Creme Hipoalergênico Original Bayer Bepantol Derma"
     imagem:
       src: "https://m.media-amazon.com/images/I/71ucU+yttGL._AC_SL1500_.jpg"
       fonte: amazon

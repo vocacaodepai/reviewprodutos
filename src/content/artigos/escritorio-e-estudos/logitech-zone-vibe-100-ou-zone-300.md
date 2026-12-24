@@ -26,6 +26,11 @@ produtos:
     marca: "Logitech"
     modelo: "Zone 300"
     asin: "B0CJT7RXLM"
+    shopeeAlt:
+      itemId: 23093085005
+      shopId: 683223635
+      link: "https://s.shopee.com.br/5VXuX5HU1y"
+      loja: "Inpower"
     imagem:
       src: "https://m.media-amazon.com/images/I/61BXENUz1lL._AC_SL1500_.jpg"
       fonte: amazon
@@ -75,6 +80,11 @@ produtos:
     marca: "Logitech"
     modelo: "Zone Vibe 100"
     asin: "B0B8C31YXR"
+    shopeeAlt:
+      itemId: 58220452392
+      shopId: 1930141978
+      link: "https://s.shopee.com.br/AUwaUHki0Y"
+      loja: "Kabum"
     imagem:
       src: "https://m.media-amazon.com/images/I/71sTJ38K8+L._AC_SL1500_.jpg"
       fonte: amazon

@@ -27,6 +27,11 @@ produtos:
     marca: "Mondial"
     modelo: "Turbo NVT-40C-8P-B"
     asin: "B0D9C6BF2F"
+    shopeeAlt:
+      itemId: 58269791215
+      shopId: 1388709282
+      link: "https://s.shopee.com.br/5LEUJUshCe"
+      loja: "Belmicro Oficial"
     voltagem: "110V"
     variantes:
       - rotulo: "Versão 220V"

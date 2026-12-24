@@ -64,7 +64,7 @@ const referencia = itens.map((p) => p.precoMercado!.referencia).sort().at(-1);
         {itens.map((p) => (
           <>
           <a href={produtoUrl(p)} rel="sponsored nofollow noopener" target="_blank" class="btn-buy px-4 py-2 text-sm" data-asin={produtoId(p)} data-track="affiliate-click"><Icon name="cart" size={16} /> Comprar {curto(p)}</a>
-          {produtoAlt(p) && <a href={produtoAlt(p)!.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee px-4 py-2 text-sm" data-asin={produtoAlt(p)!.id} data-track="affiliate-click"><Icon name="cart" size={16} /> Comprar {curto(p)} na Shopee</a>}
+          {produtoAlt(p) && <a href={produtoAlt(p)!.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee px-4 py-2 text-sm" data-asin={produtoAlt(p)!.id} data-track="affiliate-click"><Icon name="cart" size={16} /> {produtoAlt(p)!.similar ? 'Ver opção similar na Shopee' : `Comprar ${curto(p)} na Shopee`}</a>}
           </>
         ))}
       </div>

@@ -26,6 +26,13 @@ produtos:
     marca: "Anker (Soundcore)"
     modelo: "P20i (A3949)"
     asin: "B0BTYCRJSS"
+    shopeeAlt:
+      itemId: 58221421667
+      shopId: 1937528299
+      link: "https://s.shopee.com.br/6AnbQvpZrm"
+      loja: "Anker Loja Oficial"
+      similar: true
+      titulo: "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA,Bass UP, Graves Potentes, Drivers de 10mm, 30H"
     imagem:
       src: "https://m.media-amazon.com/images/I/61ljZu9+GXL._AC_SL1500_.jpg"
       fonte: amazon
@@ -66,6 +73,13 @@ produtos:
     marca: "Xiaomi"
     modelo: "Redmi Buds 6 Play (XM812)"
     asin: "B0DXSC8HY8"
+    shopeeAlt:
+      itemId: 56717795565
+      shopId: 337570318
+      link: "https://s.shopee.com.br/8AYfoZw2W5"
+      loja: "LOJAS MINEIRAS  LOJA OFICIAL "
+      similar: true
+      titulo: "Xiaomi Redmi Buds 6 Play Fone Bluetooth 5.4 TWS Sem Fio Driver 10mm IPX4 Rosa"
     imagem:
       src: "https://m.media-amazon.com/images/I/41OG4iaTHLL._AC_SL1500_.jpg"
       fonte: amazon

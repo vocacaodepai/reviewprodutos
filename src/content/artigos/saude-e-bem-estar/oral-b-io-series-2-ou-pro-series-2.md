@@ -26,6 +26,13 @@ produtos:
     marca: "Oral-B"
     modelo: "iO Series 2 (iO2)"
     asin: "B0F7J2KKFW"
+    shopeeAlt:
+      itemId: 22102156142
+      shopId: 683941545
+      link: "https://s.shopee.com.br/3g6GS3Au4T"
+      loja: "Lojas REDE"
+      similar: true
+      titulo: "Escova Elétrica Oral B Pró Saúde Power"
     imagem:
       src: "https://m.media-amazon.com/images/I/61pnLvX5amL._AC_SL1500_.jpg"
       fonte: amazon
@@ -78,6 +85,13 @@ produtos:
     marca: "Oral-B"
     modelo: "Pro Series 2"
     asin: "B0CCXLYWPM"
+    shopeeAlt:
+      itemId: 22102156142
+      shopId: 683941545
+      link: "https://s.shopee.com.br/3g6GS3Au4T"
+      loja: "Lojas REDE"
+      similar: true
+      titulo: "Escova Elétrica Oral B Pró Saúde Power"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/61ALVo9S9yL._AC_SL1500_.jpg"

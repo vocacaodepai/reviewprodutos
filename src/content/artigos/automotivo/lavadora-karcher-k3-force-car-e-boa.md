@@ -26,6 +26,13 @@ produtos:
     marca: "Kärcher"
     modelo: "K3 Force Car"
     asin: "B0BF112L9P"
+    shopeeAlt:
+      itemId: 23395649970
+      shopId: 848951954
+      link: "https://s.shopee.com.br/70MiQvapPG"
+      loja: "Kärcher"
+      similar: true
+      titulo: "Lavadora De Alta Pressão Kärcher K3 Force Car 1815 PSI 1500W"
     imagem:
       src: "https://m.media-amazon.com/images/I/51cUyhTpE3L._AC_SL1500_.jpg"
       fonte: amazon

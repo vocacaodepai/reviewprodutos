@@ -26,6 +26,11 @@ produtos:
     marca: "JanSport"
     modelo: "SuperBreak Black"
     asin: "B01A6XQNH4"
+    shopeeAlt:
+      itemId: 58221335472
+      shopId: 941401129
+      link: "https://s.shopee.com.br/3VmqAmyfzd"
+      loja: "fightstore9"
     imagem:
       src: "https://m.media-amazon.com/images/I/610CE-Ob5HL._AC_SL1500_.jpg"
       fonte: amazon

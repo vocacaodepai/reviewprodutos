@@ -82,6 +82,11 @@ produtos:
     marca: "Logitech"
     modelo: "M170"
     asin: "B074L9L5KZ"
+    shopeeAlt:
+      itemId: 23198662678
+      shopId: 778397589
+      link: "https://s.shopee.com.br/50bdw53jsK"
+      loja: "ITX-GAMER"
     imagem:
       src: "https://m.media-amazon.com/images/I/51+TpH1VS8L._AC_SL1500_.jpg"
       fonte: amazon

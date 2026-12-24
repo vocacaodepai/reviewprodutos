@@ -26,6 +26,11 @@ produtos:
     marca: "Whiskas"
     modelo: "Sachê Carne ao Molho Gatos Adultos 85 g"
     asin: "B07XJW7TLS"
+    shopeeAlt:
+      itemId: 58261147638
+      shopId: 1760687231
+      link: "https://s.shopee.com.br/40j6m2FR4s"
+      loja: "Petyard - São Paulo"
     variantes:
       - rotulo: "Pack com 12 sachês"
         asin: "B07Y2D6P6W"

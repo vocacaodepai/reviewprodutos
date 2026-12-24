@@ -26,6 +26,11 @@ produtos:
     marca: "Dream Fitness"
     modelo: "MAG 5000 V"
     asin: "B076BHWH1R"
+    shopeeAlt:
+      itemId: 54212379320
+      shopId: 390327339
+      link: "https://s.shopee.com.br/2LaslgadQ4"
+      loja: "REDE | marketplace RS"
     imagem:
       src: "https://m.media-amazon.com/images/I/615VSpF5hdL._AC_SL1500_.jpg"
       fonte: amazon

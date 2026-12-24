@@ -26,6 +26,11 @@ produtos:
     marca: "Philips Walita"
     modelo: "HD9350"
     asin: "B0F66ZYVCH"
+    shopeeAlt:
+      itemId: 23598323715
+      shopId: 1284887936
+      link: "https://s.shopee.com.br/3LTPwJ12xC"
+      loja: "Philips Walita"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V (1850W)"

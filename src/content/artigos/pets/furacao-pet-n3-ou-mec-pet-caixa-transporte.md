@@ -26,6 +26,13 @@ produtos:
     marca: "Furacão Pet"
     modelo: "Caixa de Transporte Luxo Nº 3"
     asin: "B07WG9N2GN"
+    shopeeAlt:
+      itemId: 21597667565
+      shopId: 1231313722
+      link: "https://s.shopee.com.br/1qecHJbKDa"
+      loja: "MgnStore."
+      similar: true
+      titulo: "Caixa de Transporte Luxo Furacão Pet N2 Médio até 12kg para Cães e Gatos com Trava de Segurança"
     imagem:
       src: "https://m.media-amazon.com/images/I/51CfSAlsGsL._AC_SL1500_.jpg"
       fonte: amazon
@@ -72,6 +79,13 @@ produtos:
     marca: "Mec Pet"
     modelo: "Caixa Transporte N4 Black"
     asin: "B01JINN04C"
+    shopeeAlt:
+      itemId: 54462662503
+      shopId: 1686971749
+      link: "https://s.shopee.com.br/6q3IDNxldM"
+      loja: "aumia_store"
+      similar: true
+      titulo: "Caixa Transporte Pet Cachorro Gato Viagem Passeio Coelho N1 C/ Trava Seguro Mec Pet"
     imagem:
       src: "https://m.media-amazon.com/images/I/619-4t97xeL._AC_SL1500_.jpg"
       fonte: amazon

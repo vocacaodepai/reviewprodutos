@@ -26,6 +26,13 @@ produtos:
     marca: "Vonixx"
     modelo: "Rejuvex Black 400 g"
     asin: "B07YQ65ML9"
+    shopeeAlt:
+      itemId: 20199863938
+      shopId: 1023746412
+      link: "https://s.shopee.com.br/gSeptUtQi"
+      loja: "Mega Silva Peças e Acessórios"
+      similar: true
+      titulo: "Vonixx Rejuvex Revitalizador Plástico Black 400g"
     imagem:
       src: "https://m.media-amazon.com/images/I/51fqGARDxbL._AC_SL1500_.jpg"
       fonte: amazon

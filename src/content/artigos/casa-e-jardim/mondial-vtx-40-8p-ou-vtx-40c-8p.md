@@ -26,6 +26,13 @@ produtos:
     marca: "Mondial"
     modelo: "VTX-40C-8P"
     asin: "B07YSS57X5"
+    shopeeAlt:
+      itemId: 52417354325
+      shopId: 564780452
+      link: "https://s.shopee.com.br/8fUwQALdip"
+      loja: "123 Comprou!"
+      similar: true
+      titulo: "Ventilador de Coluna 180W 8 Pás 50cm WAP FLOW TURBO WV04ES"
     voltagem: "110V"
     variantes:
       - rotulo: "Versão 220V"
@@ -84,6 +91,11 @@ produtos:
     marca: "Mondial"
     modelo: "VTX-40-8P"
     asin: "B07YL7P5XY"
+    shopeeAlt:
+      itemId: 58219335987
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/4qIDiD8MI2"
+      loja: "Magalu"
     voltagem: "110V"
     variantes:
       - rotulo: "Versão 220V"

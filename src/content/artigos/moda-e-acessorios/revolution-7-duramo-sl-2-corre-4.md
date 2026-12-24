@@ -103,6 +103,11 @@ produtos:
     marca: "Olympikus"
     modelo: "Corre 4"
     asin: "B0DR2WL9L6"
+    shopeeAlt:
+      itemId: 58217521501
+      shopId: 1890390333
+      link: "https://s.shopee.com.br/80FFXDr34P"
+      loja: "Olympikus"
     imagem:
       src: "https://m.media-amazon.com/images/I/51dAUTWhX2L._AC_SL1500_.jpg"
       fonte: amazon

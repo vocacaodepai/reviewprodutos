@@ -26,6 +26,11 @@ produtos:
     marca: "Omron"
     modelo: "HBF-226"
     asin: "B073ZCTJTC"
+    shopeeAlt:
+      itemId: 4163960981
+      shopId: 341217898
+      link: "https://s.shopee.com.br/4qIDm53jkM"
+      loja: "Fabricante Online - Saúde e Beleza"
     imagem:
       src: "https://m.media-amazon.com/images/I/51gO4sVnN6L._AC_SL1500_.jpg"
       fonte: amazon

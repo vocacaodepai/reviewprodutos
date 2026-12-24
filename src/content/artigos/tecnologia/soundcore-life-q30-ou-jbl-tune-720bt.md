@@ -26,6 +26,13 @@ produtos:
     marca: "Anker (Soundcore)"
     modelo: "Life Q30 (A3028)"
     asin: "B08HMWZBXC"
+    shopeeAlt:
+      itemId: 50161107933
+      shopId: 1006215031
+      link: "https://s.shopee.com.br/1Cy5amJLp"
+      loja: "Choice Oficial"
+      similar: true
+      titulo: "Almofadas de Ouvido de Proteína para Fones Anker Soundcore Life Q30 Q35"
     imagem:
       src: "https://m.media-amazon.com/images/I/61djooiCKWL._AC_SL1500_.jpg"
       fonte: amazon
@@ -81,6 +88,11 @@ produtos:
     marca: "JBL"
     modelo: "Tune 720BT"
     asin: "B0BWVQKSSY"
+    shopeeAlt:
+      itemId: 52615208612
+      shopId: 778397589
+      link: "https://s.shopee.com.br/1BOvQ2mNYc"
+      loja: "ITX-GAMER"
     variantes:
       - { rotulo: "Versão branca", asin: "B0BYWL962Q" }
     imagem:

@@ -26,6 +26,11 @@ produtos:
     marca: "Electrolux"
     modelo: "EAF51"
     asin: "B0BF7L148B"
+    shopeeAlt:
+      itemId: 23698674681
+      shopId: 436953604
+      link: "https://s.shopee.com.br/8poLFogB8Q"
+      loja: "Eletro Londres Ltda"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"
@@ -83,6 +88,11 @@ produtos:
     marca: "Mondial"
     modelo: "AFN-50-BI"
     asin: "B08HZBX16R"
+    shopeeAlt:
+      itemId: 16589927812
+      shopId: 898761179
+      link: "https://s.shopee.com.br/20y2LlCwkn"
+      loja: "Rep Store"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"

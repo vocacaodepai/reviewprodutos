@@ -25,6 +25,11 @@ produtos:
     marca: "Mondial"
     modelo: "AFN-40-BI"
     asin: "B093M9941C"
+    shopeeAlt:
+      itemId: 58272922253
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/4VfNKL3phH"
+      loja: "Magalu"
     imagem:
       src: "https://m.media-amazon.com/images/I/71b0CNvU85S._AC_SL1500_.jpg"
       alt: "Air fryer Mondial Family AFN-40-BI preta e inox, vista frontal"

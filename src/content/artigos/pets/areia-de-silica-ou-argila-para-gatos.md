@@ -73,6 +73,13 @@ produtos:
     marca: "Great Pets"
     modelo: "Sílica 1,6 kg"
     asin: "B07X9TL9BX"
+    shopeeAlt:
+      itemId: 57652417944
+      shopId: 290073877
+      link: "https://s.shopee.com.br/1W1ltBZCrB"
+      loja: "mypetone"
+      similar: true
+      titulo: "Areia Sílica Grossa Great Pets para Gatos - 1,6Kg a 6,4Kg"
     imagem:
       src: "https://m.media-amazon.com/images/I/71mDLR5tsJL._AC_SL1500_.jpg"
       fonte: amazon

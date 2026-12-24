@@ -26,6 +26,11 @@ produtos:
     marca: "Brother"
     modelo: "DCP-T530DW"
     asin: "B0DM6KYRX9"
+    shopeeAlt:
+      itemId: 43179570479
+      shopId: 344381236
+      link: "https://s.shopee.com.br/70MiJWxRv2"
+      loja: "TNTinfoLoja"
     imagem:
       src: "https://m.media-amazon.com/images/I/71dnS2XXbIL._AC_SL1500_.jpg"
       fonte: amazon

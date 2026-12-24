@@ -183,6 +183,13 @@ produtos:
     marca: "Hydro Flask"
     modelo: "Wide Mouth 32 oz Flex Straw"
     asin: "B08CNMFKYM"
+    shopeeAlt:
+      itemId: 58267077047
+      shopId: 1866910905
+      link: "https://s.shopee.com.br/3VmqEWAxUB"
+      loja: "lsf presentes"
+      similar: true
+      titulo: "Tampa De Palha De Boca Larga Hydro Flask-Acessórios , Isolada Para Garrafas De Água Esportivas De Aventura Ao Ar Livre ,"
     imagem:
       src: "https://m.media-amazon.com/images/I/71cPMnnsSzL._AC_SL1500_.jpg"
       fonte: amazon
@@ -275,6 +282,13 @@ produtos:
     marca: "Coleman"
     modelo: "Growler 1,8 L"
     asin: "B08KSJ6SVP"
+    shopeeAlt:
+      itemId: 22598906112
+      shopId: 618731843
+      link: "https://s.shopee.com.br/20y2RmBrco"
+      loja: "Combat-Airsoft"
+      similar: true
+      titulo: "Garrafa Térmica Growler Aço Inox Parede Dupla 1,9 Litros - Verde"
     imagem:
       src: "https://m.media-amazon.com/images/I/51Fl8snRRcL._AC_SL1500_.jpg"
       fonte: amazon

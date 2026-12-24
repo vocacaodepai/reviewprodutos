@@ -26,6 +26,11 @@ produtos:
     marca: "LG"
     modelo: "S3-Q12JA31L"
     asin: "B0GL9FF7Q5"
+    shopeeAlt:
+      itemId: 58206328058
+      shopId: 1323031590
+      link: "https://s.shopee.com.br/AKdAGZYE7E"
+      loja: "Friopeças"
     voltagem: "220V"
     imagem:
       src: "https://m.media-amazon.com/images/I/51RTppOQYuL._AC_SL1500_.jpg"
@@ -79,6 +84,13 @@ produtos:
     marca: "Samsung"
     modelo: "AR12DYFAAWKNAZ"
     asin: "B0DM6VH5KF"
+    shopeeAlt:
+      itemId: 58263860127
+      shopId: 1537142489
+      link: "https://s.shopee.com.br/3VmqDgsNFZ"
+      loja: "Samsung"
+      similar: true
+      titulo: "Ar-condicionado Split Samsung Inverter WindFree AI Pro 12.000 BTUs Frio AR60H12D1AWNAZ"
     voltagem: "220V"
     imagem:
       src: "https://m.media-amazon.com/images/I/61T1NsBc8hL._AC_SL1500_.jpg"

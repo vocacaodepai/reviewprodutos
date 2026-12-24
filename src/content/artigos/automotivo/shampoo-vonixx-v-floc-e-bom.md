@@ -26,6 +26,13 @@ produtos:
     marca: "Vonixx"
     modelo: "V-Floc 1,5 L"
     asin: "B0C1LHQW8C"
+    shopeeAlt:
+      itemId: 23599347305
+      shopId: 1537166216
+      link: "https://s.shopee.com.br/AUwabOR5yO"
+      loja: "AMORIM ACESSORIO LTDA"
+      similar: true
+      titulo: "Shampoo Automotivo Concentrado Neutro Vonixx V-floc 500ml"
     imagem:
       src: "https://m.media-amazon.com/images/I/61of8lEitDL._AC_SL1500_.jpg"
       fonte: amazon

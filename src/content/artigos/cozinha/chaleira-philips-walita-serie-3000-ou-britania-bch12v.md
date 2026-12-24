@@ -26,6 +26,11 @@ produtos:
     marca: "Philips Walita"
     modelo: "HD9350"
     asin: "B0F66ZYVCH"
+    shopeeAlt:
+      itemId: 23598323715
+      shopId: 1284887936
+      link: "https://s.shopee.com.br/3LTPwJ12xC"
+      loja: "Philips Walita"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V (1850W)"
@@ -79,6 +84,11 @@ produtos:
     marca: "Britânia"
     modelo: "BCH12V"
     asin: "B0BLZPL5FM"
+    shopeeAlt:
+      itemId: 23398698235
+      shopId: 1215229492
+      link: "https://s.shopee.com.br/30qZXhOJXw"
+      loja: "Webcontinental Marketplace"
     voltagem: "127V"
     imagem:
       src: "https://m.media-amazon.com/images/I/51Cx5XKSPfL._AC_SL1500_.jpg"

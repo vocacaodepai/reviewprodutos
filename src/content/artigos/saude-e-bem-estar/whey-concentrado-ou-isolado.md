@@ -26,6 +26,13 @@ produtos:
     marca: "Dux Nutrition (Dux Human Health)"
     modelo: "Whey Protein Concentrado 900 g"
     asin: "B07MS89BTP"
+    shopeeAlt:
+      itemId: 14756783306
+      shopId: 434195734
+      link: "https://s.shopee.com.br/7Ag8cQGnEB"
+      loja: "DaFabricaSuplementos"
+      similar: true
+      titulo: "Whey Protein Concentrado 900g Dux Nutrition Human Health"
     imagem:
       src: "https://m.media-amazon.com/images/I/71gzdbMsTKL._AC_SL1500_.jpg"
       fonte: amazon
@@ -65,6 +72,13 @@ produtos:
     marca: "Max Titanium"
     modelo: "Iso Whey 900 g"
     asin: "B07MHN3WFB"
+    shopeeAlt:
+      itemId: 56414397126
+      shopId: 965164614
+      link: "https://s.shopee.com.br/2qX9Sbgmj2"
+      loja: "Nutreline Distribuidora "
+      similar: true
+      titulo: "Iso Whey Pote 900g Max Titanium"
     imagem:
       src: "https://m.media-amazon.com/images/I/51UWylC2I4L._AC_SL1500_.jpg"
       fonte: amazon

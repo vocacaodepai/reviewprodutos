@@ -26,6 +26,11 @@ produtos:
     marca: "Omron"
     modelo: "NE-C803"
     asin: "B07H5HZWB3"
+    shopeeAlt:
+      itemId: 23693520850
+      shopId: 341217898
+      link: "https://s.shopee.com.br/7VIyxB1aoq"
+      loja: "Fabricante Online - Saúde e Beleza"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/61Vmf6IjbPL._AC_SL1500_.jpg"

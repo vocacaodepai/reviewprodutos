@@ -26,6 +26,11 @@ produtos:
     marca: "Logitech"
     modelo: "MX Master 3S"
     asin: "B09HM94VDS"
+    shopeeAlt:
+      itemId: 58220452267
+      shopId: 1930141978
+      link: "https://s.shopee.com.br/4qIDjqtYQV"
+      loja: "Kabum"
     imagem:
       src: "https://m.media-amazon.com/images/I/61+OT7FPABL._AC_SL1500_.jpg"
       fonte: amazon

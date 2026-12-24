@@ -82,9 +82,14 @@ export function produtoId(p: Produto): string {
 }
 
 /** Botão extra de compra na Shopee (mesmo produto), quando o produto principal é da Amazon e há `shopeeAlt`. */
-export function produtoAlt(p: Produto): { url: string; id: string; loja: string } | null {
+export function produtoAlt(p: Produto): { url: string; id: string; loja: string; similar: boolean; rotulo: string; nota: string } | null {
   if (p.loja === 'shopee' || !p.shopeeAlt) return null;
-  return { url: p.shopeeAlt.link, id: String(p.shopeeAlt.itemId), loja: 'Shopee' };
+  const similar = p.shopeeAlt.similar === true;
+  return {
+    url: p.shopeeAlt.link, id: String(p.shopeeAlt.itemId), loja: 'Shopee', similar,
+    rotulo: similar ? 'Ver opção similar na Shopee' : 'Comprar agora na Shopee',
+    nota: similar ? `Este modelo exato não foi encontrado na Shopee. Esta é uma opção similar${p.shopeeAlt.titulo ? `: ${p.shopeeAlt.titulo}` : ''}.` : '',
+  };
 }
 
 /** Nome da loja do botão de compra. */

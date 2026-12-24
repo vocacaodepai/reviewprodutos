@@ -26,6 +26,11 @@ produtos:
     marca: "Philips Walita"
     modelo: "Série 5000 RI2244"
     asin: "B08TLH52PQ"
+    shopeeAlt:
+      itemId: 20997809268
+      shopId: 762384544
+      link: "https://s.shopee.com.br/gSdWsMqrH"
+      loja: "Xcomm"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"
@@ -80,6 +85,11 @@ produtos:
     marca: "Mondial"
     modelo: "Turbo L-1100 RI"
     asin: "B08FF6SRSH"
+    shopeeAlt:
+      itemId: 58269293459
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/30qZY6f5xB"
+      loja: "Magalu"
     voltagem: "127V"
     imagem:
       src: "https://m.media-amazon.com/images/I/61UH22PF8kL._AC_SL1500_.jpg"

@@ -26,6 +26,11 @@ produtos:
     marca: "Oral-B"
     modelo: "PRO Series 1 (antiga Vitality 100 / D100)"
     asin: "B07FFRJSJ4"
+    shopeeAlt:
+      itemId: 22794404327
+      shopId: 1467864110
+      link: "https://s.shopee.com.br/7Ag8YRoVFt"
+      loja: "Drogal"
     imagem:
       src: "https://m.media-amazon.com/images/I/61XWKdF5SzL._AC_SL1500_.jpg"
       fonte: amazon

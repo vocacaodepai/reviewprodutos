@@ -54,6 +54,13 @@ produtos:
     marca: "Galápagos / Asmodee"
     modelo: "DOB101"
     asin: "B0CFSTKD4J"
+    shopeeAlt:
+      itemId: 27726266753
+      shopId: 1328843233
+      link: "https://s.shopee.com.br/4qIDniBKr5"
+      loja: "Miss.Ye.br"
+      similar: true
+      titulo: "Jogo de Cartas Dobble Asmodee Jogo de mesa de personagens caixa de ferro"
     imagem:
       src: "https://m.media-amazon.com/images/I/71K-sA-YqEL._AC_SL1500_.jpg"
       fonte: amazon

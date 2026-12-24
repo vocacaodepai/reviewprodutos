@@ -26,6 +26,11 @@ produtos:
     marca: "Epson"
     modelo: "EcoTank L4360"
     asin: "B0GJ7H8WLW"
+    shopeeAlt:
+      itemId: 58269663348
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/60UB7otYY1"
+      loja: "Magalu"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/51SHpx83VNL._AC_SL1500_.jpg"

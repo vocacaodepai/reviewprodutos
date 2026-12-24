@@ -26,6 +26,11 @@ produtos:
     marca: "Flash Limp"
     modelo: "MOP0648"
     asin: "B0BTJ4NPCG"
+    shopeeAlt:
+      itemId: 18796999387
+      shopId: 741045633
+      link: "https://s.shopee.com.br/qm4xITrm8"
+      loja: "Flash Limp - OFICIAL"
     imagem:
       src: "https://m.media-amazon.com/images/I/71fMJCkG+SL._AC_SL1500_.jpg"
       fonte: amazon

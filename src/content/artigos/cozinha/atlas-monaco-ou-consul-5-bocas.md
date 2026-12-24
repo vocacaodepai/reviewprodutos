@@ -26,6 +26,11 @@ produtos:
     marca: "Consul"
     modelo: "CFS5NAB"
     asin: "B076CD9XRN"
+    shopeeAlt:
+      itemId: 22894490248
+      shopId: 1623409915
+      link: "https://s.shopee.com.br/2BHO7tXXET"
+      loja: "Consul Oficial"
     voltagem: "Bivolt"
     variantes:
       - rotulo: "Versão inox (CFS5NAR)"
@@ -83,6 +88,13 @@ produtos:
     marca: "Atlas"
     modelo: "Mônaco Plus 5 bocas"
     asin: "B091TST6WM"
+    shopeeAlt:
+      itemId: 22399433033
+      shopId: 1082747237
+      link: "https://s.shopee.com.br/2LassZmneo"
+      loja: "Gazin Oficial"
+      similar: true
+      titulo: "Fogão Mônaco Plus 5 Bocas Automático Mesa de Inox Forno Atlas"
     voltagem: "Bivolt"
     variantes:
       - rotulo: "Versão preta"

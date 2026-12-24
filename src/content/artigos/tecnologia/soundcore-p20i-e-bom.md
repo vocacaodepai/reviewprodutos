@@ -26,6 +26,13 @@ produtos:
     marca: "Anker (Soundcore)"
     modelo: "P20i (A3949)"
     asin: "B0BTYCRJSS"
+    shopeeAlt:
+      itemId: 58221421667
+      shopId: 1937528299
+      link: "https://s.shopee.com.br/6AnbQvpZrm"
+      loja: "Anker Loja Oficial"
+      similar: true
+      titulo: "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA,Bass UP, Graves Potentes, Drivers de 10mm, 30H"
     imagem:
       src: "https://m.media-amazon.com/images/I/61ljZu9+GXL._AC_SL1500_.jpg"
       fonte: amazon

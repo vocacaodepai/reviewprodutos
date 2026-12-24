@@ -67,6 +67,13 @@ produtos:
     marca: "Pro Tork"
     modelo: "788 Evolution G7"
     asin: "B07YDW6G6D"
+    shopeeAlt:
+      itemId: 12833414653
+      shopId: 319880997
+      link: "https://s.shopee.com.br/6VQRq1pOCQ"
+      loja: "RACE ACTION VENDAS ONLINE"
+      similar: true
+      titulo: "Narigueira para Capacete Pro Tork Evolution 788 G3 G4 G5 G6 G7 G8 e também Jett Evo Line"
     imagem:
       src: "https://m.media-amazon.com/images/I/71Khu4thU4L._AC_SL1500_.jpg"
       fonte: amazon

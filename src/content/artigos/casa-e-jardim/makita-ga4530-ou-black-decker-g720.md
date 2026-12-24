@@ -26,6 +26,13 @@ produtos:
     marca: "Makita"
     modelo: "GA4530"
     asin: "B001TWVESA"
+    shopeeAlt:
+      itemId: 19228084598
+      shopId: 296114884
+      link: "https://s.shopee.com.br/BWOIVf7rb"
+      loja: "TSSAPER"
+      similar: true
+      titulo: "Esmerilhadeira Lixadeira Angular 820w 115mm 4.1/2 11000rpm Tssaper modelo TSEA"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 110V"
@@ -68,6 +75,13 @@ produtos:
     marca: "Black+Decker"
     modelo: "G720"
     asin: "B076PBD79Q"
+    shopeeAlt:
+      itemId: 19299894915
+      shopId: 1475265282
+      link: "https://s.shopee.com.br/9V43PfasCn"
+      loja: "BLACK+DECKER"
+      similar: true
+      titulo: "Esmerilhadeira Angular BLACK+DECKER G650 115mm 650W 110V"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 110V"

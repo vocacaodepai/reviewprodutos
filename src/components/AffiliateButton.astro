@@ -14,10 +14,11 @@ const sz = { sm: 'px-3 py-2 text-sm', md: 'px-4 py-2.5', lg: 'px-6 py-3 text-lg'
   </a>
   {alt && (
     <a href={alt.url} class={`btn-shopee ${sz}`} rel="sponsored nofollow noopener" target="_blank" data-asin={alt.id} data-track="affiliate-click">
-      <Icon name="cart" size={size === 'lg' ? 20 : 18} /> Comprar agora na Shopee
+      <Icon name="cart" size={size === 'lg' ? 20 : 18} /> {alt.rotulo}
       <Icon name="external-link" size={14} class="opacity-70" />
     </a>
   )}
+  {alt?.similar && <span class="max-w-md text-xs muted">{alt.nota}</span>}
   {produto.variantes?.length > 0 && (
     <span class="flex flex-wrap gap-1">
       {produto.variantes.map((v) => <a href={amazonUrl(v.asin)} class="btn-ghost h-8 px-3 text-xs" rel="sponsored nofollow noopener" target="_blank" data-asin={v.asin} data-track="affiliate-click">{v.rotulo}</a>)}

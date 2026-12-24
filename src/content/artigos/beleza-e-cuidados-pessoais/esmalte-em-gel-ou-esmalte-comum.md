@@ -68,6 +68,11 @@ produtos:
     marca: "Risqué"
     modelo: "Cremoso Desejo"
     asin: "B001CTIOEM"
+    shopeeAlt:
+      itemId: 16704633721
+      shopId: 349132956
+      link: "https://s.shopee.com.br/9Kkd42OT5f"
+      loja: "Seiki Perfumaria"
     voltagem: "Não se aplica"
     imagem:
       src: "https://m.media-amazon.com/images/I/51Ch7VDPB6L._AC_SL1500_.jpg"

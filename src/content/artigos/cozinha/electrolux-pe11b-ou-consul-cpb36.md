@@ -26,6 +26,11 @@ produtos:
     marca: "Consul"
     modelo: "CPB36AB"
     asin: "B07846W95N"
+    shopeeAlt:
+      itemId: 12724412921
+      shopId: 335366900
+      link: "https://s.shopee.com.br/1CxyFLOwc"
+      loja: "Valtec Shop"
     voltagem: "110V (não é bivolt)"
     imagem:
       src: "https://m.media-amazon.com/images/I/51SUS5gVLkL._AC_SL1500_.jpg"
@@ -79,6 +84,11 @@ produtos:
     marca: "Electrolux"
     modelo: "PE11B"
     asin: "B076HT9V42"
+    shopeeAlt:
+      itemId: 21498264195
+      shopId: 1526836548
+      link: "https://s.shopee.com.br/907lpM5Qx4"
+      loja: "Electrolux"
     voltagem: "Bivolt"
     variantes:
       - rotulo: "PE11X cinza prata"

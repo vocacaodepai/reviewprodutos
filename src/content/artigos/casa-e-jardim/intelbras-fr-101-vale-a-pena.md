@@ -26,6 +26,11 @@ produtos:
     marca: "Intelbras"
     modelo: "FR 101"
     asin: "B076HWLP7P"
+    shopeeAlt:
+      itemId: 22799340036
+      shopId: 859766415
+      link: "https://s.shopee.com.br/3VmlkCz3xJ"
+      loja: "Intelbras Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/51R13R8zlmL._AC_SL1500_.jpg"
       fonte: amazon

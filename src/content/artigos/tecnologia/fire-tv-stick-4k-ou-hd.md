@@ -26,6 +26,11 @@ produtos:
     marca: "Amazon"
     modelo: "Fire TV Stick HD (2026)"
     asin: "B0DVK166SV"
+    shopeeAlt:
+      itemId: 29946076175
+      shopId: 1832215057
+      link: "https://s.shopee.com.br/30qV9HRQO3"
+      loja: "Evermag Store"
     imagem:
       src: "https://m.media-amazon.com/images/I/61EwP1HwXlL._AC_SL1500_.jpg"
       fonte: amazon

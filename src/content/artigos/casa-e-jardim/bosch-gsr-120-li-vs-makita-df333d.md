@@ -26,6 +26,13 @@ produtos:
     marca: "Bosch"
     modelo: "GSR 120-LI (06019G80E0)"
     asin: "B01JYYXTRI"
+    shopeeAlt:
+      itemId: 18199337362
+      shopId: 1287093777
+      link: "https://s.shopee.com.br/gSeqOryqf"
+      loja: "Palácio das Ferramentas 01"
+      similar: true
+      titulo: "Parafusadeira e Furadeira à Bateria 12V GSR 120-LI com 1 Bateria e Maleta BOSCH Bivolt"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/61WQGysQHrL._AC_SL1500_.jpg"

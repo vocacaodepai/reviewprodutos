@@ -26,6 +26,11 @@ produtos:
     marca: "Mor"
     modelo: "Caixa Térmica 34 L"
     asin: "B076BCQ58V"
+    shopeeAlt:
+      itemId: 23098456394
+      shopId: 338133678
+      link: "https://s.shopee.com.br/4VfNLZ8KZd"
+      loja: "MercadoDiversao"
     imagem:
       src: "https://m.media-amazon.com/images/I/51FQJHF195L._AC_SL1500_.jpg"
       fonte: amazon
@@ -68,6 +73,13 @@ produtos:
     marca: "Coleman"
     modelo: "28 QT (26,5 L)"
     asin: "B077VGJ5GJ"
+    shopeeAlt:
+      itemId: 17708748795
+      shopId: 618731843
+      link: "https://s.shopee.com.br/6fjs08iERb"
+      loja: "Combat-Airsoft"
+      similar: true
+      titulo: "Caixa Térmica Cooler 28 Qt 26,5 Lt All Color - Coleman"
     imagem:
       src: "https://m.media-amazon.com/images/I/51GRXjZu9PL._AC_SL1500_.jpg"
       fonte: amazon

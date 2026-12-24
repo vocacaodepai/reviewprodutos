@@ -26,6 +26,11 @@ produtos:
     marca: "Consul"
     modelo: "CRM40MB"
     asin: "B0G44H2N5X"
+    shopeeAlt:
+      itemId: 23794523836
+      shopId: 1623409915
+      link: "https://s.shopee.com.br/30qYJ9WS8L"
+      loja: "Consul Oficial"
     voltagem: "110V"
     imagem:
       src: "https://m.media-amazon.com/images/I/61Q5WSUsedL._AC_SL1500_.jpg"
@@ -68,6 +73,11 @@ produtos:
     marca: "Brastemp"
     modelo: "BRM44HB"
     asin: "B07FXZ8TR6"
+    shopeeAlt:
+      itemId: 21898019381
+      shopId: 1059412251
+      link: "https://s.shopee.com.br/1BOvMLiZOt"
+      loja: "Webcontinental ES"
     voltagem: "220V"
     imagem:
       src: "https://m.media-amazon.com/images/I/61fnB5VoXOL._AC_SL1500_.jpg"

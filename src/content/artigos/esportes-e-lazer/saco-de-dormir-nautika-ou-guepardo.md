@@ -26,6 +26,13 @@ produtos:
     marca: "Nautika"
     modelo: "Viper"
     asin: "B082VWT4PV"
+    shopeeAlt:
+      itemId: 57902611009
+      shopId: 424114018
+      link: "https://s.shopee.com.br/5qAl0smrCh"
+      loja: "Grupo Nautika"
+      similar: true
+      titulo: "Saco de Dormir Solteiro NTK Viper, Conforto Térmico"
     imagem:
       src: "https://m.media-amazon.com/images/I/51dXrW3UOML._AC_SL1500_.jpg"
       fonte: amazon
@@ -75,6 +82,13 @@ produtos:
     marca: "Guepardo"
     modelo: "Ultralight"
     asin: "B0779KRTXV"
+    shopeeAlt:
+      itemId: 23193558948
+      shopId: 406223656
+      link: "https://s.shopee.com.br/70MiRGx0Mr"
+      loja: "Tork Tools"
+      similar: true
+      titulo: "Saco De Dormir Guepardo Ultralight P/ Temperaturas 5° E 15° VERDE"
     imagem:
       src: "https://m.media-amazon.com/images/I/51xsWM0cQjL._AC_SL1500_.jpg"
       fonte: amazon

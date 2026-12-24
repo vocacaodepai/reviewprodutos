@@ -25,6 +25,13 @@ produtos:
     marca: "Duoflex"
     modelo: "NN2100"
     asin: "B07D3MJXYY"
+    shopeeAlt:
+      itemId: 23598086577
+      shopId: 1139157240
+      link: "https://s.shopee.com.br/5Av4EqmJPf"
+      loja: "SUPPREMO SONO"
+      similar: true
+      titulo: "Travesseiro Nasa CERVICAL Viscoelastico Alto Conforto Anatômico Ortopédico Capa com zíper"
     imagem:
       src: "https://m.media-amazon.com/images/I/719UobF4dfL._AC_SL1500_.jpg"
       fonte: amazon
@@ -76,6 +83,13 @@ produtos:
     marca: "Fibrasca"
     modelo: "4007"
     asin: "B0B5YBFVBG"
+    shopeeAlt:
+      itemId: 23598086577
+      shopId: 1139157240
+      link: "https://s.shopee.com.br/5Av4EqmJPf"
+      loja: "SUPPREMO SONO"
+      similar: true
+      titulo: "Travesseiro Nasa CERVICAL Viscoelastico Alto Conforto Anatômico Ortopédico Capa com zíper"
     imagem:
       src: "https://m.media-amazon.com/images/I/71A435cfk2L._AC_SL1500_.jpg"
       fonte: amazon

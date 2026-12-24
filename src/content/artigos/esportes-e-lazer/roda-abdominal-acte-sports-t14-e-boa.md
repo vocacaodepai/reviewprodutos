@@ -26,6 +26,11 @@ produtos:
     marca: "Acte Sports"
     modelo: "T14"
     asin: "B0779LV6QB"
+    shopeeAlt:
+      itemId: 58269339499
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/4B2WxUrwlA"
+      loja: "Magalu"
     imagem:
       src: "https://m.media-amazon.com/images/I/519rWIBMPHL._AC_SL1500_.jpg"
       fonte: amazon

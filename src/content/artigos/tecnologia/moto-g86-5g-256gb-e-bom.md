@@ -26,6 +26,13 @@ produtos:
     marca: "Motorola"
     modelo: "Moto G86 5G"
     asin: "B0FCYPQ91Q"
+    shopeeAlt:
+      itemId: 58256288690
+      shopId: 1083800536
+      link: "https://s.shopee.com.br/1BOvUg2mYo"
+      loja: "Casas Bahia Oficial"
+      similar: true
+      titulo: "Smartphone Motorola Moto G86 5G Tela 6.7 pOLED 256GB 8GB RAM Câmera 50MP 4K IP69 Desbloqueado"
     imagem:
       src: "https://m.media-amazon.com/images/I/61tDdp-xIYL._AC_SL1500_.jpg"
       fonte: amazon

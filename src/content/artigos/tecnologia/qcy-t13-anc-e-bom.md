@@ -26,6 +26,13 @@ produtos:
     marca: "QCY"
     modelo: "T13 ANC (BH22DT10A)"
     asin: "B0BWRBKMCK"
+    shopeeAlt:
+      itemId: 27100694175
+      shopId: 239168233
+      link: "https://s.shopee.com.br/4VfNQUzWrX"
+      loja: "QCY Official Store.br"
+      similar: true
+      titulo: "QCY T13 ANC Fones De Ouvido Sem Fio Bluetooth 5.3 Cancelamento De Ruído 4 Microfones Intra-Auriculares ENC"
     variantes:
       - rotulo: "Branco"
         asin: "B0BXDBPGY5"

@@ -26,6 +26,13 @@ produtos:
     marca: "Tramontina"
     modelo: "Solar 65510780"
     asin: "B09TCBM89Z"
+    shopeeAlt:
+      itemId: 8951115608
+      shopId: 275158536
+      link: "https://s.shopee.com.br/3VmqDypZSj"
+      loja: "Melhor para Você"
+      similar: true
+      titulo: "Jogo de Panelas Tramontina Aço Inox Solar 4 peças + Pegador de massa"
     imagem:
       src: "https://m.media-amazon.com/images/I/51aC0+HYDHL._AC_SL1500_.jpg"
       fonte: amazon
@@ -67,6 +74,11 @@ produtos:
     marca: "Tramontina"
     modelo: "Paris 28599701"
     asin: "B086XNNSDN"
+    shopeeAlt:
+      itemId: 23494230355
+      shopId: 1215229492
+      link: "https://s.shopee.com.br/3Vmq90z75E"
+      loja: "Webcontinental Marketplace"
     imagem:
       src: "https://m.media-amazon.com/images/I/51ZFTDfbbiL._AC_SL1000_.jpg"
       fonte: amazon

@@ -26,6 +26,11 @@ produtos:
     marca: "Mondial"
     modelo: "AFN-60-BI"
     asin: "B0CD9LKVVM"
+    shopeeAlt:
+      itemId: 58206084489
+      shopId: 1082747237
+      link: "https://s.shopee.com.br/3qPgXVRt1o"
+      loja: "Gazin Oficial"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 110V"
@@ -81,6 +86,11 @@ produtos:
     marca: "Mondial"
     modelo: "AFN-80-BI"
     asin: "B0BJFK274J"
+    shopeeAlt:
+      itemId: 58269301625
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/2LasMNJCZ4"
+      loja: "Magalu"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 110V"

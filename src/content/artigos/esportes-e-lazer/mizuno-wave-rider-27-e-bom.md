@@ -26,6 +26,13 @@ produtos:
     marca: "Mizuno"
     modelo: "Wave Rider 27"
     asin: "B0C663MD1W"
+    shopeeAlt:
+      itemId: 58219932523
+      shopId: 920605202
+      link: "https://s.shopee.com.br/4VfNSta7tH"
+      loja: "Color Sports"
+      similar: true
+      titulo: "Tênis Mizuno Masculino Wave Stratos 4 Corrida Original"
     imagem:
       src: "https://m.media-amazon.com/images/I/819F2U3NLYL._AC_SL1500_.jpg"
       fonte: amazon

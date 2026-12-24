@@ -26,6 +26,11 @@ produtos:
     marca: "Alba"
     modelo: "Europa"
     asin: "B07YVP5MNW"
+    shopeeAlt:
+      itemId: 58217298750
+      shopId: 1543438724
+      link: "https://s.shopee.com.br/A00JnwhgXE"
+      loja: "Mandrake Motos"
     imagem:
       src: "https://m.media-amazon.com/images/I/51e3HCZdZKL._AC_SL1500_.jpg"
       fonte: amazon
@@ -74,6 +79,11 @@ produtos:
     marca: "Pantaneiro"
     modelo: "Conjunto PVC com gola"
     asin: "B0CGJDF8YH"
+    shopeeAlt:
+      itemId: 23734511893
+      shopId: 415018051
+      link: "https://s.shopee.com.br/AUwaOsJJH4"
+      loja: "Tondin Motos"
     imagem:
       src: "https://m.media-amazon.com/images/I/61N7wXyqkGL._AC_SL1500_.jpg"
       fonte: amazon

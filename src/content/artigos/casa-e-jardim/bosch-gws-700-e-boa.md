@@ -26,6 +26,11 @@ produtos:
     marca: "Bosch"
     modelo: "GWS 700"
     asin: "B09QRCRYJF"
+    shopeeAlt:
+      itemId: 23098923385
+      shopId: 350962329
+      link: "https://s.shopee.com.br/40j6ijfBbb"
+      loja: "CASA_E_FERRAMENTAS"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220 V"

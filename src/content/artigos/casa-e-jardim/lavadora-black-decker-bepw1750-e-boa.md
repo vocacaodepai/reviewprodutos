@@ -26,6 +26,11 @@ produtos:
     marca: "Black+Decker"
     modelo: "BEPW1750"
     asin: "B0BCP3ZTYK"
+    shopeeAlt:
+      itemId: 21697973599
+      shopId: 1287093777
+      link: "https://s.shopee.com.br/A00Jrx8cG7"
+      loja: "Palácio das Ferramentas 01"
     voltagem: "220V"
     imagem:
       src: "https://m.media-amazon.com/images/I/61sj660sZFL._AC_SL1500_.jpg"

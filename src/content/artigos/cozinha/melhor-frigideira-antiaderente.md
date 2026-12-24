@@ -26,6 +26,11 @@ produtos:
     marca: "Tramontina"
     modelo: "Mônaco Induction 24 cm 2,7 L"
     asin: "B086YCXV1X"
+    shopeeAlt:
+      itemId: 58266130850
+      shopId: 442555366
+      link: "https://s.shopee.com.br/AKdAHNR5ia"
+      loja: "GUIMEPA"
     imagem:
       src: "https://m.media-amazon.com/images/I/61tJF1ckeDL._AC_SL1500_.jpg"
       fonte: amazon
@@ -67,6 +72,11 @@ produtos:
     marca: "Tramontina"
     modelo: "Loreto 24 cm 2,2 L"
     asin: "B09Y7GM4KY"
+    shopeeAlt:
+      itemId: 58266126560
+      shopId: 442555366
+      link: "https://s.shopee.com.br/115VAEVYdg"
+      loja: "GUIMEPA"
     imagem:
       src: "https://m.media-amazon.com/images/I/81-I2CkTkvL._AC_SL1500_.jpg"
       fonte: amazon
@@ -118,6 +128,11 @@ produtos:
     marca: "Brinox"
     modelo: "Ceramic Life Sirius 24 cm 1,6 L"
     asin: "B0CV7YF7D3"
+    shopeeAlt:
+      itemId: 20899242558
+      shopId: 842996464
+      link: "https://s.shopee.com.br/5VXuWVekxK"
+      loja: "Mimorada Store"
     imagem:
       src: "https://m.media-amazon.com/images/I/610+JaXULKL._AC_SL1500_.jpg"
       fonte: amazon

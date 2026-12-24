@@ -26,6 +26,11 @@ produtos:
     marca: "Pampers"
     modelo: "Confort Sec M"
     asin: "B07D3SVCTZ"
+    shopeeAlt:
+      itemId: 22891687964
+      shopId: 893869193
+      link: "https://s.shopee.com.br/9ARCrTVZA1"
+      loja: "Drogaria  Araujo"
     imagem:
       src: "https://m.media-amazon.com/images/I/71fuXyfZZGL._AC_SL1500_.jpg"
       fonte: amazon
@@ -77,6 +82,11 @@ produtos:
     marca: "Huggies"
     modelo: "Tripla Proteção M"
     asin: "B08QG5H9RD"
+    shopeeAlt:
+      itemId: 19798091363
+      shopId: 1496482301
+      link: "https://s.shopee.com.br/BWO8wUIML"
+      loja: "ofjoy"
     imagem:
       src: "https://m.media-amazon.com/images/I/51AkVFxlBQL._AC_SL1500_.jpg"
       fonte: amazon

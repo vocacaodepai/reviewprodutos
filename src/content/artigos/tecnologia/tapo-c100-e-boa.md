@@ -26,6 +26,11 @@ produtos:
     marca: "TP-Link"
     modelo: "Tapo C100"
     asin: "B083V41T6M"
+    shopeeAlt:
+      itemId: 22594828950
+      shopId: 1719323300
+      link: "https://s.shopee.com.br/7KzXRzUxro"
+      loja: "TP-Link Brasil"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/519Hw6bn8UL._AC_SL1500_.jpg"

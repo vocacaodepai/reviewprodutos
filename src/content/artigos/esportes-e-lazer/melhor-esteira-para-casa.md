@@ -78,6 +78,13 @@ produtos:
     marca: "Gallant"
     modelo: "GEE12E30A-220PT"
     asin: "B0CDJ9RV5T"
+    shopeeAlt:
+      itemId: 22193284471
+      shopId: 889973435
+      link: "https://s.shopee.com.br/1qecHl414I"
+      loja: "Webcontinental"
+      similar: true
+      titulo: "Esteira Ergométrica Elétrica Gallant Elite Pro 3.0hp 16km/h 120kg 127v (GEE12E30A-127PT)"
     voltagem: "220V"
     imagem:
       src: "https://m.media-amazon.com/images/I/51Az+PX9BDL._AC_SL1500_.jpg"

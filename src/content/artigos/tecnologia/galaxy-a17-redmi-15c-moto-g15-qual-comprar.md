@@ -26,6 +26,11 @@ produtos:
     marca: "Samsung"
     modelo: "Galaxy A17 5G"
     asin: "B0FPPQ5T37"
+    shopeeAlt:
+      itemId: 46519521632
+      shopId: 564780452
+      link: "https://s.shopee.com.br/2LasiJbKNf"
+      loja: "123 Comprou!"
     imagem:
       src: "https://m.media-amazon.com/images/I/61wUll8kZFL._AC_SL1500_.jpg"
       fonte: amazon
@@ -78,6 +83,11 @@ produtos:
     marca: "Xiaomi"
     modelo: "Redmi 15C"
     asin: "B0FZDM7GT4"
+    shopeeAlt:
+      itemId: 47667702113
+      shopId: 1333217009
+      link: "https://s.shopee.com.br/BWOE3GdWG"
+      loja: "WUYI.BR"
     imagem:
       src: "https://m.media-amazon.com/images/I/51xB8ylT59L._AC_SL1500_.jpg"
       fonte: amazon
@@ -122,6 +132,11 @@ produtos:
     marca: "Motorola"
     modelo: "Moto G15"
     asin: "B0DV7Q87CX"
+    shopeeAlt:
+      itemId: 50816579646
+      shopId: 1922181683
+      link: "https://s.shopee.com.br/70MiMcTo6k"
+      loja: "Capaparamotocases.br"
     imagem:
       src: "https://m.media-amazon.com/images/I/51fGRcjK2sL._AC_SL1500_.jpg"
       fonte: amazon

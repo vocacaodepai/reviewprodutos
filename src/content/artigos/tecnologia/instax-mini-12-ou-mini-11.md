@@ -26,6 +26,11 @@ produtos:
     marca: "Fujifilm"
     modelo: "Instax Mini 12"
     asin: "B0BX8W9SPW"
+    shopeeAlt:
+      itemId: 48719360387
+      shopId: 778397589
+      link: "https://s.shopee.com.br/1qecDCLTFn"
+      loja: "ITX-GAMER"
     imagem:
       src: "https://m.media-amazon.com/images/I/61erc7ly+ZL._AC_SL1500_.jpg"
       fonte: amazon

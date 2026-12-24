@@ -26,6 +26,11 @@ produtos:
     marca: "Logitech"
     modelo: "Lift"
     asin: "B09J1TB35S"
+    shopeeAlt:
+      itemId: 42935248387
+      shopId: 1672861664
+      link: "https://s.shopee.com.br/1qecAFTOh0"
+      loja: "Brand Choice"
     imagem:
       src: "https://m.media-amazon.com/images/I/61OkuiCWbDL._AC_SL1500_.jpg"
       fonte: amazon
@@ -76,6 +81,11 @@ produtos:
     marca: "Logitech"
     modelo: "Signature M650"
     asin: "B09NQNWT76"
+    shopeeAlt:
+      itemId: 58270468076
+      shopId: 1930141978
+      link: "https://s.shopee.com.br/1qecAFoz21"
+      loja: "Kabum"
     imagem:
       src: "https://m.media-amazon.com/images/I/71qC2tQiocL._AC_SL1500_.jpg"
       fonte: amazon

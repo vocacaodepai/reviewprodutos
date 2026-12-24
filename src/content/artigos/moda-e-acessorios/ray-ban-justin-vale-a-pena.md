@@ -26,6 +26,13 @@ produtos:
     marca: "Ray-Ban"
     modelo: "Justin RB4165L 601/71"
     asin: "B01FCZXHY8"
+    shopeeAlt:
+      itemId: 23294339827
+      shopId: 418189829
+      link: "https://s.shopee.com.br/2qX9RlNmQF"
+      loja: "Relógios Campana"
+      similar: true
+      titulo: "Óculos De Sol Ray Ban Wayfarer Classic RB2140 Tamanho 50"
     imagem:
       src: "https://m.media-amazon.com/images/I/51BFB+CU3sL._AC_SL1500_.jpg"
       fonte: amazon

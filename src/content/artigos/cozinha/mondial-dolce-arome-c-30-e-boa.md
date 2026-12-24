@@ -26,6 +26,11 @@ produtos:
     marca: "Mondial"
     modelo: "C-30-18X-FB"
     asin: "B0955BGR9T"
+    shopeeAlt:
+      itemId: 58219290310
+      shopId: 1929663743
+      link: "https://s.shopee.com.br/5LEUKHmAds"
+      loja: "Magalu"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 110V"

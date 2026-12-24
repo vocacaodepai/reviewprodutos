@@ -53,6 +53,13 @@ produtos:
     marca: Jean Paul Gaultier
     modelo: Le Male EDT
     asin: B001BAG38G
+    shopeeAlt:
+      itemId: 22094254728
+      shopId: 602117686
+      link: "https://s.shopee.com.br/50be0F4hXW"
+      loja: "Sieno"
+      similar: true
+      titulo: "Jean Paul Gaultier Le Male Elixir Masculino Eau de Parfum 125ml"
     imagem:
       src: 'https://m.media-amazon.com/images/I/51KlpNWd+aL._AC_SL1500_.jpg'
       fonte: amazon

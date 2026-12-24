@@ -26,6 +26,11 @@ produtos:
     marca: "Intelbras"
     modelo: "iM5 SC"
     asin: "B09SPGZHMP"
+    shopeeAlt:
+      itemId: 23204913091
+      shopId: 859766415
+      link: "https://s.shopee.com.br/W9DJLJTA8"
+      loja: "Intelbras Oficial"
     variantes:
       - rotulo: "Versão preta"
         asin: "B0C6B19HQ9"

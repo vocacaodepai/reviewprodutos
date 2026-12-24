@@ -26,6 +26,11 @@ produtos:
     marca: "Nautika"
     modelo: "Indy GT 3/4"
     asin: "B01ISV1N9Y"
+    shopeeAlt:
+      itemId: 20697759596
+      shopId: 1078949207
+      link: "https://s.shopee.com.br/2qX9MieZ8H"
+      loja: "Mundo da Carabina Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/514nhOsuSwL._AC_SL1500_.jpg"
       fonte: amazon

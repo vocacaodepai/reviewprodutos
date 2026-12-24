@@ -26,6 +26,11 @@ produtos:
     marca: "Whiskas"
     modelo: "Sachê Carne ao Molho Gatos Adultos 85 g"
     asin: "B07XJW7TLS"
+    shopeeAlt:
+      itemId: 58261147638
+      shopId: 1760687231
+      link: "https://s.shopee.com.br/40j6m2FR4s"
+      loja: "Petyard - São Paulo"
     imagem:
       src: "https://m.media-amazon.com/images/I/710fS7mMyNL._AC_SL1500_.jpg"
       fonte: amazon
@@ -73,6 +78,13 @@ produtos:
     marca: "Sheba"
     modelo: "Sachê Carne ao Molho Gatos Adultos 85 g"
     asin: "B0D2J9SLKL"
+    shopeeAlt:
+      itemId: 58201082287
+      shopId: 1248266601
+      link: "https://s.shopee.com.br/6AnbQQgEqa"
+      loja: "Chegô"
+      similar: true
+      titulo: "Kit Ração Úmida Carne ao Molho para Gatos Adultos 20 Unidades Whiskas Sachê"
     imagem:
       src: "https://m.media-amazon.com/images/I/71JEIBG2Z5L._AC_SL1500_.jpg"
       fonte: amazon

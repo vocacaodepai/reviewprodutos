@@ -26,6 +26,13 @@ produtos:
     marca: "Maybelline New York"
     modelo: "Lash Sensational Sky High (lavável)"
     asin: "B08H4FSGDW"
+    shopeeAlt:
+      itemId: 58262710542
+      shopId: 1855294045
+      link: "https://s.shopee.com.br/8poMZKpJD2"
+      loja: "Maybelline - Loja Oficial"
+      similar: true
+      titulo: "Máscara de Cílios, Escova Flexível e Alongamento sem Limites, Cor Preto, Lash Sensational Sky High Maybelline NY, 7,2ml"
     variantes:
       - rotulo: "À prova d'água 6 ml"
         asin: "B08H46YXYH"

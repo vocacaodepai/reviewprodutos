@@ -26,6 +26,11 @@ produtos:
     marca: "Britânia"
     modelo: "BUD05B"
     asin: "B08QGR364T"
+    shopeeAlt:
+      itemId: 22797915381
+      shopId: 811879342
+      link: "https://s.shopee.com.br/1LiKK6gnI8"
+      loja: "Britânia Oficial"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/417ipQmhRhL._AC_SL1500_.jpg"
@@ -77,6 +82,13 @@ produtos:
     marca: "Relaxmedic"
     modelo: "RM-HA0101A"
     asin: "B076HSRYL8"
+    shopeeAlt:
+      itemId: 22997144174
+      shopId: 410705973
+      link: "https://s.shopee.com.br/80FFc617H4"
+      loja: "Jorge.store"
+      similar: true
+      titulo: "Umidificador de Ar Portátil 200ml Ultrassônico Atomizador para Casa e Escritório"
     voltagem: "Bivolt"
     imagem:
       src: "https://m.media-amazon.com/images/I/41Z8fadOT4L._AC_SL1500_.jpg"

@@ -26,6 +26,13 @@ produtos:
     marca: "Viva Conforto"
     modelo: "Nasa Alto Visco D40 14 cm"
     asin: "B07WJHK9Z3"
+    shopeeAlt:
+      itemId: 22631237873
+      shopId: 297240324
+      link: "https://s.shopee.com.br/BWOHeeXK0"
+      loja: "Viva Conforto"
+      similar: true
+      titulo: "Kit 2 Travesseiro Nasa Alto Viva Conforto Capa Percal algodão Viscoelástico Antialérgico Altura 14cm"
     imagem:
       src: "https://m.media-amazon.com/images/I/61ArrULuLgL._AC_SL1500_.jpg"
       fonte: amazon

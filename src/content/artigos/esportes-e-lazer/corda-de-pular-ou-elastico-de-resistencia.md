@@ -73,6 +73,11 @@ produtos:
     marca: "Liveup"
     modelo: "Pula Corda com Rolamento Cinza"
     asin: "B01KXYGDJO"
+    shopeeAlt:
+      itemId: 22498654030
+      shopId: 379645947
+      link: "https://s.shopee.com.br/8Ks5ueX0ZR"
+      loja: "GRAPHO"
     imagem:
       src: "https://m.media-amazon.com/images/I/61TIE7yCGWL._AC_SL1500_.jpg"
       fonte: amazon

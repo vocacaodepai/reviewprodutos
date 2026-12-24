@@ -26,6 +26,11 @@ produtos:
     marca: "Tramontina"
     modelo: "42341/001"
     asin: "B08WPWNM9X"
+    shopeeAlt:
+      itemId: 22198131767
+      shopId: 778885316
+      link: "https://s.shopee.com.br/3Vmq6V9oWi"
+      loja: "MULTI FERRAMENTAS IBITINGA"
     imagem:
       src: "https://m.media-amazon.com/images/I/6179VK8dFPL._AC_SL1500_.jpg"
       fonte: amazon

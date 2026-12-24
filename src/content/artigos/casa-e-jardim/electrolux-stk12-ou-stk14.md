@@ -25,6 +25,13 @@ produtos:
     modelo: "STK14"
     voltagem: "220V"
     asin: "B094XFQDSH"
+    shopeeAlt:
+      itemId: 22693991306
+      shopId: 1526836548
+      link: "https://s.shopee.com.br/7KzYpeoGE6"
+      loja: "Electrolux"
+      similar: true
+      titulo: "Aspirador de Pó Vertical com Fio Electrolux 1450W 2 em 1 Ultra Filtro HEPA Cinza (STK15)"
     imagem:
       src: "https://m.media-amazon.com/images/I/41zRet--3TL._AC_SL1500_.jpg"
       fonte: amazon
@@ -73,6 +80,13 @@ produtos:
     modelo: "STK12"
     voltagem: "220V"
     asin: "B08SBP4GY6"
+    shopeeAlt:
+      itemId: 22693991306
+      shopId: 1526836548
+      link: "https://s.shopee.com.br/7KzYpeoGE6"
+      loja: "Electrolux"
+      similar: true
+      titulo: "Aspirador de Pó Vertical com Fio Electrolux 1450W 2 em 1 Ultra Filtro HEPA Cinza (STK15)"
     imagem:
       src: "https://m.media-amazon.com/images/I/41-bhEFCNOL._AC_SL1500_.jpg"
       fonte: amazon

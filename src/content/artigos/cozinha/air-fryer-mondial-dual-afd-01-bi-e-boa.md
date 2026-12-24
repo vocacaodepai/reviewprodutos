@@ -26,6 +26,11 @@ produtos:
     marca: "Mondial"
     modelo: "AFD-01-BI"
     asin: "B0C6FS1S7K"
+    shopeeAlt:
+      itemId: 46316377663
+      shopId: 359168917
+      link: "https://s.shopee.com.br/7VIytrIoJE"
+      loja: "LOI BRASIL"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 110V"

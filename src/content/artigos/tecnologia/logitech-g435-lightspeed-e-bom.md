@@ -26,6 +26,13 @@ produtos:
     marca: "Logitech G"
     modelo: "G435 Lightspeed"
     asin: "B08R8DQDRK"
+    shopeeAlt:
+      itemId: 58270468211
+      shopId: 1930141978
+      link: "https://s.shopee.com.br/4VfNRmksiG"
+      loja: "Kabum"
+      similar: true
+      titulo: "Headset Gamer Sem Fio Logitech G522 LIGHTSPEED LIGHTSYNC, RGB, Conectividade Tripla LIGHTSPEED, Preto - 981 - 001543"
     imagem:
       src: "https://m.media-amazon.com/images/I/81WfRjLX93L._AC_SL1500_.jpg"
       fonte: amazon

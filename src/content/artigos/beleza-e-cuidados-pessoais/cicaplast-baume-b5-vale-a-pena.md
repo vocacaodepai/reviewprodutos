@@ -26,6 +26,11 @@ produtos:
     marca: "La Roche-Posay"
     modelo: "Cicaplast Baume B5+"
     asin: "B07977G649"
+    shopeeAlt:
+      itemId: 58253120985
+      shopId: 1674883556
+      link: "https://s.shopee.com.br/3LTLGgD8kE"
+      loja: "Beleza na Web Oficial"
     imagem:
       src: "https://m.media-amazon.com/images/I/61M7BOMBaiL._AC_SL1500_.jpg"
       fonte: amazon

@@ -26,6 +26,11 @@ produtos:
     marca: "Mor"
     modelo: "2104"
     asin: "B076WXPCYM"
+    shopeeAlt:
+      itemId: 22795693059
+      shopId: 638399297
+      link: "https://s.shopee.com.br/gSdtY9brY"
+      loja: "Wala Place"
     imagem:
       src: "https://m.media-amazon.com/images/I/51fX00xNtpL._AC_SL1500_.jpg"
       fonte: amazon

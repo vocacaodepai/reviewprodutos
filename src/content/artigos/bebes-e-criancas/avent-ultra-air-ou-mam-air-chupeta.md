@@ -26,6 +26,13 @@ produtos:
     marca: "Philips Avent"
     modelo: "Ultra Air SCF085, 0 a 6 meses"
     asin: "B0C4M8S87B"
+    shopeeAlt:
+      itemId: 58200718426
+      shopId: 1673555781
+      link: "https://s.shopee.com.br/A00Jx6pl5o"
+      loja: "PlanetaInfantil store ltda"
+      similar: true
+      titulo: "Chupeta Ultra Air Individual - 1 unidade - 0 a 6 Meses - Borboleta - Philips Avent (SCF081/02)"
     variantes:
       - rotulo: "Ultra Air 6-18 meses"
         asin: "B0C4M7G358"
@@ -68,6 +75,13 @@ produtos:
     marca: "MAM"
     modelo: "Air 0-6 meses (CH50211)"
     asin: "B0FQQP34YJ"
+    shopeeAlt:
+      itemId: 58200718426
+      shopId: 1673555781
+      link: "https://s.shopee.com.br/5LEURuFUck"
+      loja: "PlanetaInfantil store ltda"
+      similar: true
+      titulo: "Chupeta Ultra Air Individual - 1 unidade - 0 a 6 Meses - Borboleta - Philips Avent (SCF081/02)"
     variantes:
       - rotulo: "MAM Air 6+ meses"
         asin: "B082SGYV43"

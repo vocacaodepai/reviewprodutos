@@ -77,6 +77,13 @@ produtos:
     marca: "Philco"
     modelo: "PAC12FI"
     asin: "B0DJ9TNS5C"
+    shopeeAlt:
+      itemId: 23294139291
+      shopId: 1323031590
+      link: "https://s.shopee.com.br/2gDjH3K2Cz"
+      loja: "Friopeças"
+      similar: true
+      titulo: "Ar Condicionado Split Hi Wall Inverter Philco 9000 BTU/h Frio PAC9FC – 220 Volts"
     voltagem: "220V"
     imagem:
       src: "https://m.media-amazon.com/images/I/41z8nltpSdL._AC_SL1000_.jpg"

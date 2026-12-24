@@ -26,6 +26,11 @@ produtos:
     marca: "L'Oréal Paris"
     modelo: "Elseve Óleo Extraordinário"
     asin: "B07H113TPQ"
+    shopeeAlt:
+      itemId: 22792524071
+      shopId: 1010974641
+      link: "https://s.shopee.com.br/1BOvKsoOTF"
+      loja: "Perfumaria Sumirê"
     imagem:
       src: "https://m.media-amazon.com/images/I/61bsBAPQB7L._AC_SL1500_.jpg"
       fonte: amazon

@@ -27,6 +27,13 @@ produtos:
     marca: "QCY"
     modelo: "T13 ANC (BH22DT10A)"
     asin: "B0BWRBKMCK"
+    shopeeAlt:
+      itemId: 27100694175
+      shopId: 239168233
+      link: "https://s.shopee.com.br/4VfNQUzWrX"
+      loja: "QCY Official Store.br"
+      similar: true
+      titulo: "QCY T13 ANC Fones De Ouvido Sem Fio Bluetooth 5.3 Cancelamento De Ruído 4 Microfones Intra-Auriculares ENC"
     variantes:
       - rotulo: "Branco"
         asin: "B0BXDBPGY5"
@@ -50,6 +57,11 @@ produtos:
     marca: "JBL"
     modelo: "Tune 520BT"
     asin: "B0C3V5X3QT"
+    shopeeAlt:
+      itemId: 47406482981
+      shopId: 778397589
+      link: "https://s.shopee.com.br/80FB6LKpjc"
+      loja: "ITX-GAMER"
     imagem:
       src: "https://m.media-amazon.com/images/I/51olNZRjn+L._AC_SL1500_.jpg"
       fonte: amazon

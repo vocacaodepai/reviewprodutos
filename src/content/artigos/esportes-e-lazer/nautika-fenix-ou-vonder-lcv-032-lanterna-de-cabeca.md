@@ -63,6 +63,13 @@ produtos:
     marca: "Vonder"
     modelo: "LCV 032"
     asin: "B0F2J8QS54"
+    shopeeAlt:
+      itemId: 58214611014
+      shopId: 1137412789
+      link: "https://s.shopee.com.br/50be373XRA"
+      loja: "Abelume Store"
+      similar: true
+      titulo: "Lanterna para cabeça LED de Alta Potência Lumens 3 em 1 Luminária Profissional Recarregável com USB"
     imagem:
       src: "https://m.media-amazon.com/images/I/51y4oQhbTiL._AC_SL1500_.jpg"
       fonte: amazon

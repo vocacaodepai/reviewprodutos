@@ -26,6 +26,13 @@ produtos:
     marca: "CeraVe"
     modelo: "Loção Hidratante 200 ml"
     asin: "B08GKXNVLW"
+    shopeeAlt:
+      itemId: 58216689260
+      shopId: 1876515327
+      link: "https://s.shopee.com.br/8Ks4eEUBnY"
+      loja: "Cerave - Loja Oficial"
+      similar: true
+      titulo: "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml"
     imagem:
       src: "https://m.media-amazon.com/images/I/51K3gsL2dVL._AC_SL1500_.jpg"
       fonte: amazon
@@ -75,6 +82,11 @@ produtos:
     marca: "Neutrogena"
     modelo: "Hydro Boost Water Gel"
     asin: "B06XQ27YLL"
+    shopeeAlt:
+      itemId: 23598044477
+      shopId: 1045085918
+      link: "https://s.shopee.com.br/1BOvKvZz15"
+      loja: "Droga Clara"
     imagem:
       src: "https://m.media-amazon.com/images/I/517yaXCD5oL._AC_SL1500_.jpg"
       fonte: amazon

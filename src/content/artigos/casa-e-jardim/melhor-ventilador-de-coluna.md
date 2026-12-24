@@ -26,6 +26,13 @@ produtos:
     marca: "Arno"
     modelo: "VE72"
     asin: "B0F8Y5473Y"
+    shopeeAlt:
+      itemId: 23793513220
+      shopId: 1059412251
+      link: "https://s.shopee.com.br/40j6raHGk0"
+      loja: "Webcontinental ES"
+      similar: true
+      titulo: "Ventilador de Coluna Arno VE7C X-treme 40CM 7 Pás Preto e Azul 127V"
     voltagem: "110V"
     variantes:
       - rotulo: "Versão 220V"
@@ -73,6 +80,11 @@ produtos:
     marca: "Mondial"
     modelo: "NVT-40C-8P-B"
     asin: "B0D9C6BF2F"
+    shopeeAlt:
+      itemId: 58269791215
+      shopId: 1388709282
+      link: "https://s.shopee.com.br/5LEUJUshCe"
+      loja: "Belmicro Oficial"
     voltagem: "110V"
     variantes:
       - rotulo: "Versão 220V"
@@ -130,6 +142,11 @@ produtos:
     marca: "Arno"
     modelo: "VB52"
     asin: "B0B72737YZ"
+    shopeeAlt:
+      itemId: 23692777916
+      shopId: 834239663
+      link: "https://s.shopee.com.br/W9BjaLPlm"
+      loja: "Master Full Distribuidora"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 127V"
@@ -188,6 +205,13 @@ produtos:
     marca: "WAP"
     modelo: "FW009221"
     asin: "B0BT4YZZKK"
+    shopeeAlt:
+      itemId: 52417354325
+      shopId: 564780452
+      link: "https://s.shopee.com.br/8fUwQALdip"
+      loja: "123 Comprou!"
+      similar: true
+      titulo: "Ventilador de Coluna 180W 8 Pás 50cm WAP FLOW TURBO WV04ES"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 127V"
@@ -244,6 +268,11 @@ produtos:
     marca: "Britânia"
     modelo: "BVT450"
     asin: "B0CH92W7NY"
+    shopeeAlt:
+      itemId: 22792998042
+      shopId: 822103155
+      link: "https://s.shopee.com.br/6q3I6HudMz"
+      loja: "Efácil Oficial"
     voltagem: "220V"
     variantes:
       - rotulo: "Versão 127V"
@@ -299,6 +328,13 @@ produtos:
     marca: "Mallory"
     modelo: "Éolo B94401701"
     asin: "B0BTQR3WGX"
+    shopeeAlt:
+      itemId: 23293283730
+      shopId: 822103155
+      link: "https://s.shopee.com.br/1qeau18fbW"
+      loja: "Efácil Oficial"
+      similar: true
+      titulo: "Ventilador Coluna Mallory EOLO TS+ 40cm com 3 Velocidades Preto/Grafite"
     voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"
