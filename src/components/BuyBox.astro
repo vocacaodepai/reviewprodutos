@@ -6,11 +6,12 @@
 import Icon from './Icon.astro';
 import ProductImage from './ProductImage.astro';
 import { BADGES } from '@/site.config';
-import { produtoUrl, produtoId, lojaNome, formatNota, type Produto } from '@/lib/articles';
+import { produtoUrl, produtoId, produtoAlt, lojaNome, formatNota, type Produto } from '@/lib/articles';
 interface Props { produto: Produto; titulo?: string; variant?: 'inline' | 'sidebar'; class?: string; }
 const { produto: p, titulo, variant = 'inline', class: className = '' } = Astro.props;
 const selo = p.selo ? BADGES[p.selo] : null;
 const url = produtoUrl(p);
+const alt = produtoAlt(p);
 ---
 {variant === 'sidebar' ? (
   <div class={`card p-4 text-sm ${className}`}>
@@ -22,6 +23,7 @@ const url = produtoUrl(p);
     <p class="mt-2 font-semibold leading-snug">{p.nome}</p>
     <p class="mt-1 text-xs muted">Nota {formatNota(p.nota)}/10</p>
     <a href={url} rel="sponsored nofollow noopener" target="_blank" class="btn-buy mt-3 w-full text-sm" data-asin={produtoId(p)} data-track="affiliate-click"><Icon name="cart" size={16} /> Comprar agora na {lojaNome(p)}</a>
+    {alt && <a href={alt.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee mt-2 w-full text-sm" data-asin={alt.id} data-track="affiliate-click"><Icon name="cart" size={16} /> Comprar agora na Shopee</a>}
   </div>
 ) : (
   <aside class={`not-prose my-8 flex flex-col gap-4 rounded-2xl border-2 border-star-400/60 bg-star-400/5 p-4 sm:flex-row sm:items-center ${className}`} aria-label={`Onde comprar: ${p.nome}`}>
@@ -35,6 +37,7 @@ const url = produtoUrl(p);
     </div>
     <div class="flex shrink-0 flex-col items-stretch gap-1 sm:items-end">
       <a href={url} rel="sponsored nofollow noopener" target="_blank" class="btn-buy px-5" data-asin={produtoId(p)} data-track="affiliate-click"><Icon name="cart" size={18} /> Comprar agora na {lojaNome(p)}</a>
+      {alt && <a href={alt.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee px-5" data-asin={alt.id} data-track="affiliate-click"><Icon name="cart" size={18} /> Comprar agora na Shopee</a>}
       <span class="text-center text-[10px] uppercase tracking-wide muted sm:text-right">Nota {formatNota(p.nota)}/10</span>
     </div>
   </aside>

@@ -100,6 +100,8 @@
   .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-2xl); box-shadow: var(--shadow-card); }
   .btn-primary { @apply btn bg-brand-700 text-white hover:bg-brand-800 active:bg-brand-900; }
   .btn-buy { @apply btn bg-star-500 text-ink-900 hover:bg-star-600 shadow-sm; }
+  .btn-shopee { @apply btn text-white shadow-sm; background-color: #ee4d2d; }
+  .btn-shopee:hover { background-color: #d73f21; }
   .btn-ghost { @apply btn border border-[var(--border)] hover:bg-[var(--bg-soft)]; }
   .chip-active { @apply bg-brand-700 text-white border-brand-700 hover:bg-brand-800; }
   .badge-editor { @apply bg-brand-700 text-white; }

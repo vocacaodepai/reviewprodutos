@@ -43,6 +43,15 @@ const produto = z.object({
       loja: z.string().min(2).max(80).optional(),
     })
     .optional(),
+  /** Mesmo produto (ou equivalente exato) na Shopee, para o botão "Comprar agora na Shopee" ao lado do botão da Amazon. Mesmo formato do bloco `shopee`; só vale quando loja = amazon. */
+  shopeeAlt: z
+    .object({
+      itemId: z.number().int().positive(),
+      shopId: z.number().int().positive(),
+      link: z.url().refine((u) => /^https:\/\/s\.shopee\.com\.br\//.test(u), { error: 'link da Shopee precisa ser o offerLink curto (https://s.shopee.com.br/...) gerado pela API de Afiliados' }),
+      loja: z.string().min(2).max(80).optional(),
+    })
+    .optional(),
   /**
    * Controle interno (não aparece para o leitor). false = ASIN aceito por URL real /dp/ASIN da Amazon.com.br mas ainda
    * não confirmado ao vivo (título e imagem). Enquanto for false, a imagem do produto é a neutra do site

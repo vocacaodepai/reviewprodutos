@@ -18,7 +18,7 @@ import ComparativoCapa from '@/components/ComparativoCapa.astro';
 import CapaComparativo from '@/components/CapaComparativo.astro';
 import { render } from 'astro:content';
 import { ARTICLE_TYPES, FUNNEL_LABELS, SITE } from '@/site.config';
-import { getArtigos, getAutor, getCategoria, articleUrl, categoriaUrl, formatDate, readingTime, relatedArticles, absoluteUrl, produtoUrl, produtoId, produtoDestaque, type Artigo } from '@/lib/articles';
+import { getArtigos, getAutor, getCategoria, articleUrl, categoriaUrl, formatDate, readingTime, relatedArticles, absoluteUrl, produtoUrl, produtoId, produtoAlt, produtoDestaque, type Artigo } from '@/lib/articles';
 import { articleSchema, graph } from '@/lib/schema';
 
 interface Props { artigo: Artigo; }
@@ -214,6 +214,7 @@ const tocExtras = isGuia
       <div class="mx-auto flex max-w-xl items-center gap-3">
         <span class="min-w-0 flex-1 truncate text-sm font-semibold">{topPick.nome}</span>
         <a href={produtoUrl(topPick)} rel="sponsored nofollow noopener" target="_blank" class="btn-buy shrink-0 px-4 py-2 text-sm" data-asin={produtoId(topPick)} data-track="affiliate-click">Comprar agora</a>
+        {produtoAlt(topPick) && <a href={produtoAlt(topPick)!.url} rel="sponsored nofollow noopener" target="_blank" class="btn-shopee shrink-0 px-4 py-2 text-sm" data-asin={produtoAlt(topPick)!.id} data-track="affiliate-click">Shopee</a>}
       </div>
     </div>
   )}

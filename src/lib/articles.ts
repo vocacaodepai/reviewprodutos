@@ -81,6 +81,12 @@ export function produtoId(p: Produto): string {
   return p.loja === 'shopee' ? String(p.shopee!.itemId) : p.asin!;
 }
 
+/** Botão extra de compra na Shopee (mesmo produto), quando o produto principal é da Amazon e há `shopeeAlt`. */
+export function produtoAlt(p: Produto): { url: string; id: string; loja: string } | null {
+  if (p.loja === 'shopee' || !p.shopeeAlt) return null;
+  return { url: p.shopeeAlt.link, id: String(p.shopeeAlt.itemId), loja: 'Shopee' };
+}
+
 /** Nome da loja do botão de compra. */
 export function lojaNome(p: Produto): string {
   return p.loja === 'shopee' ? 'Shopee' : 'Amazon';
