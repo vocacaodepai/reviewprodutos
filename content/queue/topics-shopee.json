@@ -8650,7 +8650,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "lego-friends-42676-parque-aquatico-vale-a-pena",
+      "published_at": "2026-12-24"
     },
     {
       "id": "bebes-e-criancas-review-s023",
