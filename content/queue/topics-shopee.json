@@ -8797,7 +8797,9 @@
       ],
       "prioridade": 3,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "perfil-8-ou-lince-grow-qual-escolher",
+      "published_at": "2026-12-25"
     },
     {
       "id": "bebes-e-criancas-comparativo-s025",
