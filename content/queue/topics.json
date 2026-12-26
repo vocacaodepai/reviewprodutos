@@ -12696,7 +12696,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "omron-ne-c803-ou-ne-c810-nebulizador",
+      "published_at": "2026-12-26"
     },
     {
       "id": "saude-e-bem-estar-comparativo-019",
