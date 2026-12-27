@@ -7934,7 +7934,9 @@
       ],
       "prioridade": 3,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "brastemp-bwj14a9-ou-electrolux-led15",
+      "published_at": "2026-12-27"
     },
     {
       "id": "casa-e-jardim-comparativo-s025",
