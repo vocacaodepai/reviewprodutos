@@ -15905,7 +15905,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "golden-ou-whiskas-gatos-filhotes",
+      "published_at": "2026-12-28"
     },
     {
       "id": "pets-comparativo-027",
