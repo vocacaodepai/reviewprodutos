@@ -9183,7 +9183,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "mizuno-atlantis-2-ou-asics-raiden-5",
+      "published_at": "2026-12-29"
     },
     {
       "id": "esportes-e-lazer-comparativo-s023",
