@@ -9927,6 +9927,27 @@
       "prioridade": 3,
       "sazonal": null,
       "status": "pending"
+    },
+    {
+      "published_slug": "8bitdo-ultimate-2c-ou-gamesir-t4-nova-lite-2027",
+      "published_at": "2026-12-30",
+      "id": "tecnologia-comparativo-s901",
+      "tipo": "comparativo",
+      "categoria": "tecnologia",
+      "subcategoria": "games",
+      "funil": "meio",
+      "titulo_sugerido": "8BitDo Ultimate 2C ou GameSir T4 Nova Lite: qual controle em 2027?",
+      "problema": "Escolher um controle barato para jogar no PC",
+      "palavras_chave": [
+        "controle para pc 2027",
+        "8bitdo ultimate 2c ou gamesir nova lite"
+      ],
+      "produtos_candidatos": [
+        "8BitDo Ultimate 2C",
+        "GameSir T4 Nova Lite"
+      ],
+      "prioridade": 2,
+      "status": "published"
     }
   ]
 }
