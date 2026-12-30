@@ -7,7 +7,7 @@ categoria: guias-e-dicas
 subcategoria: bem-estar
 tags: ["fone de ouvido", "audição", "cancelamento de ruído", "volume seguro", "zumbido"]
 pubDate: 2026-11-25
-updatedDate: 2026-11-25
+updatedDate: 2026-12-30
 autor: bruno-danello
 imagem:
   src: "https://images.unsplash.com/photo-1613520761713-762ab9689cde?ixlib=rb-4.1.0&fm=jpg&crop=entropy&cs=srgb&q=80&w=1600"
@@ -26,14 +26,12 @@ produtos:
   - nome: "QCY T13 ANC Fone Bluetooth 5.3 com Cancelamento de Ruído Ativo, Preto"
     marca: "QCY"
     modelo: "T13 ANC (BH22DT10A)"
-    asin: "B0BWRBKMCK"
-    shopeeAlt:
+    loja: shopee
+    shopee:
       itemId: 27100694175
       shopId: 239168233
       link: "https://s.shopee.com.br/4VfNQUzWrX"
       loja: "QCY Official Store.br"
-      similar: true
-      titulo: "QCY T13 ANC Fones De Ouvido Sem Fio Bluetooth 5.3 Cancelamento De Ruído 4 Microfones Intra-Auriculares ENC"
     variantes:
       - rotulo: "Branco"
         asin: "B0BXDBPGY5"

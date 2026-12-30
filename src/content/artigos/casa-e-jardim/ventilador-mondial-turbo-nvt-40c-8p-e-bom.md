@@ -7,7 +7,7 @@ categoria: casa-e-jardim
 subcategoria: climatizacao
 tags: ["ventilador de coluna", "mondial", "ventilador 40cm", "ventilador turbo", "calor", "climatização"]
 pubDate: 2026-10-25
-updatedDate: 2026-10-25
+updatedDate: 2026-12-30
 autor: bruno-danello
 imagem:
   src: "https://m.media-amazon.com/images/I/71tQ4ORYCSL._AC_SL1500_.jpg"
@@ -25,8 +25,8 @@ produtos:
   - nome: "Mondial Ventilador de Coluna Turbo NVT-40C-8P-B 40cm 8 Pás 140W Preto/Prata 110V"
     marca: "Mondial"
     modelo: "Turbo NVT-40C-8P-B"
-    asin: "B0D9C6BF2F"
-    shopeeAlt:
+    loja: shopee
+    shopee:
       itemId: 58269791215
       shopId: 1388709282
       link: "https://s.shopee.com.br/5LEUJUshCe"
@@ -89,7 +89,7 @@ faq:
   - pergunta: "O Mondial Turbo NVT-40C-8P-B é silencioso?"
     resposta: "A Mondial o apresenta como silencioso, mas não publica nível de ruído em decibéis. Em testes independentes de um modelo irmão da linha Turbo (o VTX-40-8P, de mesa, também de 8 pás e 140 W), o Canaltech mediu 65 dB a cerca de 2 metros na velocidade máxima e achou a velocidade média bem mais confortável. Para dormir, use a velocidade mínima ou média."
   - pergunta: "Qual a diferença entre o NVT-40C-8P-B 127 V e o 220 V?"
-    resposta: "O aparelho é o mesmo; muda apenas o motor, ajustado à tensão da tomada. Não é bivolt, e cada voltagem tem código de fábrica (3799-01 para 127 V, 3799-02 para 220 V) e ASIN próprio na Amazon. Ligar na tensão errada queima o motor e a garantia não cobre."
+    resposta: "O aparelho é o mesmo; muda apenas o motor, ajustado à tensão da tomada. Não é bivolt, e cada voltagem tem código de fábrica próprio (3799-01 para 127 V, 3799-02 para 220 V). Ligar na tensão errada queima o motor e a garantia não cobre."
   - pergunta: "Quanto o ventilador Mondial Turbo gasta de energia por mês?"
     resposta: "Com 140 W, na velocidade máxima, são 0,14 kWh por hora: 16,8 kWh por mês com 4 horas por dia e 33,6 kWh com 8 horas por dia. Nas velocidades menores o consumo cai. Multiplique pelo valor do kWh na sua conta de luz para chegar ao custo."
   - pergunta: "Ventilador de coluna ou de mesa: qual escolher?"
@@ -129,7 +129,7 @@ O "-B" no fim do código importa: é a versão preto e prata deste modelo, e é 
 
 ## Voltagem: confira antes de clicar
 
-O NVT-40C-8P-B **não é bivolt**. Existem duas versões, e cada uma tem código de fábrica e ASIN próprios: a de **110 V (127 V)** e a de **220 V**. O ASIN principal deste review é a versão 127 V; a de 220 V aparece como variante logo no botão de compra. Ligar o aparelho na tensão errada queima o motor, e a garantia não cobre esse erro. Olhe a etiqueta da tomada ou o disjuntor do cômodo antes de escolher.
+O NVT-40C-8P-B **não é bivolt**. Existem duas versões, e cada uma tem código de fábrica próprio: a de **110 V (127 V)** e a de **220 V**. O botão principal deste review leva à versão 127 V na Shopee; a de 220 V tem botão próprio, na Amazon. Ligar o aparelho na tensão errada queima o motor, e a garantia não cobre esse erro. Olhe a etiqueta da tomada ou o disjuntor do cômodo antes de escolher.
 
 ## Desempenho: o vento
 

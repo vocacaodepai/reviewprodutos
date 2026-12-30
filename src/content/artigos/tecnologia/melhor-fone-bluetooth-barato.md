@@ -82,14 +82,12 @@ produtos:
   - nome: "QCY T13 ANC Fone Bluetooth 5.3 com Cancelamento de Ruído Ativo"
     marca: "QCY"
     modelo: "BH22DT10A"
-    asin: "B0BWRBKMCK"
-    shopeeAlt:
+    loja: shopee
+    shopee:
       itemId: 27100694175
       shopId: 239168233
       link: "https://s.shopee.com.br/4VfNQUzWrX"
       loja: "QCY Official Store.br"
-      similar: true
-      titulo: "QCY T13 ANC Fones De Ouvido Sem Fio Bluetooth 5.3 Cancelamento De Ruído 4 Microfones Intra-Auriculares ENC"
     variantes:
       - rotulo: "Branco"
         asin: "B0BXDBPGY5"

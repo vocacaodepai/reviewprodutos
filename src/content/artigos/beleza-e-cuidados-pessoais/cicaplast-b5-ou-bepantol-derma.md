@@ -7,7 +7,7 @@ categoria: beleza-e-cuidados-pessoais
 subcategoria: pele-e-skincare
 tags: ["cicaplast", "bepantol derma", "creme reparador", "pele ressecada", "pele irritada", "pantenol"]
 pubDate: 2026-10-12
-updatedDate: 2026-10-12
+updatedDate: 2026-12-30
 autor: bruno-danello
 imagem:
   src: "https://m.media-amazon.com/images/I/61M7BOMBaiL._AC_SL1500_.jpg"
@@ -25,8 +25,8 @@ produtos:
   - nome: "La Roche-Posay Cicaplast Baume B5+ Creme Multirreparador 40 ml"
     marca: "La Roche-Posay"
     modelo: "Cicaplast Baume B5+"
-    asin: "B07977G649"
-    shopeeAlt:
+    loja: shopee
+    shopee:
       itemId: 58253120985
       shopId: 1674883556
       link: "https://s.shopee.com.br/3LTLGgD8kE"
