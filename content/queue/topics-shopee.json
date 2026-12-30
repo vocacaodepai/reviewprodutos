@@ -5585,7 +5585,9 @@
       ],
       "prioridade": 2,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "corretivo-maybelline-age-rewind-e-bom",
+      "published_at": "2026-12-30"
     },
     {
       "id": "pets-review-s010",
