@@ -7,7 +7,7 @@ categoria: guias-e-dicas
 subcategoria: uso-e-cuidados
 tags: ["como limpar ventilador", "ventilador fazendo barulho", "limpeza de ventilador", "ventilador de coluna", "verão"]
 pubDate: 2026-11-29
-updatedDate: 2026-11-29
+updatedDate: 2026-12-30
 autor: bruno-danello
 imagem:
   src: "https://images.unsplash.com/photo-1601084195907-44baaa49dabd?ixlib=rb-4.1.0&fm=jpg&crop=entropy&cs=srgb&q=80&w=1600"
@@ -26,8 +26,8 @@ produtos:
   - nome: "Mondial Ventilador de Coluna Turbo NVT-40C-8P-B 40cm 8 Pás 140W Preto/Prata 110V"
     marca: "Mondial"
     modelo: "Turbo NVT-40C-8P-B"
-    asin: "B0D9C6BF2F"
-    shopeeAlt:
+    loja: shopee
+    shopee:
       itemId: 58269791215
       shopId: 1388709282
       link: "https://s.shopee.com.br/5LEUJUshCe"

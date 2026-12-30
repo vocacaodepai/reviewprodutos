@@ -7,7 +7,7 @@ categoria: casa-e-jardim
 subcategoria: climatizacao
 tags: ["ventilador de coluna", "ventilador silencioso", "ventilador 40cm", "ventilador 50cm", "verão", "climatização"]
 pubDate: 2026-10-11
-updatedDate: 2026-10-15
+updatedDate: 2026-12-30
 autor: bruno-danello
 imagem:
   src: "https://m.media-amazon.com/images/I/71E9erGdZ0L._AC_SL1500_.jpg"
@@ -79,8 +79,8 @@ produtos:
   - nome: "Mondial Ventilador de Coluna Turbo NVT-40C-8P-B 40cm 8 Pás 140W"
     marca: "Mondial"
     modelo: "NVT-40C-8P-B"
-    asin: "B0D9C6BF2F"
-    shopeeAlt:
+    loja: shopee
+    shopee:
       itemId: 58269791215
       shopId: 1388709282
       link: "https://s.shopee.com.br/5LEUJUshCe"
