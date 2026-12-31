@@ -7,7 +7,7 @@ categoria: moda-e-acessorios
 subcategoria: tenis-e-calcados
 tags: ["crocs classic", "havaianas top", "tamanco", "calçado confortável", "chinelo"]
 pubDate: 2026-10-28
-updatedDate: 2026-10-28
+updatedDate: 2026-12-31
 autor: bruno-danello
 imagem:
   src: "https://m.media-amazon.com/images/I/61SuPkDGYfL._AC_SL1500_.jpg"
@@ -61,15 +61,15 @@ produtos:
       "Praticidade e limpeza": 8.0
       "Versatilidade casa e passeio": 7.5
       "Custo-benefício": 6.5
-  - nome: "Chinelo Havaianas Top adulto unissex preto 41/42"
+  - nome: "Chinelo Havaianas Top adulto unissex"
     marca: "Havaianas"
     modelo: "Top"
-    asin: "B000YKO2XM"
-    variantes:
-      - rotulo: "Preto 39/40"
-        asin: "B000YKO2LE"
-      - rotulo: "Preto 43/44"
-        asin: "B000YKMHG6"
+    loja: shopee
+    shopee:
+      itemId: 46651448444
+      shopId: 1559054473
+      link: "https://s.shopee.com.br/6AnnKT1cci"
+      loja: "Usee Brasil Sports"
     imagem:
       src: "https://m.media-amazon.com/images/I/61FKTXJTgBL._AC_SL1500_.jpg"
       fonte: amazon
@@ -93,7 +93,7 @@ produtos:
       "Material": "Solado de borracha e tira de PVC"
       "Fechamento": "Chinelo de dedo, sem fecho"
       "Numeração": "33 ao 47/48 (grade brasileira)"
-      "Cor deste ASIN": "Preto, 41/42"
+      "Cor deste ASIN": "Escolha a cor e a numeração no anúncio"
     faixaPreco: "$"
     idealPara: "Quem quer um par simples para casa, praia e piscina, ou um segundo par de reserva"
     naoIndicadoPara: "Quem precisa proteger os dedos ou passa horas em pé e andando"
@@ -188,7 +188,7 @@ O OutdoorGearLab registrou cerca de 310 g o par do Crocs no tamanho 9 americano,
 
 ### Tamanho e ajuste
 
-O Crocs Classic é unissex, com numeração baseada em tamanhos americanos de homem e de mulher, e o ajuste é largo. Os anúncios costumam sugerir pedir um número abaixo quando você está entre dois tamanhos; confira a tabela do próprio anúncio. A Havaianas usa pares da grade brasileira (como 41/42), do 33 ao 47/48. Para a Havaianas, indicamos o preto 41/42 e listamos como variantes apenas os tamanhos 39/40 e 43/44, com ASIN confirmado.
+O Crocs Classic é unissex, com numeração baseada em tamanhos americanos de homem e de mulher, e o ajuste é largo. Os anúncios costumam sugerir pedir um número abaixo quando você está entre dois tamanhos; confira a tabela do próprio anúncio. A Havaianas usa pares da grade brasileira (como 41/42), do 33 ao 47/48. Na Havaianas, o botão leva a um anúncio de loja oficial na Shopee, em que você escolhe a cor e a numeração antes de fechar.
 
 ### Durabilidade
 

@@ -7,7 +7,7 @@ categoria: cozinha
 subcategoria: geladeiras-fogoes-e-micro-ondas
 tags: ["micro-ondas 30 litros", "electrolux mi41s", "consul cms45", "consul cms46ar", "micro-ondas de bancada"]
 pubDate: 2026-10-22
-updatedDate: 2026-10-22
+updatedDate: 2026-12-31
 autor: bruno-danello
 imagem:
   src: "https://m.media-amazon.com/images/I/51jWG1vyGyL._AC_SL1500_.jpg"
@@ -76,16 +76,15 @@ produtos:
       "Consumo de energia": 8.5
       "Construção e garantia": 7.5
       "Custo-benefício": 8.8
-  - nome: "Electrolux Micro-ondas 31L MI41S Inox Espelhado com Painel Integrado 127V"
+  - nome: "Electrolux Micro-ondas 31L MI41S Inox Espelhado com Painel Integrado"
     marca: "Electrolux"
     modelo: "MI41S"
-    asin: "B076XCSJ4Q"
-    shopeeAlt:
+    loja: shopee
+    shopee:
       itemId: 18299949228
       shopId: 1526836548
-      link: "https://s.shopee.com.br/2gDhuXoq67"
+      link: "https://s.shopee.com.br/7pw0xykVNA"
       loja: "Electrolux"
-    voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"
         asin: "B076XC1QX7"
