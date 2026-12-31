@@ -7,7 +7,7 @@ categoria: moda-e-acessorios
 subcategoria: tenis-e-calcados
 tags: ["chinelo", "havaianas top", "ipanema anatomic", "chinelo confortável"]
 pubDate: 2026-10-20
-updatedDate: 2026-10-20
+updatedDate: 2026-12-31
 autor: bruno-danello
 imagem:
   src: "https://m.media-amazon.com/images/I/61FKTXJTgBL._AC_SL1500_.jpg"
@@ -22,17 +22,15 @@ funil:
   intencao: "Decidir entre dois chinelos de dedo muito vendidos no Brasil para o uso diário"
 veredito: "A Havaianas Top vence no geral: solado de borracha flexível, tira macia e numeração ampla, com o melhor equilíbrio para o uso do dia a dia. O Ipanema Surf Anatômico é a opção de custo-benefício, com tiras mais grossas e palmilha de formato anatômico por menos. Se você quer o clássico durável, escolha a Havaianas; se quer um par barato para casa e praia, o Ipanema resolve."
 produtos:
-  - nome: "Chinelo Havaianas Top adulto unissex preto 41/42"
+  - nome: "Chinelo Havaianas Top adulto unissex"
     marca: "Havaianas"
     modelo: "Top"
-    asin: "B000YKO2XM"
-    variantes:
-      - rotulo: "Preto 39/40"
-        asin: "B000YKO2LE"
-      - rotulo: "Preto 43/44"
-        asin: "B000YKMHG6"
-      - rotulo: "Preto 37/38"
-        asin: "B000YKO2I2"
+    loja: shopee
+    shopee:
+      itemId: 46651448444
+      shopId: 1559054473
+      link: "https://s.shopee.com.br/6AnnKT1cci"
+      loja: "Usee Brasil Sports"
     imagem:
       src: "https://m.media-amazon.com/images/I/61FKTXJTgBL._AC_SL1500_.jpg"
       fonte: amazon
@@ -57,7 +55,7 @@ produtos:
       "Tira": "PVC"
       "Numeração": "33 ao 47/48 (grade brasileira)"
       "Fecho": "Sem fecho (chinelo de dedo)"
-      "Cor deste ASIN": "Preto, 41/42"
+      "Cor deste ASIN": "Escolha a cor e a numeração no anúncio"
     faixaPreco: "$"
     idealPara: "Quem quer um chinelo de uso diário que dura, para casa, praia, piscina e viagem"
     naoIndicadoPara: "Quem caminha longas distâncias ou precisa de suporte de arco"
@@ -193,7 +191,7 @@ As duas são feitas para piscina, chuveiro e praia. A Havaianas descreve solado 
 
 ### Numeração e variantes
 
-A Havaianas Top tem a grade mais ampla: o anúncio lista do 33 ao 47/48, com dezenas de cores. O Ipanema Surf Anatômico vem em pares de 37/38 a 45/46, em poucas cores. Para a Havaianas, indicamos o preto 41/42 e listamos como variantes apenas os pretos de outros tamanhos com ASIN confirmado (37/38, 39/40 e 43/44). Para o Ipanema, o principal é o preto com tira vermelha 41/42, com o preto de tira preta como variante.
+A Havaianas Top tem a grade mais ampla: o anúncio lista do 33 ao 47/48, com dezenas de cores. O Ipanema Surf Anatômico vem em pares de 37/38 a 45/46, em poucas cores. Na Havaianas, o botão leva a um anúncio de loja oficial na Shopee, em que você escolhe a cor e a numeração. Para o Ipanema, o principal é o preto com tira vermelha 41/42, com o preto de tira preta como variante.
 
 ### Procedência e cuidados na compra
 

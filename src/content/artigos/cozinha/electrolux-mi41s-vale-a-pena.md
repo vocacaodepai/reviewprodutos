@@ -7,7 +7,7 @@ categoria: cozinha
 subcategoria: geladeiras-fogoes-e-micro-ondas
 tags: ["micro-ondas", "electrolux", "MI41S", "micro-ondas 31 litros", "painel integrado", "inox espelhado"]
 pubDate: 2026-10-25
-updatedDate: 2026-10-25
+updatedDate: 2026-12-31
 autor: bruno-danello
 imagem:
   src: "https://m.media-amazon.com/images/I/51jWG1vyGyL._AC_SL1500_.jpg"
@@ -22,16 +22,15 @@ funil:
   intencao: "Decidir se o Electrolux MI41S justifica o preço acima da média dos micro-ondas de 30 litros"
 veredito: "O Electrolux MI41S é um micro-ondas de 31 litros com porta espelhada, painel integrado, selo Procel A e funções que ajudam no dia a dia: Tira Odor, Manter Aquecido, descongelar por porção e a tecla Meu Prato. Vale para quem quer um aparelho bonito, rápido e fácil de manter limpo. Não vale para quem quer só o básico pelo menor preço: o design pesa na conta, o painel tem uma lógica de uso que exige costume e o volume útil é menor do que os 31 litros sugerem."
 produtos:
-  - nome: "Electrolux Micro-ondas 31L MI41S Inox Espelhado com Painel Integrado e Função Tira Odor 127V"
+  - nome: "Electrolux Micro-ondas 31L MI41S Inox Espelhado com Painel Integrado e Função Tira Odor"
     marca: "Electrolux"
     modelo: "MI41S"
-    asin: "B076XCSJ4Q"
-    shopeeAlt:
+    loja: shopee
+    shopee:
       itemId: 18299949228
       shopId: 1526836548
-      link: "https://s.shopee.com.br/2gDhuXoq67"
+      link: "https://s.shopee.com.br/7pw0xykVNA"
       loja: "Electrolux"
-    voltagem: "127V"
     variantes:
       - rotulo: "Versão 220V"
         asin: "B076XC1QX7"
@@ -49,7 +48,7 @@ produtos:
       - "Selo Procel A e 10 níveis de potência"
       - "Tira Odor, Manter Aquecido e a tecla Meu Prato, que guarda a sua receita favorita"
       - "Descongelar ajustado por porção, com menu para carne, frango e feijão"
-      - "Voltagem 127 V ou 220 V, cada uma com seu ASIN"
+      - "Vendido em 127 V e 220 V; confira a voltagem antes de fechar a compra"
     contras:
       - "Entre os micro-ondas de 31 litros, está na faixa mais cara, principalmente pelo design"
       - "Alguns botões só funcionam com a porta aberta e outros só com ela fechada"
@@ -60,7 +59,7 @@ produtos:
       "Capacidade": "31 litros"
       "Potência": "1.500 W (consumo informado por Buscapé e Zoom)"
       "Níveis de potência": "10"
-      "Voltagem": "127 V ou 220 V (ASIN próprio para cada)"
+      "Voltagem": "127 V ou 220 V (confira no anúncio)"
       "Selo Procel": "A"
       "Dimensões (A x L x P)": "32,5 x 52 x 42,2 cm"
       "Peso": "15,2 kg"
@@ -145,7 +144,7 @@ Esta é uma análise de especificações, de reviews publicados por veículos es
 
 ## O que é o Electrolux MI41S
 
-É um micro-ondas de bancada de **31 litros**, com **porta de espelho**, acabamento em inox e **painel integrado**, em que parte dos controles fica escondida pela porta. Comparadores como Buscapé e Zoom listam **1.500 W** de potência, **10 níveis de potência**, selo **Procel A**, **32,5 x 52 x 42,2 cm** e **15,2 kg**. Vem em versões 127 V e 220 V, cada uma com anúncio próprio na Amazon.
+É um micro-ondas de bancada de **31 litros**, com **porta de espelho**, acabamento em inox e **painel integrado**, em que parte dos controles fica escondida pela porta. Comparadores como Buscapé e Zoom listam **1.500 W** de potência, **10 níveis de potência**, selo **Procel A**, **32,5 x 52 x 42,2 cm** e **15,2 kg**. Vem em versões 127 V e 220 V, então confira a voltagem no anúncio.
 
 O que o diferencia na faixa dos 30 litros não é o tamanho, e sim o conjunto: Tira Odor, Manter Aquecido, descongelamento por porção, receitas predefinidas e a tecla **Meu Prato**, que guarda a potência e o tempo que você mais usa.
 

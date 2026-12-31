@@ -7,7 +7,7 @@ categoria: esportes-e-lazer
 subcategoria: camping-e-aventura
 tags: ["saco de dormir", "nautika viper", "camping", "temperatura de conforto", "custo-benefício"]
 pubDate: 2026-10-18
-updatedDate: 2026-10-18
+updatedDate: 2026-12-31
 autor: bruno-danello
 imagem:
   src: "https://m.media-amazon.com/images/I/51dXrW3UOML._AC_SL1500_.jpg"
@@ -25,7 +25,7 @@ produtos:
   - nome: "Nautika (NTK) Saco de Dormir Viper 5 °C a 12 °C"
     marca: "Nautika"
     modelo: "Viper"
-    asin: "B082VWT4PV"
+    asin: "B00QK4626Q"
     shopeeAlt:
       itemId: 57902611009
       shopId: 424114018
