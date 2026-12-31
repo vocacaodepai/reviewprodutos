@@ -8609,7 +8609,9 @@
       ],
       "prioridade": 3,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "dove-uv-repair-ou-reconstrucao-shampoo",
+      "published_at": "2026-12-31"
     },
     {
       "id": "beleza-e-cuidados-pessoais-comparativo-s026",
