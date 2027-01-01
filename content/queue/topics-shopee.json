@@ -9882,7 +9882,9 @@
       ],
       "prioridade": 3,
       "sazonal": null,
-      "status": "pending"
+      "status": "published",
+      "published_slug": "technos-skydiver-ou-technos-militar",
+      "published_at": "2027-01-01"
     },
     {
       "id": "moda-e-acessorios-comparativo-s024",
